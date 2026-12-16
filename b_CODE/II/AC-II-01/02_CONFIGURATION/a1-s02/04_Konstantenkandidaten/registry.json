@@ -1,0 +1,14 @@
+{
+  "revision": 1,
+  "source": "reach determines recur in exploration; reach fails to determine clipping",
+  "name": "strong components, covers, positive singleton loops",
+  "observation": "finite positive local continuation, both directions, identically named vertices",
+  "equality": "sorted blocks, labelled covers and singleton loops; compare schemas separately",
+  "excludes": [
+    "direct interface presence",
+    "path multiplicity",
+    "global CSP",
+    "time/history"
+  ],
+  "newDataUsed": false
+}

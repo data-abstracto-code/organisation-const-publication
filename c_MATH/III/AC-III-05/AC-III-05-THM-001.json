@@ -1,0 +1,8 @@
+{
+  "id": "AC-III-05-THM-001",
+  "statement": "Iterierte Differenzen sind vorzeichenbehaftet und unabhängig von der Reihenfolge. Die zweite Differenz unterscheidet gemeinsame Notwendigkeit und Ersetzbarkeit.",
+  "scope": "Endliche Menge J unterschiedlicher, variierbarer Bedingungen disjunkt zu T",
+  "proofRefs": [
+    "AC-III-05-PRF-001"
+  ]
+}

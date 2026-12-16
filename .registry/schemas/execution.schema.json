@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Amort-const execution contract",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "subjects",
+    "inputType",
+    "domain",
+    "preconditions",
+    "operation",
+    "resultType",
+    "expectedInvariant",
+    "boundaryCases",
+    "commands",
+    "files",
+    "outputs",
+    "path"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^AC-(I|II|III)-[0-9]{2}-[A-Z]{3}-[0-9]{3}$"
+    },
+    "subjects": {
+      "type": "array",
+      "minItems": 1
+    },
+    "commands": {
+      "type": "array",
+      "minItems": 1
+    },
+    "files": {
+      "type": "array",
+      "minItems": 1
+    },
+    "outputs": {
+      "type": "array"
+    }
+  }
+}

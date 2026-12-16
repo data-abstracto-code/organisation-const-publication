@@ -1,0 +1,8 @@
+{
+  "id": "AC-I-03-THM-001",
+  "statement": "Eine sichtbare Belegung ist zulässig, wenn eine simultan zulässige Ergänzung existiert.",
+  "scope": "Endliches Produkt mit relationalen Bedingungen auf Teilträgern",
+  "proofRefs": [
+    "AC-I-03-PRF-001"
+  ]
+}

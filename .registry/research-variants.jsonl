@@ -1,0 +1,32 @@
+{"researchId": "R-BT", "originalId": "P-01", "title": "Offene Parität", "source": "AC-II-05-SRC-002"}
+{"researchId": "R-BT", "originalId": "P-02", "title": "Intervall und Abtrennung", "source": "AC-II-05-SRC-002"}
+{"researchId": "R-BT", "originalId": "P-03", "title": "Alternative Brücken", "source": "AC-II-05-SRC-002"}
+{"researchId": "R-BT", "originalId": "P-04", "title": "Getrennte Klassen", "source": "AC-II-05-SRC-002"}
+{"researchId": "R-BT", "originalId": "P-05", "title": "Dritte Lesestelle", "source": "AC-II-05-SRC-002"}
+{"researchId": "Grundgefüge II", "originalId": "P-01", "title": "Lesbarkeit", "source": "AC-III-07-TST-001"}
+{"researchId": "Grundgefüge II", "originalId": "P-02", "title": "Brücken", "source": "AC-III-07-TST-001"}
+{"researchId": "Grundgefüge II", "originalId": "P-03", "title": "Arithmetische Brücken", "source": "AC-III-07-TST-001"}
+{"researchId": "Grundgefüge II", "originalId": "P-04", "title": "Wortwerte", "source": "AC-III-07-TST-001"}
+{"researchId": "Grundgefüge II", "originalId": "P-05", "title": "Differenzwechsel", "source": "AC-III-07-TST-001"}
+{"researchId": "Grundgefüge II", "originalId": "P-06", "title": "Präfixe", "source": "AC-III-07-TST-001"}
+{"researchId": "Grundgefüge II", "originalId": "P-07", "title": "Partielle Funktionen", "source": "AC-III-07-TST-001"}
+{"researchId": "Grundgefüge II", "originalId": "R-BT I", "title": "Kern", "source": "AC-II-06-SRC-001"}
+{"researchId": "Grundgefüge II", "originalId": "R-BT II", "title": "Endlichkeit", "source": "AC-II-06-SRC-001"}
+{"researchId": "Grundgefüge II", "originalId": "R-BT III", "title": "Collatz", "source": "AC-II-06-SRC-001"}
+{"researchId": "Grundgefüge II", "originalId": "R-BT IV", "title": "Faltung", "source": "AC-II-06-SRC-001"}
+{"researchId": "Grundgefüge II", "originalId": "R-BT V", "title": "Konstellationen", "source": "AC-II-06-SRC-001"}
+{"researchId": "Grundgefüge II", "originalId": "R-BT VI", "title": "Gesetz", "source": "AC-II-06-SRC-001"}
+{"researchId": "COL", "originalId": "COL-D01", "title": "Historische Bereichsangabe, kein eigenständiges Paket", "source": "D0_SOURCES/00_QUELLENREGISTER.md"}
+{"researchId": "COL", "originalId": "COL-D02", "title": "Historische Bereichsangabe, kein eigenständiges Paket", "source": "D0_SOURCES/00_QUELLENREGISTER.md"}
+{"researchId": "COL", "originalId": "COL-D03", "title": "Historische Bereichsangabe, kein eigenständiges Paket", "source": "D0_SOURCES/00_QUELLENREGISTER.md"}
+{"researchId": "COL", "originalId": "COL-D04", "title": "Historische Bereichsangabe, kein eigenständiges Paket", "source": "D0_SOURCES/00_QUELLENREGISTER.md"}
+{"researchId": "COL", "originalId": "COL-D05", "title": "Historische Bereichsangabe, kein eigenständiges Paket", "source": "D0_SOURCES/00_QUELLENREGISTER.md"}
+{"researchId": "COL", "originalId": "COL-D06", "title": "Historische Bereichsangabe, kein eigenständiges Paket", "source": "D0_SOURCES/00_QUELLENREGISTER.md"}
+{"researchId": "D-FK", "originalId": "A", "title": "Grundversuch I", "source": "AC-III-03-SRC-001"}
+{"researchId": "D-FK", "originalId": "B", "title": "Grundversuch II", "source": "AC-III-03-SRC-001"}
+{"researchId": "D-FK", "originalId": "C", "title": "Grundversuch III", "source": "AC-III-03-SRC-001"}
+{"researchId": "D-FK", "originalId": "D", "title": "Grundversuch IV", "source": "AC-III-03-SRC-001"}
+{"researchId": "D-FK", "originalId": "E", "title": "Erweiterung", "source": "AC-III-03-SRC-001"}
+{"researchId": "D-FK", "originalId": "F", "title": "Dimension", "source": "AC-III-03-SRC-001"}
+{"researchId": "D-FK", "originalId": "G", "title": "Widerlegung und Schnitte", "source": "AC-III-03-SRC-001"}
+{"researchId": "D-FK", "originalId": "H", "title": "Spitzenbindungen", "source": "AC-III-03-SRC-001"}

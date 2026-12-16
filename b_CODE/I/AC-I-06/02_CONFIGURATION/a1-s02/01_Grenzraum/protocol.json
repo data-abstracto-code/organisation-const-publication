@@ -1,0 +1,11 @@
+{
+  "exploration": "all deterministic 2x2 four slots, one-slot partial on q=1,2,3, all 16 binary pair sets",
+  "holdout": "new carrier counts 3..6; four topologies and seeded mixed directed graphs; q=2,3,4; named parity, boundary and composition controls",
+  "seed": 26121002,
+  "freeze": "positive reach classes fixed after exploration, before opening holdout",
+  "reference": "independent seed traversal, explicit global product and relational elimination",
+  "omega": "ordered pairs of named carrier-state vertices",
+  "globalChallenge": "look for identical code and different simultaneous solution set",
+  "runtime": "record deliveries, expand each reachable vertex once per run; support-level observer; reset starts fresh saturation at retained seeds",
+  "revision": 1
+}

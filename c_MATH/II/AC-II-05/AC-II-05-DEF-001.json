@@ -1,0 +1,32 @@
+{
+  "id": "AC-II-05-DEF-001",
+  "title": "Amort-const",
+  "englishTitle": "Amort-const",
+  "domain": "Endliches Zeugenmodell mit aktiver Diagonale; Implikationsordnung",
+  "assumptions": "Endliches Zeugenmodell mit aktiver Diagonale; Implikationsordnung",
+  "statement": "Der kleinste Wegabschluss ist die Summe der nichtleeren Potenzen. Die aktive Diagonale ermöglicht die Idempotenz.",
+  "formulaRefs": [
+    "AC-II-05-FRM-001",
+    "AC-II-05-FRM-002",
+    "AC-II-05-FRM-003"
+  ],
+  "proofRefs": [
+    "AC-II-05-PRF-001"
+  ],
+  "originRefs": [
+    "AC-II-05-SRC-001",
+    "AC-II-05-SRC-002"
+  ],
+  "historicalLabels": [
+    "R-BT"
+  ],
+  "sourcePage": 7,
+  "operationRefs": [
+    "AC-II-01-CFG-005"
+  ],
+  "dependencyRefs": [
+    "AC-II-03-DEF-001",
+    "AC-II-04-DEF-001"
+  ],
+  "counterexampleRefs": []
+}

@@ -1,0 +1,30 @@
+{
+  "id": "AC-III-06-DEF-001",
+  "title": "Gemeinsame Wirkungsverträglichkeit",
+  "englishTitle": "Compatibility of effects",
+  "domain": "Endlicher freier Träger; nichtnegative binäre Wirkungsprofile und vorgegebener Grundwert",
+  "assumptions": "Endlicher freier Träger; nichtnegative binäre Wirkungsprofile und vorgegebener Grundwert",
+  "statement": "Quadratgleichheit und der obere Endwert sichern die Rekonstruktion einer monotonen booleschen Frage.",
+  "formulaRefs": [
+    "AC-III-06-FRM-001",
+    "AC-III-06-FRM-002"
+  ],
+  "proofRefs": [
+    "AC-III-06-PRF-001"
+  ],
+  "originRefs": [
+    "AC-II-05-SRC-001"
+  ],
+  "historicalLabels": [
+    "P03"
+  ],
+  "sourcePage": 19,
+  "operationRefs": [
+    "AC-III-04-CFG-002"
+  ],
+  "dependencyRefs": [
+    "AC-III-04-DEF-001",
+    "AC-III-05-DEF-001"
+  ],
+  "counterexampleRefs": []
+}

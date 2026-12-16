@@ -1,0 +1,8 @@
+{
+  "id": "AC-III-02-THM-001",
+  "statement": "Trennungstiefe, freie Klassenbreite, maximale Paarung und minimale Knotenüberdeckung sind gleich.",
+  "scope": "Endliches freies Zweilesartenmodell mit bipartitem Randgraph H",
+  "proofRefs": [
+    "AC-III-02-PRF-001"
+  ]
+}

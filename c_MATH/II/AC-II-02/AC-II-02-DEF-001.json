@@ -1,0 +1,28 @@
+{
+  "id": "AC-II-02-DEF-001",
+  "title": "Rückerschließung aus der Grenze",
+  "englishTitle": "Reconstruction from a boundary",
+  "domain": "Aktiver Zeuge y in einem Bestand mit Äquivalenz E_T",
+  "assumptions": "Aktiver Zeuge y in einem Bestand mit Äquivalenz E_T",
+  "statement": "Die Einzelgrenze ist leer für eine Singletonklasse und umfasst andernfalls die Klasse.",
+  "formulaRefs": [
+    "AC-II-02-FRM-001"
+  ],
+  "proofRefs": [
+    "AC-II-02-PRF-001"
+  ],
+  "originRefs": [
+    "AC-II-05-SRC-001"
+  ],
+  "historicalLabels": [
+    "R-BT"
+  ],
+  "sourcePage": 8,
+  "operationRefs": [
+    "AC-II-01-CFG-005"
+  ],
+  "dependencyRefs": [
+    "AC-I-06-DEF-001"
+  ],
+  "counterexampleRefs": []
+}

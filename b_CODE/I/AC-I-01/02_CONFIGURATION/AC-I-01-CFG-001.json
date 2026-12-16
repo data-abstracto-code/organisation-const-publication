@@ -1,0 +1,56 @@
+{
+  "id": "AC-I-01-CFG-001",
+  "title": "NET-01 · binäre Paritätskomposition",
+  "subjects": [
+    "AC-I-01",
+    "AC-I-02"
+  ],
+  "inputType": "registrierte Dateien und fest eingestellte Versuchsfälle",
+  "domain": "Binäre Träger und benannte Relationen",
+  "preconditions": [
+    "Python 3.10+ mit aktiven Assertions",
+    "Isoliertes Laufverzeichnis"
+  ],
+  "operation": [
+    "network_test.py"
+  ],
+  "resultType": "strukturierte Versuchsdateien und Laufprotokoll",
+  "expectedInvariant": "Paritätstransport stimmt mit vollständiger Enumeration im geprüften Modell überein.",
+  "boundaryCases": [
+    "Leere oder minimale Träger gemäß dem übernommenen Prüfprogramm, sofern dort erzeugt."
+  ],
+  "commands": [
+    [
+      "network_test.py"
+    ]
+  ],
+  "files": [
+    {
+      "path": "b_CODE/I/AC-I-02/04_VERIFICATION/net01/network_test.py",
+      "workspacePath": "network_test.py",
+      "objectId": "AC-I-02-TST-001"
+    },
+    {
+      "path": "b_CODE/I/AC-I-02/05_RESULT/net01/results.json",
+      "workspacePath": "results.json",
+      "objectId": "AC-I-02-RES-001"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "b_CODE/I/AC-I-02/05_RESULT/net01/results.json",
+      "workspacePath": "results.json",
+      "objectId": "AC-I-02-RES-001",
+      "format": "json"
+    }
+  ],
+  "historicalReference": true,
+  "selfChecking": false,
+  "verificationRefs": [
+    "AC-I-02-TST-001"
+  ],
+  "referenceRefs": [
+    "AC-I-02-RES-001"
+  ],
+  "path": "b_CODE/I/AC-I-01/02_CONFIGURATION/AC-I-01-CFG-001.json"
+}

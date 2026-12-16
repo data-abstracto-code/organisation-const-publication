@@ -1,0 +1,8 @@
+{
+  "id": "AC-II-04-THM-001",
+  "statement": "Alternativen minimieren die Vereinigung. Verkettung minimiert die paarweisen Vereinigungen.",
+  "scope": "Antiketten endlicher Stützen; gemeinsamer Grundträger",
+  "proofRefs": [
+    "AC-II-04-PRF-001"
+  ]
+}

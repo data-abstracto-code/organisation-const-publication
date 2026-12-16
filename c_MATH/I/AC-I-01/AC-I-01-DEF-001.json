@@ -1,0 +1,24 @@
+{
+  "id": "AC-I-01-DEF-001",
+  "title": "Primitive Relation",
+  "englishTitle": "Primitive relation",
+  "domain": "Binäre Träger und benannte Relationen",
+  "assumptions": "Binäre Träger und benannte Relationen",
+  "statement": "N unterscheidet die beiden Werte; E identifiziert sie.",
+  "formulaRefs": [
+    "AC-I-01-FRM-001"
+  ],
+  "proofRefs": [],
+  "originRefs": [
+    "AC-II-05-SRC-001"
+  ],
+  "historicalLabels": [
+    "NET-01"
+  ],
+  "sourcePage": 3,
+  "operationRefs": [
+    "AC-I-01-CFG-001"
+  ],
+  "dependencyRefs": [],
+  "counterexampleRefs": []
+}

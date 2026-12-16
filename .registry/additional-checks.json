@@ -1,0 +1,15 @@
+{
+  "AC-I-03-CFG-003": [
+    [
+      "validate.py"
+    ],
+    [
+      "supplement.py"
+    ]
+  ],
+  "AC-III-03-CFG-001": [
+    [
+      "reproduzieren.py"
+    ]
+  ]
+}

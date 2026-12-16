@@ -1,0 +1,21 @@
+{
+  "study": "n-R-n / Natürliche Organisationskonstanten / 2026-12-10",
+  "status": "fixed before holdout execution; exploratory protocol, not external preregistration",
+  "seed": 10122026,
+  "training": ["Boolean equality chain of length 2", "Boolean mixed equality/inequality chain of length 2", "Boolean inequality triangle"],
+  "candidates": {
+    "P": "XOR transport, connected components, cycle parity; applicable only to binary equality/inequality on Boolean domains without unary constraints",
+    "B": "binary projections followed by diagonal identity and fair path-consistency closure; empty pair => inconsistent; surviving tuples treated as exact for stress test",
+    "E": "exact factor join and existential variable elimination, preserving full intermediate arity"
+  },
+  "holdout": {
+    "signed": "all 3^6=729 absent/equality/inequality simple graphs on 4 Boolean nodes; 80 seeded graphs on 5..8 nodes; selected rings, trees and overlays",
+    "boolean_binary": "all 16^3=4096 binary relation networks on 3 nodes; remove exact training fingerprints",
+    "ternary_binary": "120 seeded networks on 3..6 nodes over domain 0,1,2 plus disequality K4",
+    "hyper": "parity relations, incompatible overlays, selected higher-arity overlaps",
+    "boundary": "exact projection versus constraint deletion; isolated extensions; label and variable permutations"
+  },
+  "queries": "all atomic ordered-state tuples on each unordered pair of distinct variables; all four classes retained; hypernetwork full solutions retained to expose lost higher-order information",
+  "reference": "independent full Cartesian enumeration filtering original constraints",
+  "limits": "finite tested domains only; no physical causal claim; no learned R-update; no identification of any candidate with canonical K_G"
+}

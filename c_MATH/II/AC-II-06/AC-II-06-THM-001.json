@@ -1,0 +1,8 @@
+{
+  "id": "AC-II-06-THM-001",
+  "statement": "Positive Antworten bleiben unter gerichteten Vereinigungen erhalten. Erhaltung bei absteigenden Folgen erfordert genau eine endliche Antikette.",
+  "scope": "Antikette endlicher Stützen auf beliebigem Träger",
+  "proofRefs": [
+    "AC-II-06-PRF-001"
+  ]
+}

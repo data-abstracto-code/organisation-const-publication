@@ -1,0 +1,124 @@
+{
+  "shared_stem_minimal_cores_for_A0_E0": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      3,
+      4
+    ]
+  ],
+  "shared_stem_relaxation_effects": [
+    {
+      "constraint": 0,
+      "new_AE_tuples": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "constraint": 1,
+      "new_AE_tuples": []
+    },
+    {
+      "constraint": 2,
+      "new_AE_tuples": []
+    },
+    {
+      "constraint": 3,
+      "new_AE_tuples": []
+    },
+    {
+      "constraint": 4,
+      "new_AE_tuples": []
+    }
+  ],
+  "state_relabel": {
+    "before": {
+      "AB": 0,
+      "BC": 1,
+      "AC": 1
+    },
+    "flip_B": {
+      "AB": 1,
+      "BC": 0,
+      "AC": 1
+    },
+    "cycle_xor_before": 0,
+    "cycle_xor_after": 0
+  },
+  "B_confusions": {
+    "kein_konsistenter_Zustand -> ausgeschlossen": 78,
+    "kein_konsistenter_Zustand -> frei": 172,
+    "kein_konsistenter_Zustand -> festgelegt": 20,
+    "festgelegt -> frei": 30,
+    "ausgeschlossen -> frei": 58
+  },
+  "higher_arity_queries": [
+    {
+      "n": 3,
+      "parity": 0,
+      "exact_allowed": 4,
+      "binary_relaxation_allowed": 8,
+      "wrongly_retained": 4
+    },
+    {
+      "n": 3,
+      "parity": 1,
+      "exact_allowed": 4,
+      "binary_relaxation_allowed": 8,
+      "wrongly_retained": 4
+    },
+    {
+      "n": 4,
+      "parity": 0,
+      "exact_allowed": 8,
+      "binary_relaxation_allowed": 16,
+      "wrongly_retained": 8
+    },
+    {
+      "n": 4,
+      "parity": 1,
+      "exact_allowed": 8,
+      "binary_relaxation_allowed": 16,
+      "wrongly_retained": 8
+    },
+    {
+      "n": 5,
+      "parity": 0,
+      "exact_allowed": 16,
+      "binary_relaxation_allowed": 32,
+      "wrongly_retained": 16
+    },
+    {
+      "n": 5,
+      "parity": 1,
+      "exact_allowed": 16,
+      "binary_relaxation_allowed": 32,
+      "wrongly_retained": 16
+    },
+    {
+      "n": 6,
+      "parity": 0,
+      "exact_allowed": 32,
+      "binary_relaxation_allowed": 64,
+      "wrongly_retained": 32
+    },
+    {
+      "n": 6,
+      "parity": 1,
+      "exact_allowed": 32,
+      "binary_relaxation_allowed": 64,
+      "wrongly_retained": 32
+    }
+  ]
+}

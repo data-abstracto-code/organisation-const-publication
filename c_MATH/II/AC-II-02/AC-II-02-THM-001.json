@@ -1,0 +1,8 @@
+{
+  "id": "AC-II-02-THM-001",
+  "statement": "Die Einzelgrenze ist leer für eine Singletonklasse und umfasst andernfalls die Klasse.",
+  "scope": "Aktiver Zeuge y in einem Bestand mit Äquivalenz E_T",
+  "proofRefs": [
+    "AC-II-02-PRF-001"
+  ]
+}

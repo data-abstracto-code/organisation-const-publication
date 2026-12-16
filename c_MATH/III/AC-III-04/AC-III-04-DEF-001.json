@@ -1,0 +1,35 @@
+{
+  "id": "AC-III-04-DEF-001",
+  "title": "Eigenbedeutung der Relation",
+  "englishTitle": "Intrinsic significance of a relation",
+  "domain": "Monotone, endlich bezeugbare Frage mit einzeln variierbarer Bedingung r",
+  "assumptions": "Monotone, endlich bezeugbare Frage mit einzeln variierbarer Bedingung r",
+  "statement": "Minimale und maximale Wirkungsbestände erschließen die Stützen und Entzüge, die r enthalten.",
+  "formulaRefs": [
+    "AC-III-04-FRM-001",
+    "AC-III-04-FRM-002",
+    "AC-III-04-FRM-003",
+    "AC-III-04-FRM-004"
+  ],
+  "proofRefs": [
+    "AC-III-04-PRF-001"
+  ],
+  "originRefs": [
+    "AC-II-05-SRC-001",
+    "AC-III-04-SRC-001"
+  ],
+  "historicalLabels": [
+    "P02",
+    "P03"
+  ],
+  "sourcePage": 16,
+  "operationRefs": [
+    "AC-III-04-CFG-001",
+    "AC-III-04-CFG-002"
+  ],
+  "dependencyRefs": [
+    "AC-II-03-DEF-001",
+    "AC-II-07-DEF-001"
+  ],
+  "counterexampleRefs": []
+}

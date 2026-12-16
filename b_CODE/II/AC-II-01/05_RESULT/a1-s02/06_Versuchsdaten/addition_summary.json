@@ -1,0 +1,32 @@
+{
+  "counts": {
+    "gleich/beschnitten": 1028,
+    "erweitert/beschnitten": 4420,
+    "erweitert/gleich": 25104,
+    "gleich/gleich": 5448
+  },
+  "consistent_input": {
+    "gleich/beschnitten": 1028,
+    "erweitert/beschnitten": 4420,
+    "erweitert/gleich": 1780,
+    "gleich/gleich": 440
+  },
+  "first": {
+    "gleich/beschnitten": [
+      156,
+      1156
+    ],
+    "erweitert/beschnitten": [
+      156,
+      2156
+    ],
+    "erweitert/gleich": [
+      156,
+      6156
+    ],
+    "gleich/gleich": [
+      157,
+      1157
+    ]
+  }
+}

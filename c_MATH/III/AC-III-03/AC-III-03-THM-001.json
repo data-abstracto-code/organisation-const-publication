@@ -1,0 +1,8 @@
+{
+  "id": "AC-III-03-THM-001",
+  "statement": "Differenzprofile mit Ausgangsrelation erschließen die Teilbestandsantworten und über Minimierung die Stützenmatrix.",
+  "scope": "Aktive x,y ∈ T ⊆ S und bekannte Ausgangsrelation E_S",
+  "proofRefs": [
+    "AC-III-03-PRF-001"
+  ]
+}

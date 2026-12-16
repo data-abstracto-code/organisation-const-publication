@@ -1,0 +1,40 @@
+{
+  "engine": "Tectonic 0.17.0+20260731",
+  "editions": [
+    {
+      "edition": "de",
+      "path": "aDOKU-space_Gast/Amort-const.pdf",
+      "pages": 44,
+      "sha256": "9fe5b4cfef4d3d7ddd10ecd53dacf22d8338b946229c4dfa8032ec187b012401",
+      "footerPages": 44,
+      "proofPagesPreserved": 24,
+      "subjects": 20,
+      "namedDestinations": 343,
+      "outlineEntries": 12,
+      "links": {
+        "local": 308,
+        "internal": 492,
+        "pinned": 230
+      },
+      "historyTargets": 230
+    },
+    {
+      "edition": "en",
+      "path": ".language/en/Amort-const.pdf",
+      "pages": 44,
+      "sha256": "c8f0ed0bfff731b96f2b6f2208de52bf6388ead9daa3fa98eb72333f8ebe5905",
+      "footerPages": 44,
+      "proofPagesPreserved": 24,
+      "subjects": 20,
+      "namedDestinations": 343,
+      "outlineEntries": 12,
+      "links": {
+        "local": 308,
+        "internal": 492,
+        "pinned": 230
+      },
+      "historyTargets": 230
+    }
+  ],
+  "byteIdenticalRebuild": true
+}

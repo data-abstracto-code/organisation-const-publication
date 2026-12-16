@@ -1,0 +1,9 @@
+{
+  "ports": ["s", "t"],
+  "active": ["a","b"],
+  "modules": [
+    {"ports":["s","m"],"allowed":[[0,0],[1,1]],"guard":["a"]},
+    {"ports":["m","t"],"allowed":[[0,0],[1,1]],"guard":["b"]},
+    {"ports":["s","t"],"allowed":[[0,0],[1,1]],"guard":["c"]}
+  ]
+}

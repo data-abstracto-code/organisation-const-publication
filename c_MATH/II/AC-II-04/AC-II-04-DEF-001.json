@@ -1,0 +1,30 @@
+{
+  "id": "AC-II-04-DEF-001",
+  "title": "Stützenkomposition",
+  "englishTitle": "Support composition",
+  "domain": "Antiketten endlicher Stützen; gemeinsamer Grundträger",
+  "assumptions": "Antiketten endlicher Stützen; gemeinsamer Grundträger",
+  "statement": "Alternativen minimieren die Vereinigung. Verkettung minimiert die paarweisen Vereinigungen.",
+  "formulaRefs": [
+    "AC-II-04-FRM-001",
+    "AC-II-04-FRM-002",
+    "AC-II-04-FRM-003"
+  ],
+  "proofRefs": [
+    "AC-II-04-PRF-001"
+  ],
+  "originRefs": [
+    "AC-II-05-SRC-001"
+  ],
+  "historicalLabels": [
+    "R-BT"
+  ],
+  "sourcePage": 6,
+  "operationRefs": [
+    "AC-II-01-CFG-005"
+  ],
+  "dependencyRefs": [
+    "AC-II-03-DEF-001"
+  ],
+  "counterexampleRefs": []
+}

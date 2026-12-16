@@ -1,0 +1,8 @@
+{
+  "id": "AC-II-01-THM-001",
+  "statement": "A1 unterscheidet innere Gewinnung, universale Differenzierung und Auswertung. Im endlichen Modell sind gemeinsame Seiten genau Klassenvereinigungen.",
+  "scope": "Kanonische A1-Aufgabe; endliches Zweilesartenmodell als gesonderte Verkörperung",
+  "proofRefs": [
+    "AC-II-01-PRF-001"
+  ]
+}

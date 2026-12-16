@@ -1,0 +1,27 @@
+{
+  "project": "AC",
+  "title": "Amort-const",
+  "revision": 1,
+  "sourceCommit": "b0ade3881cc59e0b584baa6fea6e236f6e8d29f6",
+  "releaseStatus": "PRIVATE_REVIEW_REQUIRED",
+  "idPattern": "^AC-(I|II|III)-\\d{2}-[A-Z]{3}-\\d{3}$",
+  "centralSubject": "AC-II-05",
+  "centralDefinition": "AC-II-05-DEF-001",
+  "centralFormula": "AC-II-05-FRM-001",
+  "scientificStates": [
+    "DEFINITION",
+    "PROVEN_THEOREM",
+    "LEMMA",
+    "DERIVATION",
+    "EXPERIMENTAL_RESULT",
+    "COUNTEREXAMPLE",
+    "MODEL_ASSUMPTION",
+    "OPEN_HYPOTHESIS",
+    "POSSIBLE_APPLICATION"
+  ],
+  "publicationSections": {
+    "a01": "DOKU",
+    "b02": "CODE",
+    "c03": "MATH"
+  }
+}

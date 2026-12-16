@@ -1,0 +1,199 @@
+\section{Amort-const as the subject}
+\hypertarget{constant}{}\subjects{AC-II-05,AC-II-03,AC-II-04}
+Which connection survives the removal of a witness? Two structures may connect precisely the same pairs. Restriction reveals what each connection requires.
+
+Let $M$ be the matrix of immediate bonds in the finite R-BT model. For each pair $(x,y)$, $K_{xy}$ contains all inclusion-minimal sets of witnesses supporting a path from $x$ to $y$.
+\begin{equation*}\hyperlink{formula-AC-II-05-FRM-001}{K=\mu Z.(M\oplus MZ).}\tag*{\scriptsize\formula{AC-II-05-FRM-001}}\end{equation*}
+The symbol $\mu$ selects the least solution in the implication order. Alternatives unite the families and discard redundant supersets. Composition first combines the requirements of both path segments. Section IV derives the matrix from these operations.
+
+Suppose two paths from $x$ to $y$ pass through $u$ or $v$, with no direct bond and no smaller supports. The sets $\{x,u,y\}$ and $\{x,v,y\}$ suffice. Removing $u$ leaves the path through $v$. Removing both breaks the connection. The same matrix answers all three questions.
+
+The constant belongs to a fixed structure. A1 asks for the internal order of an object in general. Its realisation as a support matrix assumes the path semantics specified here. Extension to other natural structures remains open.
+
+\section{Mathematical starting point}
+
+\subjects{AC-I-01,AC-I-02,AC-I-03}
+It is one thing to describe the order of a structure, and another to determine wherein that order consists. The present connection does not disclose all connections that hold under a different partial binding.
+
+The inquiry originates in the Natural Realisation Neuron (n-R-n). Local continuation is distinguished from joint realisability. For binary carriers, $a\ne b$ and $b\ne c$ determine the relation $a=c$, while the individual values remain free. The composition $N\circ N=E$ is established mathematics; the acquisition here is the separation of relational determinacy from individual realisation.
+
+NRN-NET-01 compares a parity rule fixed in advance with local continuation and exhaustive enumeration: 127 networks, 8,366 queries, and no reported discrepancy within the binary, total, reversible relation class. NRN-NET-02 introduces partial directed translations. On an odd negation cycle, each individual translation is executable, but a simultaneous assignment is impossible. Local continuation and joint realisability must therefore be distinguished.
+
+\textbf{Acquisition I.} Order must be determined through possible relations and their joint witnesses, rather than through individual realisations alone.
+
+
+
+
+
+\subjects{AC-I-03,AC-I-04,AC-I-05,AC-II-01}
+Let $X\subseteq\prod_i X_i$ be the set of simultaneously admissible assignments. A visible assignment $a$ on $I$ is admissible precisely when a common completion $z$ exists:
+
+\begin{equation*}\hyperlink{formula-AC-I-03-FRM-001}{a\in\pi_I(X)\iff\exists z:(a,z)\in X.}\tag*{\scriptsize\formula{AC-I-03-FRM-001}}\end{equation*}
+
+Separate local witnesses cannot replace a joint witness. The subsequent path order consequently starts from jointly compatible complete witnesses; it is not a general solver for arbitrary constraint systems.
+
+The tasks of A1 remain functionally distinct:
+
+\begin{equation*}\hyperlink{formula-AC-II-01-FRM-004}{K_G=D_{\mathrm{innen}}(T_G),\qquad \mathcal C_G=\mathcal D_{\mathrm{univ}}(\Omega\mid K_G),\qquad W_n(d)=V(d\mid K_G,A_n).}\tag*{\scriptsize\formula{AC-II-01-FRM-004}}\end{equation*}
+
+Intrinsic determination obtains the constant structure. Evaluation discloses the domain under that determination. The three operations do not prescribe a temporal sequence of emergence.
+
+
+
+\section{Methods and discovery}
+\subjects{AC-I-05,AC-I-06,AC-II-01,AC-II-02}
+The subject is not acquired by naming it. The methods are brought to bear on the same primitive configuration.
+
+Let $S$ be a set of witnesses with two fixed readings $u,v$. For each $T\subseteq S$, let $E_u,E_v$ denote the corresponding equality relations. The sides admissible under both readings are
+
+\begin{equation*}\hyperlink{formula-AC-II-01-FRM-005}{\mathcal I_T=\{A\subseteq T:E_u|_T[A]=A=E_v|_T[A]\}.}\tag*{\scriptsize\formula{AC-II-01-FRM-005}}\end{equation*}
+
+The least equivalence $E_T$ containing both restricted relations arises by finite composition. Its classes are the indivisible units of joint readability. A side in $\mathcal I_T$ is therefore precisely a union of these classes. The method of varying subsets, informed by zigzag persistence, reveals their changes. Joint saturation, related to formal concept analysis, determines what is changing.
+
+Rough-set evaluation brings the two sides of one form together:
+
+\begin{equation*}\hyperlink{formula-AC-I-06-FRM-001}{\partial_T A=E_T[A]\cap E_T[T\setminus A].}\tag*{\scriptsize\formula{AC-I-06-FRM-001}}\end{equation*}
+
+For $y\in T$, only its own class can meet both the singleton $\{y\}$ and its complement. If the class is a singleton, the boundary is empty; otherwise it is the entire class. Hence
+
+\begin{equation*}\hyperlink{formula-AC-II-02-FRM-001}{[y]_T=\{y\}\cup\partial_T\{y\}.}\tag*{\scriptsize\formula{AC-II-02-FRM-001}}\end{equation*}
+
+\textbf{Acquisition II.} Under this semantics, the indeterminacy of a singleton assertion contains the complete relational class. The family of singleton boundaries recovers the entire class order. Provenance algebra will now disclose the minimal prerequisites that carry that order across varying subsets.
+
+
+
+\section{Intrinsic determination of the constant}
+\subjects{AC-II-03,AC-II-04,AC-II-05}
+Two structures may have the same connection in the full set, although in one of them the connection requires an additional witness. Only evaluation across all subsets distinguishes them. Let $f_q(T)$ be the positive path answer to a pair query $q$. It is monotone and finitely witnessed. The family $H_q=\min_{\subseteq}\{T:f_q(T)=1\}$ of minimal supports contains its complete information:
+
+\begin{equation*}\hyperlink{formula-AC-II-03-FRM-002}{f_q(T)=1\iff\exists h\in H_q:h\subseteq T.}\tag*{\scriptsize\formula{AC-II-03-FRM-002}}\end{equation*}
+
+For antichains of finite supports, alternatives and joint prerequisites are composed by
+
+\begin{equation*}\hyperlink{formula-AC-II-04-FRM-003}{H\oplus J=\min_{\subseteq}(H\cup J),\qquad H\otimes J=\min_{\subseteq}\{h\cup j:h\in H,j\in J\}.}\tag*{\scriptsize\formula{AC-II-04-FRM-003}}\end{equation*}
+
+The primitive matrix $M$ records immediate bindings: $\{\{x\}\}$ on the active diagonal, $\{\{x,y\}\}$ for distinct adjacent witnesses, and $\varnothing$ otherwise.
+
+Every nonempty path is either an immediate binding or an immediate binding followed by a further nonempty path. The required closure must therefore be the least solution of $Z=M\oplus MZ$. Iteration from the empty matrix yields
+
+\begin{equation*}\hyperlink{formula-AC-II-05-FRM-003}{Z_k=\bigoplus_{j=1}^k M^j,\qquad K=\bigoplus_{j\ge1}M^j=\mu Z.(M\oplus MZ).}\tag*{\scriptsize\formula{AC-II-05-FRM-003}}\end{equation*}
+
+Every other solution contains all finite powers by induction. The displayed sum itself solves the equation and is consequently the least solution. Composition gives $K^2\le K$ in the implication order; the active diagonal extends a path without further prerequisites, giving $K\le K^2$. Thus $K^2=K$.
+
+\textbf{Acquisition III.} Within the R-BT model, Amort-const is the canonical support matrix, not a numerical parameter. It persists for a fixed fundamental structure while its evaluations change. Averanz means persistence despite transformation, not immutability of every answer.
+
+
+
+\section{Recursive determination of difference}
+\subsection{Recursive determination of difference}
+\subjects{AC-III-01,AC-III-02}
+Preserve a subset $B$ and denote by $C_T(B)$ the union of classes in $T$ that meet $B$. For $B\subseteq T\subseteq S$, the set newly separated by the narrower binding is
+
+\begin{equation*}\hyperlink{formula-AC-III-01-FRM-001}{D_{T,S}(B)=(T\cap C_S(B))\setminus C_T(B).}\tag*{\scriptsize\formula{AC-III-01-FRM-001}}\end{equation*}
+
+From $C_R(B)\subseteq C_T(B)\subseteq C_S(B)$ for $B\subseteq R\subseteq T\subseteq S$, a disjoint decomposition gives
+
+\begin{equation*}\hyperlink{formula-AC-III-01-FRM-002}{D_{R,S}(B)=D_{R,T}(B)\,\dot\cup\, (R\cap D_{T,S}(B)).}\tag*{\scriptsize\formula{AC-III-01-FRM-002}}\end{equation*}
+
+Difference is therefore itself composable. The first term contains the newly arising separation; the second contains the earlier separation retained within the narrower subset.
+
+In the finite two-reading model, let $H$ be the bipartite boundary graph of witnesses in $C_S(B)$ that share no boundary value with $B$. Under free selection of subsets,
+
+\begin{equation*}\hyperlink{formula-AC-III-02-FRM-001}{d(S,B)=w(S,B)=\nu(H)=\tau(H).}\tag*{\scriptsize\formula{AC-III-02-FRM-001}}\end{equation*}
+
+Here $d$ is the greatest number of effective separation steps, $w$ the greatest number of B-free classes, $\nu$ a maximum matching and $\tau$ a minimum vertex cover. Representatives of distinct free classes form a matching; a matching can be retained as separate classes alongside B. Representatives of successive effective separations share no boundary value with one another or B. Hence $d\le\nu$. Conversely, start with B and a maximum matching, adding witnesses along the boundary of the reached region. Each addition already meets that region and can attach at most one still separate matching class through its other boundary value. Each selected class is thus attached in its own effective step; reversing the sequence gives $d\ge\nu$. The last equality is Kőnig's theorem.
+
+\textbf{Acquisition IV.} Separability acquires a mathematical depth of its own. The theorem concerns the finite freely varying two-reading model, not the number of temporal or arithmetic iterations.
+
+
+
+\subsection{Reconstruction of order}
+\subjects{AC-III-03}
+The recursive difference object must not be identified with the initial order. For active $x,y\in T$, preserve the singleton $B=\{y\}$:
+
+\begin{equation*}\hyperlink{formula-AC-III-03-FRM-002}{xE_Ty\iff xE_Sy\ \land\ x\notin D_{T,S}(\{y\}).}\tag*{\scriptsize\formula{AC-III-03-FRM-002}}\end{equation*}
+
+The forward implication follows from preservation of connections under enlargement; the reverse implication follows from the definition of D. The initial relation together with all these separation data reconstructs every pair answer and, by minimising the positive subsets, K. Conversely, evaluation of K determines each of these differences.
+
+The initial relation cannot be omitted: distinct orders with no effective separations may yield the same empty difference profiles. Difference alone is insufficient without the common initial determination.
+
+\textbf{Acquisition V.} Constant and recursive separation determine one another when the initial order is retained.
+
+
+
+\section{Support, removal and intrinsic significance}
+\subsection{Finiteness and complemented existence}
+\subjects{AC-II-06,AC-II-07}
+Every positive path answer has a finite support. Consequently it is preserved under nonempty upward-directed unions: a finite support in the union already lies in a common upper member. For descending sequences, finiteness of an individual support is insufficient. A finite family of minimal supports is necessary and sufficient. If the family is finite and every stage is positive, at least one support survives. If it is infinite, select distinct finite supports and, diagonally, a subsequence whose membership of each witness eventually stabilises. The unions of successive tails each contain a support; their intersection cannot contain a minimal support, for that finite support would eventually lie in every selected support and by minimality would have to equal it.
+
+For a monotone, finitely witnessed query $f$, let $H$ be the minimal positive supports and $C$ the minimal withdrawals. A withdrawal must meet every support. Conversely, every hitting set prevents a positive answer on its complement. In ordinary set theory with choice, writing $b$ for the blocker of minimal hitting sets,
+
+\begin{equation*}\hyperlink{formula-AC-II-07-FRM-001}{C=b(H),\qquad H=b(C).}\tag*{\scriptsize\formula{AC-II-07-FRM-001}}\end{equation*}
+
+The reverse reconstruction follows because every negative subset has a minimal withdrawal in its complement. On an infinite carrier, withdrawals may be infinite; each positive support remains finite.
+
+\textbf{Acquisition VI.} The conditions of persistence and withdrawal are two mutually reconstructible determinations of the same query.
+
+
+
+\subsection{The relation as the subject of its significance}
+\subjects{AC-III-04}
+Let $r$ be an identified, independently variable condition in the carrier $U$, and $T\subseteq U\setminus\{r\}$. Its domain of influence is
+
+\begin{equation*}\hyperlink{formula-AC-III-04-FRM-001}{D_r^f=\{T:f(T)=0,\ f(T\cup\{r\})=1\}.}\tag*{\scriptsize\formula{AC-III-04-FRM-001}}\end{equation*}
+
+For monotone, finitely witnessed queries, the reconstruction identities are
+
+\begin{equation*}\hyperlink{formula-AC-III-04-FRM-003}{\{h\in H:r\in h\}=\{L\cup\{r\}:L\in\min D_r^f\},}\tag*{\scriptsize\formula{AC-III-04-FRM-003}}\end{equation*}
+
+\begin{equation*}\hyperlink{formula-AC-III-04-FRM-004}{\{c\in C:r\in c\}=\{U\setminus R:R\in\max D_r^f\}.}\tag*{\scriptsize\formula{AC-III-04-FRM-004}}\end{equation*}
+
+Indeed, removing r from a minimal support containing it produces a minimal influential subset. Conversely, after adding r, every minimal influential subset has a minimal support that must contain r. Dually, the complement of a minimal withdrawal containing r is a maximal influential subset. Monotonicity places the entire domain of influence between its lower and upper boundaries.
+
+A relation is thus not determined by its endpoints alone. Where a single realisation of a multiply realised edge is not identifiable, the same recorded order may admit different effects of deletion. The intervention must belong to the comparison semantics.
+
+\textbf{Acquisition VII.} The difference between two answers contains precisely the part of the families of justifications in which the relation participates. Its intrinsic significance is obtained from its possible configurations.
+
+
+
+\subsection{Recursion of significance}
+\subjects{AC-III-05,AC-III-06}
+With $\Delta_r f(T)=f(T\cup\{r\})-f(T)$, influence itself becomes the subject of a further difference:
+
+\begin{equation*}\hyperlink{formula-AC-III-05-FRM-002}{\Delta_s\Delta_r f(T)=f(T\cup\{r,s\})-f(T\cup\{s\})-f(T\cup\{r\})+f(T).}\tag*{\scriptsize\formula{AC-III-05-FRM-002}}\end{equation*}
+
+For monotone Boolean queries, a value +1 means both conditions are jointly necessary; a value \ensuremath{-}1 means either can replace the other in that configuration. The sign +1 occurs somewhere precisely when a minimal support contains both conditions; \ensuremath{-}1 precisely when a minimal withdrawal contains both. The four corner values are respectively 0001 and 0111. The relevant minimal support or minimal withdrawal supplies the converse.
+
+For a finite set J of distinct conditions,
+
+\begin{equation*}\hyperlink{formula-AC-III-05-FRM-003}{\Delta_J f(T)=\sum_{I\subseteq J}(-1)^{|J|-|I|}f(T\cup I),\qquad T\cap J=\varnothing.}\tag*{\scriptsize\formula{AC-III-05-FRM-003}}\end{equation*}
+
+The formula follows by induction on J; the order of differences is immaterial. Higher differences remain signed. The monotone support calculus of the initial query does not automatically apply to every higher difference.
+
+The query can be recovered from its base value and all individual influences. Along an enumeration $T_i=\{r_1,\ldots,r_i\}$, the sum telescopes:
+
+\begin{equation*}\hyperlink{formula-AC-III-06-FRM-001}{f(T)=f(\varnothing)+\sum_i\Delta_{r_i}f(T_{i-1}).}\tag*{\scriptsize\formula{AC-III-06-FRM-001}}\end{equation*}
+
+On a finite freely variable carrier, candidate profiles are compatible with a monotone Boolean query having the given base value precisely when their sums agree on every addition square and the base value plus the sum over the full carrier is at most one. Adjacent transpositions then make the sum independent of path, and the nonnegativity of the profiles ensures Boolean values. For infinite carriers, the finitely witnessed extension must additionally be respected.
+
+\textbf{Acquisition VIII.} The common configuration mutually constrains intrinsic significances; their compatible totality and the base answer recover the query. A family of such queries becomes a path order only with additional relational conditions.
+
+
+
+\section{Scope and limitations}
+
+The operations employed are related to graph theory, provenance semirings, rough-set theory, formal concept analysis, zigzag persistence, matching and covering theory, and discrete differences and Möbius inversion. The work does not claim to have discovered these fields. Its own subject of investigation is the joint reconstruction of path support, boundary determination, recursive separability and intrinsic significance under a specified semantics.
+
+The constant is mathematically determined within the model. Its universal natural validity and scientific priority are separate research questions. Relational significance here denotes a precise influence on named queries, not a general theory of consciousness or a physical law of causality.
+
+\textbf{Closing determination.} The discovery lies not merely in a closure operation, but in the demonstrated relationship of distinct determinations through which the relation itself becomes the subject of its further differentiation.
+
+
+
+\section{Further possible applications}
+\subjects{AC-III-07}
+One possible application compares arithmetic paths. COL examines when two difference traces under the same iteration rule coincide and which separations persist. The finite checks concern selected classes. The Collatz conjecture remains open.
+
+\paragraph{Levels of evidence.} AC identifiers connect definitions and theorems to the proof register. An experiment checks the stated finite cases. Run records describe reproduction and any differences.
+\paragraph{Running the experiments.} In the repository, \texttt{python -m ac list} lists the configurations. \texttt{run}, \texttt{verify} and \texttt{reproduce} accept a subject identifier or a configuration identifier. \texttt{verify-all} executes all registered checks. Each run has its own identifier, input hashes, logs and results.
+\paragraph{Provenance.} Natural Realisation Neuron supplied the original question about local continuation and joint witnesses. The retained programs operate on explicitly named finite relations. The register identifies computational evidence and mathematical proofs.

@@ -1,0 +1,28 @@
+{
+  "id": "AC-I-02-DEF-001",
+  "title": "Relationale Komposition",
+  "englishTitle": "Relational composition",
+  "domain": "Binäre, totale und reversible Übersetzungen",
+  "assumptions": "Binäre, totale und reversible Übersetzungen",
+  "statement": "Entlang eines Weges addieren sich die Paritäten modulo zwei.",
+  "formulaRefs": [
+    "AC-I-02-FRM-001"
+  ],
+  "proofRefs": [
+    "AC-I-02-PRF-001"
+  ],
+  "originRefs": [
+    "AC-II-05-SRC-001"
+  ],
+  "historicalLabels": [
+    "NET-01"
+  ],
+  "sourcePage": 3,
+  "operationRefs": [
+    "AC-I-01-CFG-001"
+  ],
+  "dependencyRefs": [
+    "AC-I-01-DEF-001"
+  ],
+  "counterexampleRefs": []
+}

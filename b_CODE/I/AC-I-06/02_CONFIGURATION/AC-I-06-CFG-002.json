@@ -1,0 +1,41 @@
+{
+  "id": "AC-I-06-CFG-002",
+  "title": "A1 · Teilbindung und gemeinsame Auswahl",
+  "subjects": [
+    "AC-I-06"
+  ],
+  "inputType": "registrierte Dateien und fest eingestellte Versuchsfälle",
+  "domain": "Teilbestand T und eine Äquivalenz E_T",
+  "preconditions": [
+    "Python 3.10+ mit aktiven Assertions",
+    "Isoliertes Laufverzeichnis"
+  ],
+  "operation": [
+    "A1_Pruefung_Teilbindung.py"
+  ],
+  "resultType": "strukturierte Versuchsdateien und Laufprotokoll",
+  "expectedInvariant": "Die Assert-Prüfung prüft Verfeinerung und gemeinsame Aussagenauswahl.",
+  "boundaryCases": [
+    "Leere oder minimale Träger gemäß dem übernommenen Prüfprogramm, sofern dort erzeugt."
+  ],
+  "commands": [
+    [
+      "A1_Pruefung_Teilbindung.py"
+    ]
+  ],
+  "files": [
+    {
+      "path": "b_CODE/I/AC-I-06/04_VERIFICATION/partial-binding/A1_Pruefung_Teilbindung.py",
+      "workspacePath": "A1_Pruefung_Teilbindung.py",
+      "objectId": "AC-I-06-TST-001"
+    }
+  ],
+  "outputs": [],
+  "historicalReference": false,
+  "selfChecking": true,
+  "verificationRefs": [
+    "AC-I-06-TST-001"
+  ],
+  "referenceRefs": [],
+  "path": "b_CODE/I/AC-I-06/02_CONFIGURATION/AC-I-06-CFG-002.json"
+}

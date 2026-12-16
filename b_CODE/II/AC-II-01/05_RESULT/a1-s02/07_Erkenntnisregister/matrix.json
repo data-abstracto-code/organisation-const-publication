@@ -1,0 +1,287 @@
+{
+  "exist>exist": null,
+  "exist>self": [
+    12,
+    14
+  ],
+  "exist>reach": [
+    12,
+    14
+  ],
+  "exist>cores": [
+    12,
+    14
+  ],
+  "exist>clipping": [
+    12,
+    14
+  ],
+  "exist>recur": [
+    33,
+    36
+  ],
+  "exist>boundary": [
+    12,
+    14
+  ],
+  "exist>sym": [
+    54,
+    57
+  ],
+  "exist>joint": [
+    12,
+    14
+  ],
+  "self>exist": [
+    3,
+    4
+  ],
+  "self>self": null,
+  "self>reach": [
+    3,
+    5
+  ],
+  "self>cores": [
+    3,
+    4
+  ],
+  "self>clipping": [
+    3,
+    4
+  ],
+  "self>recur": [
+    157,
+    393
+  ],
+  "self>boundary": [
+    3,
+    4
+  ],
+  "self>sym": [
+    7,
+    8
+  ],
+  "self>joint": [
+    3,
+    4
+  ],
+  "reach>exist": [
+    0,
+    1
+  ],
+  "reach>self": [
+    0,
+    1
+  ],
+  "reach>reach": null,
+  "reach>cores": [
+    0,
+    1
+  ],
+  "reach>clipping": [
+    0,
+    1
+  ],
+  "reach>recur": null,
+  "reach>boundary": [
+    0,
+    1
+  ],
+  "reach>sym": [
+    664,
+    764
+  ],
+  "reach>joint": [
+    0,
+    1
+  ],
+  "cores>exist": [
+    0,
+    2
+  ],
+  "cores>self": [
+    0,
+    2
+  ],
+  "cores>reach": [
+    0,
+    2
+  ],
+  "cores>cores": null,
+  "cores>clipping": [
+    18,
+    19
+  ],
+  "cores>recur": [
+    0,
+    2
+  ],
+  "cores>boundary": [
+    17,
+    1156
+  ],
+  "cores>sym": [
+    7,
+    8
+  ],
+  "cores>joint": [
+    0,
+    2
+  ],
+  "clipping>exist": [
+    0,
+    2
+  ],
+  "clipping>self": [
+    0,
+    2
+  ],
+  "clipping>reach": [
+    0,
+    2
+  ],
+  "clipping>cores": [
+    17,
+    167
+  ],
+  "clipping>clipping": null,
+  "clipping>recur": [
+    0,
+    2
+  ],
+  "clipping>boundary": [
+    17,
+    1156
+  ],
+  "clipping>sym": [
+    7,
+    8
+  ],
+  "clipping>joint": [
+    0,
+    2
+  ],
+  "recur>exist": [
+    0,
+    1
+  ],
+  "recur>self": [
+    0,
+    1
+  ],
+  "recur>reach": [
+    3,
+    5
+  ],
+  "recur>cores": [
+    0,
+    1
+  ],
+  "recur>clipping": [
+    0,
+    1
+  ],
+  "recur>recur": null,
+  "recur>boundary": [
+    0,
+    1
+  ],
+  "recur>sym": [
+    6,
+    8
+  ],
+  "recur>joint": [
+    0,
+    1
+  ],
+  "boundary>exist": [
+    0,
+    2
+  ],
+  "boundary>self": [
+    0,
+    2
+  ],
+  "boundary>reach": [
+    0,
+    2
+  ],
+  "boundary>cores": [
+    6,
+    9
+  ],
+  "boundary>clipping": [
+    6,
+    9
+  ],
+  "boundary>recur": [
+    0,
+    2
+  ],
+  "boundary>boundary": null,
+  "boundary>sym": [
+    7,
+    8
+  ],
+  "boundary>joint": [
+    0,
+    2
+  ],
+  "sym>exist": [
+    0,
+    1
+  ],
+  "sym>self": [
+    0,
+    1
+  ],
+  "sym>reach": [
+    0,
+    2
+  ],
+  "sym>cores": [
+    0,
+    1
+  ],
+  "sym>clipping": [
+    0,
+    1
+  ],
+  "sym>recur": [
+    0,
+    2
+  ],
+  "sym>boundary": [
+    0,
+    1
+  ],
+  "sym>sym": null,
+  "sym>joint": [
+    0,
+    1
+  ],
+  "joint>exist": [
+    17,
+    157
+  ],
+  "joint>self": [
+    64,
+    65
+  ],
+  "joint>reach": null,
+  "joint>cores": [
+    17,
+    167
+  ],
+  "joint>clipping": null,
+  "joint>recur": null,
+  "joint>boundary": [
+    17,
+    1156
+  ],
+  "joint>sym": [
+    664,
+    764
+  ],
+  "joint>joint": null
+}

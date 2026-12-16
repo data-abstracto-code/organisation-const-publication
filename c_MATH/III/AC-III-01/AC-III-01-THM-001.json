@@ -1,0 +1,8 @@
+{
+  "id": "AC-III-01-THM-001",
+  "statement": "Verbindungen, die bei Einschränkung wegfallen, bilden die Trennungsmenge. Über drei geschachtelte Bestände zerfällt sie disjunkt.",
+  "scope": "B ⊆ T ⊆ S mit festen Lesarten und erhaltenem Bezug B",
+  "proofRefs": [
+    "AC-III-01-PRF-001"
+  ]
+}

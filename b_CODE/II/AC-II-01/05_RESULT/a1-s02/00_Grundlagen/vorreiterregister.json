@@ -1,0 +1,69 @@
+{
+  "NET01": {
+    "assignments": 102592,
+    "valid": 328,
+    "queries": 8366,
+    "k_errors": 0,
+    "runtime_errors": 0,
+    "consistency_errors": 0,
+    "complement_errors": 0,
+    "copresent_both": 6482,
+    "cases": 127,
+    "inconsistent_cases": 43,
+    "counts": {
+      "excluded": 2187,
+      "fixed": 2187,
+      "inconsistent": 3186,
+      "free": 806
+    }
+  },
+  "NET02": {
+    "graphs": 11100,
+    "structural_path": 23391,
+    "ordered_pair_queries": 26600,
+    "global_inconsistent_queries": 21948,
+    "kstar_vs_global_mismatch": 3060
+  },
+  "PBE": {
+    "networks": 5087,
+    "queries": 84486,
+    "P_queries": 24200,
+    "P_mismatches": 0,
+    "B_mismatches": 358,
+    "E_mismatches": 0
+  },
+  "S01": {
+    "groups": [
+      {
+        "n": 3,
+        "p": 2,
+        "systems": 106,
+        "queries": 2756
+      },
+      {
+        "n": 2,
+        "p": 3,
+        "systems": 301,
+        "queries": 4515
+      }
+    ],
+    "rings": [
+      {
+        "n": 3,
+        "queries": 26
+      },
+      {
+        "n": 4,
+        "queries": 80
+      },
+      {
+        "n": 5,
+        "queries": 242
+      },
+      {
+        "n": 6,
+        "queries": 728
+      }
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "AC-III-01-CFG-001",
+  "title": "A1-RD · Rekursion und Trennungstiefe",
+  "subjects": [
+    "AC-III-01",
+    "AC-III-02"
+  ],
+  "inputType": "registrierte Dateien und fest eingestellte Versuchsfälle",
+  "domain": "B ⊆ T ⊆ S mit festen Lesarten und erhaltenem Bezug B",
+  "preconditions": [
+    "Python 3.10+ mit aktiven Assertions",
+    "Isoliertes Laufverzeichnis"
+  ],
+  "operation": [
+    "A1_RD_Pruefung.py"
+  ],
+  "resultType": "strukturierte Versuchsdateien und Laufprotokoll",
+  "expectedInvariant": "Rekursive und direkte Referenzen stimmen im historischen Prüfraum überein.",
+  "boundaryCases": [
+    "Leere oder minimale Träger gemäß dem übernommenen Prüfprogramm, sofern dort erzeugt."
+  ],
+  "commands": [
+    [
+      "A1_RD_Pruefung.py"
+    ]
+  ],
+  "files": [
+    {
+      "path": "b_CODE/III/AC-III-02/05_RESULT/depth/A1_RD_Ergebnisse.json",
+      "workspacePath": "A1_RD_Ergebnisse.json",
+      "objectId": "AC-III-02-RES-001"
+    },
+    {
+      "path": "b_CODE/III/AC-III-02/04_VERIFICATION/depth/A1_RD_Pruefung.py",
+      "workspacePath": "A1_RD_Pruefung.py",
+      "objectId": "AC-III-02-TST-001"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "b_CODE/III/AC-III-02/05_RESULT/depth/A1_RD_Ergebnisse.json",
+      "workspacePath": "A1_RD_Ergebnisse.json",
+      "objectId": "AC-III-02-RES-001",
+      "format": "json"
+    }
+  ],
+  "historicalReference": true,
+  "selfChecking": false,
+  "verificationRefs": [
+    "AC-III-02-TST-001"
+  ],
+  "referenceRefs": [
+    "AC-III-02-RES-001"
+  ],
+  "path": "b_CODE/III/AC-III-01/02_CONFIGURATION/AC-III-01-CFG-001.json"
+}

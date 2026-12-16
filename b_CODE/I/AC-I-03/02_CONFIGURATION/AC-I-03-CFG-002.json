@@ -1,0 +1,54 @@
+{
+  "id": "AC-I-03-CFG-002",
+  "title": "NET-02 · lokale Fortsetzung und globale Projektion",
+  "subjects": [
+    "AC-I-03",
+    "AC-I-04"
+  ],
+  "inputType": "registrierte Dateien und fest eingestellte Versuchsfälle",
+  "domain": "Endliches Produkt mit relationalen Bedingungen auf Teilträgern",
+  "preconditions": [
+    "Python 3.10+ mit aktiven Assertions",
+    "Isoliertes Laufverzeichnis"
+  ],
+  "operation": [
+    "run.py"
+  ],
+  "resultType": "strukturierte Versuchsdateien und Laufprotokoll",
+  "expectedInvariant": "Lokale und globale Aussagen behalten im Gegenbefund unterschiedliche Paarmengen.",
+  "boundaryCases": [
+    "Leere oder minimale Träger gemäß dem übernommenen Prüfprogramm, sofern dort erzeugt."
+  ],
+  "commands": [
+    [
+      "run.py"
+    ]
+  ],
+  "files": [
+    {
+      "path": "b_CODE/I/AC-I-04/05_RESULT/net02/results.json",
+      "workspacePath": "results.json",
+      "objectId": "AC-I-04-RES-001"
+    },
+    {
+      "path": "b_CODE/I/AC-I-04/01_OPERATION/net02/run.py",
+      "workspacePath": "run.py",
+      "objectId": "AC-I-04-COD-001"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "b_CODE/I/AC-I-04/05_RESULT/net02/results.json",
+      "workspacePath": "results.json",
+      "objectId": "AC-I-04-RES-001",
+      "format": "json"
+    }
+  ],
+  "historicalReference": true,
+  "selfChecking": false,
+  "verificationRefs": [],
+  "referenceRefs": [
+    "AC-I-04-RES-001"
+  ],
+  "path": "b_CODE/I/AC-I-03/02_CONFIGURATION/AC-I-03-CFG-002.json"
+}

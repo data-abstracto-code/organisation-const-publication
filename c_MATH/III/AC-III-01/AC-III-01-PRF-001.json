@@ -1,0 +1,9 @@
+{
+  "id": "AC-III-01-PRF-001",
+  "source": "AC-II-05-SRC-001",
+  "page": 9,
+  "theorem": "AC-III-01-THM-001",
+  "locator": "AC-PP-001 v0.5, S. 9, Satz V",
+  "scope": "B ⊆ T ⊆ S mit festen Lesarten und erhaltenem Bezug B",
+  "pageEnd": 9
+}

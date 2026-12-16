@@ -1,0 +1,8 @@
+{
+  "id": "AC-I-02-THM-001",
+  "statement": "Entlang eines Weges addieren sich die Paritäten modulo zwei.",
+  "scope": "Binäre, totale und reversible Übersetzungen",
+  "proofRefs": [
+    "AC-I-02-PRF-001"
+  ]
+}

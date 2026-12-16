@@ -1,0 +1,9 @@
+{
+  "id": "AC-III-02-PRF-001",
+  "source": "AC-II-05-SRC-001",
+  "page": 10,
+  "theorem": "AC-III-02-THM-001",
+  "locator": "AC-PP-001 v0.5, S. 10, Satz VI",
+  "scope": "Endliches freies Zweilesartenmodell mit bipartitem Randgraph H",
+  "pageEnd": 10
+}

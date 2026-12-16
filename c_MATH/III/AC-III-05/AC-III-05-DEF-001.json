@@ -1,0 +1,31 @@
+{
+  "id": "AC-III-05-DEF-001",
+  "title": "Höhere Differenzen",
+  "englishTitle": "Higher differences",
+  "domain": "Endliche Menge J unterschiedlicher, variierbarer Bedingungen disjunkt zu T",
+  "assumptions": "Endliche Menge J unterschiedlicher, variierbarer Bedingungen disjunkt zu T",
+  "statement": "Iterierte Differenzen sind vorzeichenbehaftet und unabhängig von der Reihenfolge. Die zweite Differenz unterscheidet gemeinsame Notwendigkeit und Ersetzbarkeit.",
+  "formulaRefs": [
+    "AC-III-05-FRM-001",
+    "AC-III-05-FRM-002",
+    "AC-III-05-FRM-003"
+  ],
+  "proofRefs": [
+    "AC-III-05-PRF-001"
+  ],
+  "originRefs": [
+    "AC-II-05-SRC-001",
+    "AC-III-05-SRC-001"
+  ],
+  "historicalLabels": [
+    "P03"
+  ],
+  "sourcePage": 17,
+  "operationRefs": [
+    "AC-III-04-CFG-002"
+  ],
+  "dependencyRefs": [
+    "AC-III-04-DEF-001"
+  ],
+  "counterexampleRefs": []
+}

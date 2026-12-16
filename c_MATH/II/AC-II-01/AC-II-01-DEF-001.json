@@ -1,0 +1,38 @@
+{
+  "id": "AC-II-01-DEF-001",
+  "title": "Gemeinsame Bestimmung",
+  "englishTitle": "Joint determination",
+  "domain": "Kanonische A1-Aufgabe; endliches Zweilesartenmodell als gesonderte Verkörperung",
+  "assumptions": "Kanonische A1-Aufgabe; endliches Zweilesartenmodell als gesonderte Verkörperung",
+  "statement": "A1 unterscheidet innere Gewinnung, universale Differenzierung und Auswertung. Im endlichen Modell sind gemeinsame Seiten genau Klassenvereinigungen.",
+  "formulaRefs": [
+    "AC-II-01-FRM-001",
+    "AC-II-01-FRM-002",
+    "AC-II-01-FRM-003",
+    "AC-II-01-FRM-004",
+    "AC-II-01-FRM-005"
+  ],
+  "proofRefs": [
+    "AC-II-01-PRF-001"
+  ],
+  "originRefs": [
+    "AC-II-05-SRC-001"
+  ],
+  "historicalLabels": [
+    "A1-S02",
+    "R-BT"
+  ],
+  "sourcePage": 4,
+  "operationRefs": [
+    "AC-II-01-CFG-004",
+    "AC-II-01-CFG-005"
+  ],
+  "dependencyRefs": [
+    "AC-I-03-DEF-001",
+    "AC-I-05-DEF-001"
+  ],
+  "counterexampleRefs": [
+    "AC-II-01-CEX-001",
+    "AC-II-01-CEX-002"
+  ]
+}

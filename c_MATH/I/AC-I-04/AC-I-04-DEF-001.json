@@ -1,0 +1,28 @@
+{
+  "id": "AC-I-04-DEF-001",
+  "title": "Bestimmtheit und Unbestimmtheit",
+  "englishTitle": "Determinacy and indeterminacy",
+  "domain": "Paarabfragen in simultan bezeugten endlichen Gefügen",
+  "assumptions": "Paarabfragen in simultan bezeugten endlichen Gefügen",
+  "statement": "Zulässige Antworten sind Projektionen der gemeinsamen Lösungsmenge. Inkonsistenz wird am leeren Lösungsraum erkannt.",
+  "formulaRefs": [
+    "AC-I-04-FRM-001"
+  ],
+  "proofRefs": [],
+  "originRefs": [
+    "AC-II-05-SRC-001"
+  ],
+  "historicalLabels": [
+    "NET-02",
+    "PBE"
+  ],
+  "sourcePage": 3,
+  "operationRefs": [
+    "AC-I-03-CFG-002",
+    "AC-I-03-CFG-003"
+  ],
+  "dependencyRefs": [
+    "AC-I-03-DEF-001"
+  ],
+  "counterexampleRefs": []
+}

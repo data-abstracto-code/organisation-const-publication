@@ -1,0 +1,350 @@
+{
+  "sourceCommit": "1b80d44ebb4598c34dd90cb7fa13f85eec129d03",
+  "scope": "all locally reachable Git refs plus the current isolated publication candidate",
+  "counts": {
+    "historyCommitAndTagRecords": 11,
+    "historyBlobs": 456,
+    "archiveMembers": 184,
+    "candidateFiles": 265
+  },
+  "signatureFindings": [],
+  "contentForManualReview": [
+    {
+      "scope": "history-metadata",
+      "path": "1b80d44ebb4598c34dd90cb7fa13f85eec129d03",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history-metadata",
+      "path": "b0ade3881cc59e0b584baa6fea6e236f6e8d29f6",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history-metadata",
+      "path": "0be113a4d86f6add63159cca7500ceda17bcae3d",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history-metadata",
+      "path": "23e451a470356afa0d809a36f9e16d0f77e28b46",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history-metadata",
+      "path": "e48d7d40232574425e53b18b4d06b4f4f50d356f",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history-metadata",
+      "path": "a5312e91f1c2eff4b85b8fe771e7f0e997717a60",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history-metadata",
+      "path": "59e8a778dff3d6bd89d2dca4c993d799b8b8d8a0",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history-metadata",
+      "path": "d0fc6627625b363bbc6f7c41f67ba47bae2f2a42",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history-metadata",
+      "path": "ef65542e2f39aa8e76ab9556619fa0338dd40c99",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history-metadata",
+      "path": "9211cfd064faacfcf52ac5c3630600c33c95ae03",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history-metadata",
+      "path": "7ec8b22cea5e18b095f26698867b925b4afa55f3",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": ".provenance/publication-audit.json",
+      "kind": "patent-mention"
+    },
+    {
+      "scope": "history",
+      "path": ".registry/acceptance.jsonl",
+      "kind": "patent-mention"
+    },
+    {
+      "scope": "history",
+      "path": ".registry/audit_publication.py",
+      "kind": "patent-mention"
+    },
+    {
+      "scope": "history",
+      "path": ".registry/audit_publication.py",
+      "kind": "license-text"
+    },
+    {
+      "scope": "history",
+      "path": "c_MATH/I/AC-I-03/AC-I-03-SRC-001.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "c_MATH/I/AC-I-05/AC-I-05-SRC-001.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "c_MATH/II/AC-II-05/AC-II-05-SRC-002.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "c_MATH/II/AC-II-06/AC-II-06-SRC-001.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "c_MATH/II/AC-II-07/AC-II-07-SRC-001.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "c_MATH/III/AC-III-02/AC-III-02-SRC-001.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "c_MATH/III/AC-III-03/AC-III-03-SRC-001.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "C0_MATH/03_ERWEITERUNGEN/M-07_D_FK_Faltraumkaskade/ENTPACKT/D_FK_Forschungspaket/A_Quellenregister.csv",
+      "kind": "patent-mention"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/01_NRN_Grundlagen/ENTPACKT/NRN_Organisationskonstanten_Forschungspaket/NRN_Organisationskonstanten/NRN_Organisationskonstanten_Forschungsbericht.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/01_NRN_Grundlagen/NRN_Organisationskonstanten_Forschungspaket.zip!NRN_Organisationskonstanten/NRN_Organisationskonstanten_Forschungsbericht.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/04_R_BT_Findung/ENTPACKT/R_BT_Forschungspaket/R_BT_Forschungsbericht.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/04_R_BT_Findung/ENTPACKT/R_BT_Forschungspaket/R_BT_III_Rough_Sets.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/04_R_BT_Findung/ENTPACKT/R_BT_Forschungspaket/R_BT_II_Begriffsanalyse.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/04_R_BT_Findung/ENTPACKT/R_BT_Forschungspaket/R_BT_IV_Provenienz.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/04_R_BT_Findung/ENTPACKT/R_BT_Forschungspaket/R_BT_I_Zigzag.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/04_R_BT_Findung/ENTPACKT/R_BT_Forschungspaket/R_BT_Lexikoneintrag.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/04_R_BT_Findung/ENTPACKT/R_BT_Forschungspaket/R_BT_V_Bestimmbarkeitsterm.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/04_R_BT_Findung/R_BT_Forschungspaket.zip!R_BT_Forschungsbericht.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/04_R_BT_Findung/R_BT_Forschungspaket.zip!R_BT_III_Rough_Sets.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/04_R_BT_Findung/R_BT_Forschungspaket.zip!R_BT_II_Begriffsanalyse.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/04_R_BT_Findung/R_BT_Forschungspaket.zip!R_BT_IV_Provenienz.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/04_R_BT_Findung/R_BT_Forschungspaket.zip!R_BT_I_Zigzag.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/04_R_BT_Findung/R_BT_Forschungspaket.zip!R_BT_Lexikoneintrag.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/04_R_BT_Findung/R_BT_Forschungspaket.zip!R_BT_V_Bestimmbarkeitsterm.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/05_Grundgefuege_II/ENTPACKT/Grundgefuege_II_Forschungspaket/Grundgefuege_II.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/05_Grundgefuege_II/ENTPACKT/Grundgefuege_II_Forschungspaket/R_BT_Gesetzesregister.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/05_Grundgefuege_II/ENTPACKT/Grundgefuege_II_Forschungspaket/R_BT_III_Collatz.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/05_Grundgefuege_II/ENTPACKT/Grundgefuege_II_Forschungspaket/R_BT_II_Endlichkeit.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/05_Grundgefuege_II/ENTPACKT/Grundgefuege_II_Forschungspaket/R_BT_IV_Faltung.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/05_Grundgefuege_II/ENTPACKT/Grundgefuege_II_Forschungspaket/R_BT_I_Kern.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/05_Grundgefuege_II/ENTPACKT/Grundgefuege_II_Forschungspaket/R_BT_VI_Gesetz.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/05_Grundgefuege_II/Grundgefuege_II_Forschungspaket.zip!Grundgefuege_II.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/05_Grundgefuege_II/Grundgefuege_II_Forschungspaket.zip!R_BT_Gesetzesregister.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/05_Grundgefuege_II/Grundgefuege_II_Forschungspaket.zip!R_BT_III_Collatz.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/05_Grundgefuege_II/Grundgefuege_II_Forschungspaket.zip!R_BT_II_Endlichkeit.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/05_Grundgefuege_II/Grundgefuege_II_Forschungspaket.zip!R_BT_IV_Faltung.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/05_Grundgefuege_II/Grundgefuege_II_Forschungspaket.zip!R_BT_I_Kern.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/05_Grundgefuege_II/Grundgefuege_II_Forschungspaket.zip!R_BT_VI_Gesetz.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/07_D_FK_Faltraumkaskade/D_FK_Forschungspaket.zip!D_FK_Faltraumkaskade.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/07_D_FK_Faltraumkaskade/D_FK_Forschungspaket.zip!A_Quellenregister.csv",
+      "kind": "patent-mention"
+    },
+    {
+      "scope": "history",
+      "path": "D0_SOURCES/07_D_FK_Faltraumkaskade/ENTPACKT/D_FK_Forschungspaket/D_FK_Faltraumkaskade.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "candidate",
+      "path": ".registry/acceptance.jsonl",
+      "kind": "patent-mention"
+    },
+    {
+      "scope": "candidate",
+      "path": ".registry/audit_publication.py",
+      "kind": "patent-mention"
+    },
+    {
+      "scope": "candidate",
+      "path": ".registry/audit_publication.py",
+      "kind": "license-text"
+    },
+    {
+      "scope": "candidate",
+      "path": "c_MATH/I/AC-I-03/AC-I-03-SRC-001.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "candidate",
+      "path": "c_MATH/I/AC-I-05/AC-I-05-SRC-001.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "candidate",
+      "path": "c_MATH/II/AC-II-05/AC-II-05-SRC-002.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "candidate",
+      "path": "c_MATH/II/AC-II-06/AC-II-06-SRC-001.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "candidate",
+      "path": "c_MATH/II/AC-II-07/AC-II-07-SRC-001.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "candidate",
+      "path": "c_MATH/III/AC-III-02/AC-III-02-SRC-001.pdf",
+      "kind": "mail-address"
+    },
+    {
+      "scope": "candidate",
+      "path": "c_MATH/III/AC-III-03/AC-III-03-SRC-001.pdf",
+      "kind": "mail-address"
+    }
+  ],
+  "unscanned": [],
+  "publicReleaseState": "REQUIRES_REVIEW",
+  "pending": [
+    "Rights and licences for original research and assets",
+    "Authorisation to publish archived or historically reachable content",
+    "Final human review of patent-related and personal information"
+  ]
+}

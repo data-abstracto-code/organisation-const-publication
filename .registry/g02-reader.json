@@ -1,0 +1,29 @@
+{
+  "readers": [
+    {
+      "environment": "GitHub-PDF-Vorschau",
+      "status": "NOT_TESTED",
+      "detail": "G02 war beim Prüfversuch lokal; Links in der tatsächlichen Vorschau wurden nicht aktiviert."
+    },
+    {
+      "environment": "Firefox PDF-Reader",
+      "status": "NOT_TESTED",
+      "detail": "Unter Windows wurde die Browsersteuerung vor der Linkaktivierung beendet."
+    },
+    {
+      "environment": "Chromium PDF-Reader",
+      "status": "NOT_TESTED",
+      "detail": "Keine interaktive Prüfung protokolliert."
+    },
+    {
+      "environment": "Desktop-PDF-Reader",
+      "status": "NOT_TESTED",
+      "detail": "Keine interaktive Prüfung protokolliert."
+    },
+    {
+      "environment": "Entpacktes Offline-Archiv",
+      "status": "NOT_TESTED",
+      "detail": "Interaktive Linkaktivierung offen. Lokale Zielpfade und Ausführung aus dem entpackten Archiv sind geprüft."
+    }
+  ]
+}

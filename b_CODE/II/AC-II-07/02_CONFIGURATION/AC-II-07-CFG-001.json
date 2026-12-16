@@ -1,0 +1,42 @@
+{
+  "id": "AC-II-07-CFG-001",
+  "title": "Endliche Blockerdualität und Erhaltung",
+  "subjects": [
+    "AC-II-07",
+    "AC-II-06"
+  ],
+  "inputType": "registrierte Dateien und fest eingestellte Versuchsfälle",
+  "domain": "Monotone, endlich bezeugbare Frage; im unendlichen Fall übliche Auswahlprinzipien",
+  "preconditions": [
+    "Python 3.10+ mit aktiven Assertions",
+    "Isoliertes Laufverzeichnis"
+  ],
+  "operation": [
+    "finite_blocker.py"
+  ],
+  "resultType": "strukturierte Versuchsdateien und Laufprotokoll",
+  "expectedInvariant": "Alle antichain-basierten Fragen auf drei Punkten erfüllen die endliche Dualität und Kettenaussagen.",
+  "boundaryCases": [
+    "Leere oder minimale Träger gemäß dem übernommenen Prüfprogramm, sofern dort erzeugt."
+  ],
+  "commands": [
+    [
+      "finite_blocker.py"
+    ]
+  ],
+  "files": [
+    {
+      "path": "b_CODE/II/AC-II-07/04_VERIFICATION/finite_blocker.py",
+      "workspacePath": "finite_blocker.py",
+      "objectId": "AC-II-07-TST-001"
+    }
+  ],
+  "outputs": [],
+  "historicalReference": false,
+  "selfChecking": true,
+  "verificationRefs": [
+    "AC-II-07-TST-001"
+  ],
+  "referenceRefs": [],
+  "path": "b_CODE/II/AC-II-07/02_CONFIGURATION/AC-II-07-CFG-001.json"
+}

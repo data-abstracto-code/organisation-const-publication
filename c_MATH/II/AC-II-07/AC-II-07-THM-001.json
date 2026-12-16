@@ -1,0 +1,8 @@
+{
+  "id": "AC-II-07-THM-001",
+  "statement": "Minimale Entzüge und minimale positive Stützen sind gegenseitige Blocker. Entzüge dürfen unendlich sein.",
+  "scope": "Monotone, endlich bezeugbare Frage; im unendlichen Fall übliche Auswahlprinzipien",
+  "proofRefs": [
+    "AC-II-07-PRF-001"
+  ]
+}

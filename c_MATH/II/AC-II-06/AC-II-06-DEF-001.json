@@ -1,0 +1,30 @@
+{
+  "id": "AC-II-06-DEF-001",
+  "title": "Erhaltung und Endlichkeit",
+  "englishTitle": "Preservation and finiteness",
+  "domain": "Antikette endlicher Stützen auf beliebigem Träger",
+  "assumptions": "Antikette endlicher Stützen auf beliebigem Träger",
+  "statement": "Positive Antworten bleiben unter gerichteten Vereinigungen erhalten. Erhaltung bei absteigenden Folgen erfordert genau eine endliche Antikette.",
+  "formulaRefs": [
+    "AC-II-06-FRM-001"
+  ],
+  "proofRefs": [
+    "AC-II-06-PRF-001"
+  ],
+  "originRefs": [
+    "AC-II-05-SRC-001",
+    "AC-II-06-SRC-001"
+  ],
+  "historicalLabels": [
+    "Grundgefüge II",
+    "AC-PP-001"
+  ],
+  "sourcePage": 20,
+  "operationRefs": [
+    "AC-II-07-CFG-001"
+  ],
+  "dependencyRefs": [
+    "AC-II-03-DEF-001"
+  ],
+  "counterexampleRefs": []
+}

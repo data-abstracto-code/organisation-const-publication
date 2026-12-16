@@ -1,0 +1,120 @@
+{
+  "Binaer": {
+    "Zeilen": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "Tests": {
+      "Bereiche": 256,
+      "Abschluesse": 6561,
+      "Inklusionen": 6561,
+      "Aufspaltungen": 750,
+      "Kompositionen": 390625,
+      "beide_Beitraege": 0,
+      "Kontakte_0": 32,
+      "Kontakte_1": 920,
+      "Kontakte_2": 72,
+      "Tiefe_0": 5661,
+      "Einzel_0": 304,
+      "Tiefe_1": 900,
+      "Einzel_1": 720,
+      "Wegtests": 1792,
+      "Resttests": 114688
+    }
+  },
+  "Ring": {
+    "Zeilen": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "Tests": {
+      "Bereiche": 256,
+      "Abschluesse": 6561,
+      "Inklusionen": 6561,
+      "Aufspaltungen": 2282,
+      "Kompositionen": 390625,
+      "beide_Beitraege": 5328,
+      "Kontakte_0": 256,
+      "Kontakte_1": 520,
+      "Kontakte_2": 248,
+      "Tiefe_0": 4437,
+      "Einzel_0": 576,
+      "Tiefe_1": 1752,
+      "Einzel_1": 288,
+      "Tiefe_2": 332,
+      "Einzel_2": 120,
+      "Tiefe_3": 40,
+      "Einzel_3": 40,
+      "Wegtests": 1792,
+      "Resttests": 114688
+    }
+  }
+}

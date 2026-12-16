@@ -1,0 +1,8 @@
+{
+  "id": "AC-II-03-THM-001",
+  "statement": "Die minimalen positiven Bestände bestimmen sämtliche positiven Antworten.",
+  "scope": "Monotone, endlich bezeugbare Boolesche Teilbestandsfrage",
+  "proofRefs": [
+    "AC-II-03-PRF-001"
+  ]
+}

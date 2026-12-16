@@ -1,0 +1,30 @@
+{
+  "id": "AC-II-07-DEF-001",
+  "title": "Komplementierte Existenz",
+  "englishTitle": "Complemented existence",
+  "domain": "Monotone, endlich bezeugbare Frage; im unendlichen Fall übliche Auswahlprinzipien",
+  "assumptions": "Monotone, endlich bezeugbare Frage; im unendlichen Fall übliche Auswahlprinzipien",
+  "statement": "Minimale Entzüge und minimale positive Stützen sind gegenseitige Blocker. Entzüge dürfen unendlich sein.",
+  "formulaRefs": [
+    "AC-II-07-FRM-001"
+  ],
+  "proofRefs": [
+    "AC-II-07-PRF-001"
+  ],
+  "originRefs": [
+    "AC-II-05-SRC-001",
+    "AC-II-07-SRC-001"
+  ],
+  "historicalLabels": [
+    "R-CE",
+    "AC-PP-001"
+  ],
+  "sourcePage": 13,
+  "operationRefs": [
+    "AC-II-07-CFG-001"
+  ],
+  "dependencyRefs": [
+    "AC-II-03-DEF-001"
+  ],
+  "counterexampleRefs": []
+}

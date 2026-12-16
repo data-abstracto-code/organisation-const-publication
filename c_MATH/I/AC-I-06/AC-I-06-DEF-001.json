@@ -1,0 +1,26 @@
+{
+  "id": "AC-I-06-DEF-001",
+  "title": "Grenze und Teilbestand",
+  "englishTitle": "Boundary and subconfiguration",
+  "domain": "Teilbestand T und eine Äquivalenz E_T",
+  "assumptions": "Teilbestand T und eine Äquivalenz E_T",
+  "statement": "Die Grenze besteht aus Klassen mit einem Zeugen auf beiden Seiten.",
+  "formulaRefs": [
+    "AC-I-06-FRM-001"
+  ],
+  "proofRefs": [],
+  "originRefs": [
+    "AC-II-05-SRC-001"
+  ],
+  "historicalLabels": [
+    "R-BT"
+  ],
+  "sourcePage": 8,
+  "operationRefs": [
+    "AC-I-06-CFG-002"
+  ],
+  "dependencyRefs": [
+    "AC-I-05-DEF-001"
+  ],
+  "counterexampleRefs": []
+}

@@ -1,0 +1,31 @@
+{
+  "id": "AC-I-03-DEF-001",
+  "title": "Gemeinsame Zeugenschaft",
+  "englishTitle": "Joint witnesses",
+  "domain": "Endliches Produkt mit relationalen Bedingungen auf Teilträgern",
+  "assumptions": "Endliches Produkt mit relationalen Bedingungen auf Teilträgern",
+  "statement": "Eine sichtbare Belegung ist zulässig, wenn eine simultan zulässige Ergänzung existiert.",
+  "formulaRefs": [
+    "AC-I-03-FRM-001"
+  ],
+  "proofRefs": [
+    "AC-I-03-PRF-001"
+  ],
+  "originRefs": [
+    "AC-II-05-SRC-001",
+    "AC-I-03-SRC-001"
+  ],
+  "historicalLabels": [
+    "NET-02",
+    "PBE"
+  ],
+  "sourcePage": 3,
+  "operationRefs": [
+    "AC-I-03-CFG-002",
+    "AC-I-03-CFG-003"
+  ],
+  "dependencyRefs": [
+    "AC-I-01-DEF-001"
+  ],
+  "counterexampleRefs": []
+}

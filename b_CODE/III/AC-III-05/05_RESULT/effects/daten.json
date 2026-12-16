@@ -1,0 +1,36 @@
+{
+  "directed_4": {
+    "active_deletions": 98304,
+    "graphs": 4096,
+    "ordered_pairs": 933888,
+    "redundant_full": 12288
+  },
+  "monotone_5": {
+    "both_signs": 39650,
+    "distinct_first_profiles": 3938,
+    "families_tested": 65536,
+    "functions": 7581,
+    "profiles": 37905,
+    "reconstructions": 242592,
+    "sign_-1": 109720,
+    "sign_0": 387040,
+    "sign_1": 109720,
+    "squares": 606480
+  },
+  "native": {
+    "compositions": 81,
+    "full_pairs": 35,
+    "incompatible_nonempty": 12,
+    "pair_loss": 90,
+    "rule_closures": 4096,
+    "same_value_no_joint_witness": 14,
+    "ternary": 256
+  },
+  "symmetric_5": {
+    "active_deletions": 40960,
+    "graphs": 1024,
+    "ordered_pairs": 532480,
+    "redundant_full": 3620,
+    "singletons": 81920
+  }
+}

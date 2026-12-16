@@ -1,0 +1,230 @@
+{"objectId": "AC-I-04-RES-001", "subjectId": "AC-I-04", "relation": "BELONGS_TO", "researchIds": ["NRN-NET-02"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-I-04-COD-001", "subjectId": "AC-I-04", "relation": "BELONGS_TO", "researchIds": ["NRN-NET-02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-03-DAT-001", "subjectId": "AC-I-03", "relation": "BELONGS_TO", "researchIds": ["NRN-NET", "NRN-NET-02", "PBE", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-03-CFG-001", "subjectId": "AC-I-03", "relation": "BELONGS_TO", "researchIds": ["NRN-NET", "NRN-NET-02", "PBE", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-03-RES-001", "subjectId": "AC-I-03", "relation": "BELONGS_TO", "researchIds": ["NRN-NET", "NRN-NET-02", "PBE", "A1-S02"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-I-03-COD-001", "subjectId": "AC-I-03", "relation": "BELONGS_TO", "researchIds": ["NRN-NET", "NRN-NET-02", "PBE", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-03-RES-002", "subjectId": "AC-I-03", "relation": "BELONGS_TO", "researchIds": ["NRN-NET", "NRN-NET-02", "PBE", "A1-S02"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-I-03-RES-003", "subjectId": "AC-I-03", "relation": "BELONGS_TO", "researchIds": ["NRN-NET", "NRN-NET-02", "PBE", "A1-S02"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-I-03-COD-002", "subjectId": "AC-I-03", "relation": "BELONGS_TO", "researchIds": ["NRN-NET", "NRN-NET-02", "PBE", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-03-TST-001", "subjectId": "AC-I-03", "relation": "BELONGS_TO", "researchIds": ["NRN-NET", "NRN-NET-02", "PBE", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-06-TST-001", "subjectId": "AC-I-06", "relation": "BELONGS_TO", "researchIds": ["R-BT III", "A1"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-05-RES-001", "subjectId": "AC-I-05", "relation": "BELONGS_TO", "researchIds": ["R-BT I", "A1-S01", "A1-S02"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-I-05-TST-001", "subjectId": "AC-I-05", "relation": "BELONGS_TO", "researchIds": ["R-BT I", "A1-S01", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-05-COD-001", "subjectId": "AC-I-05", "relation": "BELONGS_TO", "researchIds": ["R-BT I", "A1-S01", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-02-TST-001", "subjectId": "AC-I-02", "relation": "BELONGS_TO", "researchIds": ["NRN-NET", "NRN-NET-01"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-02-RES-001", "subjectId": "AC-I-02", "relation": "BELONGS_TO", "researchIds": ["NRN-NET", "NRN-NET-01"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-II-01-RES-001", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-II-01-COD-001", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-II-01-DAT-001", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-II-01-CFG-001", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-II-01-RES-002", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-II-01-COD-002", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-II-01-RES-003", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-II-01-TST-001", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-II-01-COD-003", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-II-01-RES-004", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-I-06-COD-001", "subjectId": "AC-I-06", "relation": "BELONGS_TO", "researchIds": ["R-BT III", "A1"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-06-CFG-001", "subjectId": "AC-I-06", "relation": "BELONGS_TO", "researchIds": ["R-BT III", "A1"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-06-COD-002", "subjectId": "AC-I-06", "relation": "BELONGS_TO", "researchIds": ["R-BT III", "A1"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-06-COD-003", "subjectId": "AC-I-06", "relation": "BELONGS_TO", "researchIds": ["R-BT III", "A1"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-03-COD-003", "subjectId": "AC-I-03", "relation": "BELONGS_TO", "researchIds": ["NRN-NET", "NRN-NET-02", "PBE", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-03-COD-004", "subjectId": "AC-I-03", "relation": "BELONGS_TO", "researchIds": ["NRN-NET", "NRN-NET-02", "PBE", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-03-COD-005", "subjectId": "AC-I-03", "relation": "BELONGS_TO", "researchIds": ["NRN-NET", "NRN-NET-02", "PBE", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-03-TST-002", "subjectId": "AC-I-03", "relation": "BELONGS_TO", "researchIds": ["NRN-NET", "NRN-NET-02", "PBE", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-05-COD-002", "subjectId": "AC-I-05", "relation": "BELONGS_TO", "researchIds": ["R-BT I", "A1-S01", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-05-COD-003", "subjectId": "AC-I-05", "relation": "BELONGS_TO", "researchIds": ["R-BT I", "A1-S01", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-05-COD-004", "subjectId": "AC-I-05", "relation": "BELONGS_TO", "researchIds": ["R-BT I", "A1-S01", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-05-COD-005", "subjectId": "AC-I-05", "relation": "BELONGS_TO", "researchIds": ["R-BT I", "A1-S01", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-05-COD-006", "subjectId": "AC-I-05", "relation": "BELONGS_TO", "researchIds": ["R-BT I", "A1-S01", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-05-COD-007", "subjectId": "AC-I-05", "relation": "BELONGS_TO", "researchIds": ["R-BT I", "A1-S01", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-05-COD-008", "subjectId": "AC-I-05", "relation": "BELONGS_TO", "researchIds": ["R-BT I", "A1-S01", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-05-COD-009", "subjectId": "AC-I-05", "relation": "BELONGS_TO", "researchIds": ["R-BT I", "A1-S01", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-05-COD-010", "subjectId": "AC-I-05", "relation": "BELONGS_TO", "researchIds": ["R-BT I", "A1-S01", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-II-01-COD-004", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-II-01-CFG-002", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-01-COD-001", "subjectId": "AC-III-01", "relation": "BELONGS_TO", "researchIds": ["A1-RD", "D-FK"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-01-COD-002", "subjectId": "AC-III-01", "relation": "BELONGS_TO", "researchIds": ["A1-RD", "D-FK"], "scientificState": "SUPPORT"}
+{"objectId": "AC-II-01-RES-005", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-II-01-RES-006", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-II-01-RES-007", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-II-01-CEX-001", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "COUNTEREXAMPLE"}
+{"objectId": "AC-II-01-RES-008", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-II-01-RES-009", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-II-01-RES-010", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-II-01-CEX-002", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "COUNTEREXAMPLE"}
+{"objectId": "AC-II-01-RES-011", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-II-01-RES-012", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-II-01-RES-013", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-II-01-RES-014", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-II-01-RES-015", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-II-01-RES-016", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-II-01-COD-005", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-II-01-COD-006", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-II-01-COD-007", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-II-01-COD-008", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-II-01-COD-009", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-II-01-COD-010", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-II-01-TST-002", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-II-01-COD-011", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-02-RES-001", "subjectId": "AC-III-02", "relation": "BELONGS_TO", "researchIds": ["A1-RD"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-III-02-TST-001", "subjectId": "AC-III-02", "relation": "BELONGS_TO", "researchIds": ["A1-RD"], "scientificState": "SUPPORT"}
+{"objectId": "AC-II-05-RES-001", "subjectId": "AC-II-05", "relation": "BELONGS_TO", "researchIds": ["R-BT", "R-BT V"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-II-05-RES-002", "subjectId": "AC-II-05", "relation": "BELONGS_TO", "researchIds": ["R-BT", "R-BT V"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-II-05-TST-001", "subjectId": "AC-II-05", "relation": "BELONGS_TO", "researchIds": ["R-BT", "R-BT V"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-03-RES-001", "subjectId": "AC-III-03", "relation": "BELONGS_TO", "researchIds": ["D-FK"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-III-03-RES-002", "subjectId": "AC-III-03", "relation": "BELONGS_TO", "researchIds": ["D-FK"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-III-03-RES-003", "subjectId": "AC-III-03", "relation": "BELONGS_TO", "researchIds": ["D-FK"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-III-03-RES-004", "subjectId": "AC-III-03", "relation": "BELONGS_TO", "researchIds": ["D-FK"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-III-03-RES-005", "subjectId": "AC-III-03", "relation": "BELONGS_TO", "researchIds": ["D-FK"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-III-03-DAT-001", "subjectId": "AC-III-03", "relation": "BELONGS_TO", "researchIds": ["D-FK"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-03-RES-006", "subjectId": "AC-III-03", "relation": "BELONGS_TO", "researchIds": ["D-FK"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-III-03-COD-001", "subjectId": "AC-III-03", "relation": "BELONGS_TO", "researchIds": ["D-FK"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-03-COD-002", "subjectId": "AC-III-03", "relation": "BELONGS_TO", "researchIds": ["D-FK"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-03-COD-003", "subjectId": "AC-III-03", "relation": "BELONGS_TO", "researchIds": ["D-FK"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-03-COD-004", "subjectId": "AC-III-03", "relation": "BELONGS_TO", "researchIds": ["D-FK"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-03-TST-001", "subjectId": "AC-III-03", "relation": "BELONGS_TO", "researchIds": ["D-FK"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-03-TST-002", "subjectId": "AC-III-03", "relation": "BELONGS_TO", "researchIds": ["D-FK"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-03-COD-005", "subjectId": "AC-III-03", "relation": "BELONGS_TO", "researchIds": ["D-FK"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-04-TST-001", "subjectId": "AC-III-04", "relation": "BELONGS_TO", "researchIds": ["R-BT P01", "P02", "P03"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-04-RES-001", "subjectId": "AC-III-04", "relation": "BELONGS_TO", "researchIds": ["R-BT P01", "P02", "P03"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-III-04-RES-002", "subjectId": "AC-III-04", "relation": "BELONGS_TO", "researchIds": ["R-BT P01", "P02", "P03"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-III-04-RES-003", "subjectId": "AC-III-04", "relation": "BELONGS_TO", "researchIds": ["R-BT P01", "P02", "P03"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-III-04-RES-004", "subjectId": "AC-III-04", "relation": "BELONGS_TO", "researchIds": ["R-BT P01", "P02", "P03"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-III-04-RES-005", "subjectId": "AC-III-04", "relation": "BELONGS_TO", "researchIds": ["R-BT P01", "P02", "P03"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-III-04-RES-006", "subjectId": "AC-III-04", "relation": "BELONGS_TO", "researchIds": ["R-BT P01", "P02", "P03"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-III-04-RES-007", "subjectId": "AC-III-04", "relation": "BELONGS_TO", "researchIds": ["R-BT P01", "P02", "P03"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-III-04-COD-001", "subjectId": "AC-III-04", "relation": "BELONGS_TO", "researchIds": ["R-BT P01", "P02", "P03"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-05-RES-001", "subjectId": "AC-III-05", "relation": "BELONGS_TO", "researchIds": ["P03"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-III-05-RES-002", "subjectId": "AC-III-05", "relation": "BELONGS_TO", "researchIds": ["P03"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-III-05-COD-001", "subjectId": "AC-III-05", "relation": "BELONGS_TO", "researchIds": ["P03"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-05-TST-001", "subjectId": "AC-III-05", "relation": "BELONGS_TO", "researchIds": ["P03"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-05-RES-003", "subjectId": "AC-III-05", "relation": "BELONGS_TO", "researchIds": ["P03"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-III-05-COD-002", "subjectId": "AC-III-05", "relation": "BELONGS_TO", "researchIds": ["P03"], "scientificState": "SUPPORT"}
+{"objectId": "AC-II-01-CFG-003", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-II-05-SRC-001", "subjectId": "AC-II-05", "relation": "BELONGS_TO", "researchIds": ["R-BT", "R-BT V"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-03-SRC-001", "subjectId": "AC-I-03", "relation": "BELONGS_TO", "researchIds": ["NRN-NET", "NRN-NET-02", "PBE", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-05-SRC-001", "subjectId": "AC-I-05", "relation": "BELONGS_TO", "researchIds": ["R-BT I", "A1-S01", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-02-SRC-001", "subjectId": "AC-III-02", "relation": "BELONGS_TO", "researchIds": ["A1-RD"], "scientificState": "SUPPORT"}
+{"objectId": "AC-II-05-SRC-002", "subjectId": "AC-II-05", "relation": "BELONGS_TO", "researchIds": ["R-BT", "R-BT V"], "scientificState": "SUPPORT"}
+{"objectId": "AC-II-06-SRC-001", "subjectId": "AC-II-06", "relation": "BELONGS_TO", "researchIds": ["Grundgefüge II"], "scientificState": "SUPPORT"}
+{"objectId": "AC-II-07-SRC-001", "subjectId": "AC-II-07", "relation": "BELONGS_TO", "researchIds": ["R-CE"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-03-SRC-001", "subjectId": "AC-III-03", "relation": "BELONGS_TO", "researchIds": ["D-FK"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-04-SRC-001", "subjectId": "AC-III-04", "relation": "BELONGS_TO", "researchIds": ["R-BT P01", "P02", "P03"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-05-SRC-001", "subjectId": "AC-III-05", "relation": "BELONGS_TO", "researchIds": ["P03"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-01-FRM-001", "subjectId": "AC-I-01", "relation": "BELONGS_TO", "researchIds": ["NRN-NET", "NRN-NET-01"], "scientificState": "DEFINITION"}
+{"objectId": "AC-I-01-DEF-001", "subjectId": "AC-I-01", "relation": "BELONGS_TO", "researchIds": ["NRN-NET", "NRN-NET-01"], "scientificState": "DEFINITION"}
+{"objectId": "AC-I-02-FRM-001", "subjectId": "AC-I-02", "relation": "BELONGS_TO", "researchIds": ["NRN-NET", "NRN-NET-01"], "scientificState": "DERIVATION"}
+{"objectId": "AC-I-02-PRF-001", "subjectId": "AC-I-02", "relation": "BELONGS_TO", "researchIds": ["NRN-NET", "NRN-NET-01"], "scientificState": "DERIVATION"}
+{"objectId": "AC-I-02-THM-001", "subjectId": "AC-I-02", "relation": "BELONGS_TO", "researchIds": ["NRN-NET", "NRN-NET-01"], "scientificState": "PROVEN_THEOREM"}
+{"objectId": "AC-I-02-DEF-001", "subjectId": "AC-I-02", "relation": "BELONGS_TO", "researchIds": ["NRN-NET", "NRN-NET-01"], "scientificState": "DEFINITION"}
+{"objectId": "AC-I-03-FRM-001", "subjectId": "AC-I-03", "relation": "BELONGS_TO", "researchIds": ["NRN-NET", "NRN-NET-02", "PBE", "A1-S02"], "scientificState": "DERIVATION"}
+{"objectId": "AC-I-03-PRF-001", "subjectId": "AC-I-03", "relation": "BELONGS_TO", "researchIds": ["NRN-NET", "NRN-NET-02", "PBE", "A1-S02"], "scientificState": "DERIVATION"}
+{"objectId": "AC-I-03-THM-001", "subjectId": "AC-I-03", "relation": "BELONGS_TO", "researchIds": ["NRN-NET", "NRN-NET-02", "PBE", "A1-S02"], "scientificState": "PROVEN_THEOREM"}
+{"objectId": "AC-I-03-DEF-001", "subjectId": "AC-I-03", "relation": "BELONGS_TO", "researchIds": ["NRN-NET", "NRN-NET-02", "PBE", "A1-S02"], "scientificState": "DEFINITION"}
+{"objectId": "AC-I-04-FRM-001", "subjectId": "AC-I-04", "relation": "BELONGS_TO", "researchIds": ["NRN-NET-02"], "scientificState": "DEFINITION"}
+{"objectId": "AC-I-04-DEF-001", "subjectId": "AC-I-04", "relation": "BELONGS_TO", "researchIds": ["NRN-NET-02"], "scientificState": "DEFINITION"}
+{"objectId": "AC-I-05-FRM-001", "subjectId": "AC-I-05", "relation": "BELONGS_TO", "researchIds": ["R-BT I", "A1-S01", "A1-S02"], "scientificState": "DEFINITION"}
+{"objectId": "AC-I-05-DEF-001", "subjectId": "AC-I-05", "relation": "BELONGS_TO", "researchIds": ["R-BT I", "A1-S01", "A1-S02"], "scientificState": "DEFINITION"}
+{"objectId": "AC-I-06-FRM-001", "subjectId": "AC-I-06", "relation": "BELONGS_TO", "researchIds": ["R-BT III", "A1"], "scientificState": "DEFINITION"}
+{"objectId": "AC-I-06-DEF-001", "subjectId": "AC-I-06", "relation": "BELONGS_TO", "researchIds": ["R-BT III", "A1"], "scientificState": "DEFINITION"}
+{"objectId": "AC-II-01-FRM-001", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "MODEL_ASSUMPTION"}
+{"objectId": "AC-II-01-PRF-001", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "DERIVATION"}
+{"objectId": "AC-II-01-THM-001", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "PROVEN_THEOREM"}
+{"objectId": "AC-II-01-DEF-001", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "DEFINITION"}
+{"objectId": "AC-II-02-FRM-001", "subjectId": "AC-II-02", "relation": "BELONGS_TO", "researchIds": ["R-BT", "R-BT III"], "scientificState": "DERIVATION"}
+{"objectId": "AC-II-02-PRF-001", "subjectId": "AC-II-02", "relation": "BELONGS_TO", "researchIds": ["R-BT", "R-BT III"], "scientificState": "DERIVATION"}
+{"objectId": "AC-II-02-THM-001", "subjectId": "AC-II-02", "relation": "BELONGS_TO", "researchIds": ["R-BT", "R-BT III"], "scientificState": "PROVEN_THEOREM"}
+{"objectId": "AC-II-02-DEF-001", "subjectId": "AC-II-02", "relation": "BELONGS_TO", "researchIds": ["R-BT", "R-BT III"], "scientificState": "DEFINITION"}
+{"objectId": "AC-II-03-FRM-001", "subjectId": "AC-II-03", "relation": "BELONGS_TO", "researchIds": ["R-BT", "R-BT IV", "Grundgefüge II"], "scientificState": "DEFINITION"}
+{"objectId": "AC-II-03-PRF-001", "subjectId": "AC-II-03", "relation": "BELONGS_TO", "researchIds": ["R-BT", "R-BT IV", "Grundgefüge II"], "scientificState": "DERIVATION"}
+{"objectId": "AC-II-03-THM-001", "subjectId": "AC-II-03", "relation": "BELONGS_TO", "researchIds": ["R-BT", "R-BT IV", "Grundgefüge II"], "scientificState": "PROVEN_THEOREM"}
+{"objectId": "AC-II-03-DEF-001", "subjectId": "AC-II-03", "relation": "BELONGS_TO", "researchIds": ["R-BT", "R-BT IV", "Grundgefüge II"], "scientificState": "DEFINITION"}
+{"objectId": "AC-II-04-FRM-001", "subjectId": "AC-II-04", "relation": "BELONGS_TO", "researchIds": ["R-BT", "R-BT IV"], "scientificState": "DEFINITION"}
+{"objectId": "AC-II-04-PRF-001", "subjectId": "AC-II-04", "relation": "BELONGS_TO", "researchIds": ["R-BT", "R-BT IV"], "scientificState": "DERIVATION"}
+{"objectId": "AC-II-04-THM-001", "subjectId": "AC-II-04", "relation": "BELONGS_TO", "researchIds": ["R-BT", "R-BT IV"], "scientificState": "PROVEN_THEOREM"}
+{"objectId": "AC-II-04-DEF-001", "subjectId": "AC-II-04", "relation": "BELONGS_TO", "researchIds": ["R-BT", "R-BT IV"], "scientificState": "DEFINITION"}
+{"objectId": "AC-II-05-FRM-001", "subjectId": "AC-II-05", "relation": "BELONGS_TO", "researchIds": ["R-BT", "R-BT V"], "scientificState": "DEFINITION"}
+{"objectId": "AC-II-05-FRM-002", "subjectId": "AC-II-05", "relation": "BELONGS_TO", "researchIds": ["R-BT", "R-BT V"], "scientificState": "DERIVATION"}
+{"objectId": "AC-II-05-PRF-001", "subjectId": "AC-II-05", "relation": "BELONGS_TO", "researchIds": ["R-BT", "R-BT V"], "scientificState": "DERIVATION"}
+{"objectId": "AC-II-05-THM-001", "subjectId": "AC-II-05", "relation": "BELONGS_TO", "researchIds": ["R-BT", "R-BT V"], "scientificState": "PROVEN_THEOREM"}
+{"objectId": "AC-II-05-DEF-001", "subjectId": "AC-II-05", "relation": "BELONGS_TO", "researchIds": ["R-BT", "R-BT V"], "scientificState": "DEFINITION"}
+{"objectId": "AC-II-06-FRM-001", "subjectId": "AC-II-06", "relation": "BELONGS_TO", "researchIds": ["Grundgefüge II"], "scientificState": "DERIVATION"}
+{"objectId": "AC-II-06-PRF-001", "subjectId": "AC-II-06", "relation": "BELONGS_TO", "researchIds": ["Grundgefüge II"], "scientificState": "DERIVATION"}
+{"objectId": "AC-II-06-THM-001", "subjectId": "AC-II-06", "relation": "BELONGS_TO", "researchIds": ["Grundgefüge II"], "scientificState": "PROVEN_THEOREM"}
+{"objectId": "AC-II-06-DEF-001", "subjectId": "AC-II-06", "relation": "BELONGS_TO", "researchIds": ["Grundgefüge II"], "scientificState": "DEFINITION"}
+{"objectId": "AC-II-07-FRM-001", "subjectId": "AC-II-07", "relation": "BELONGS_TO", "researchIds": ["R-CE"], "scientificState": "DERIVATION"}
+{"objectId": "AC-II-07-PRF-001", "subjectId": "AC-II-07", "relation": "BELONGS_TO", "researchIds": ["R-CE"], "scientificState": "DERIVATION"}
+{"objectId": "AC-II-07-THM-001", "subjectId": "AC-II-07", "relation": "BELONGS_TO", "researchIds": ["R-CE"], "scientificState": "PROVEN_THEOREM"}
+{"objectId": "AC-II-07-DEF-001", "subjectId": "AC-II-07", "relation": "BELONGS_TO", "researchIds": ["R-CE"], "scientificState": "DEFINITION"}
+{"objectId": "AC-III-01-FRM-001", "subjectId": "AC-III-01", "relation": "BELONGS_TO", "researchIds": ["A1-RD", "D-FK"], "scientificState": "DEFINITION"}
+{"objectId": "AC-III-01-PRF-001", "subjectId": "AC-III-01", "relation": "BELONGS_TO", "researchIds": ["A1-RD", "D-FK"], "scientificState": "DERIVATION"}
+{"objectId": "AC-III-01-THM-001", "subjectId": "AC-III-01", "relation": "BELONGS_TO", "researchIds": ["A1-RD", "D-FK"], "scientificState": "PROVEN_THEOREM"}
+{"objectId": "AC-III-01-DEF-001", "subjectId": "AC-III-01", "relation": "BELONGS_TO", "researchIds": ["A1-RD", "D-FK"], "scientificState": "DEFINITION"}
+{"objectId": "AC-III-02-FRM-001", "subjectId": "AC-III-02", "relation": "BELONGS_TO", "researchIds": ["A1-RD"], "scientificState": "DERIVATION"}
+{"objectId": "AC-III-02-PRF-001", "subjectId": "AC-III-02", "relation": "BELONGS_TO", "researchIds": ["A1-RD"], "scientificState": "DERIVATION"}
+{"objectId": "AC-III-02-THM-001", "subjectId": "AC-III-02", "relation": "BELONGS_TO", "researchIds": ["A1-RD"], "scientificState": "PROVEN_THEOREM"}
+{"objectId": "AC-III-02-DEF-001", "subjectId": "AC-III-02", "relation": "BELONGS_TO", "researchIds": ["A1-RD"], "scientificState": "DEFINITION"}
+{"objectId": "AC-III-03-FRM-001", "subjectId": "AC-III-03", "relation": "BELONGS_TO", "researchIds": ["D-FK"], "scientificState": "DERIVATION"}
+{"objectId": "AC-III-03-PRF-001", "subjectId": "AC-III-03", "relation": "BELONGS_TO", "researchIds": ["D-FK"], "scientificState": "DERIVATION"}
+{"objectId": "AC-III-03-THM-001", "subjectId": "AC-III-03", "relation": "BELONGS_TO", "researchIds": ["D-FK"], "scientificState": "PROVEN_THEOREM"}
+{"objectId": "AC-III-03-DEF-001", "subjectId": "AC-III-03", "relation": "BELONGS_TO", "researchIds": ["D-FK"], "scientificState": "DEFINITION"}
+{"objectId": "AC-III-04-FRM-001", "subjectId": "AC-III-04", "relation": "BELONGS_TO", "researchIds": ["R-BT P01", "P02", "P03"], "scientificState": "DEFINITION"}
+{"objectId": "AC-III-04-PRF-001", "subjectId": "AC-III-04", "relation": "BELONGS_TO", "researchIds": ["R-BT P01", "P02", "P03"], "scientificState": "DERIVATION"}
+{"objectId": "AC-III-04-THM-001", "subjectId": "AC-III-04", "relation": "BELONGS_TO", "researchIds": ["R-BT P01", "P02", "P03"], "scientificState": "PROVEN_THEOREM"}
+{"objectId": "AC-III-04-DEF-001", "subjectId": "AC-III-04", "relation": "BELONGS_TO", "researchIds": ["R-BT P01", "P02", "P03"], "scientificState": "DEFINITION"}
+{"objectId": "AC-III-05-FRM-001", "subjectId": "AC-III-05", "relation": "BELONGS_TO", "researchIds": ["P03"], "scientificState": "DERIVATION"}
+{"objectId": "AC-III-05-PRF-001", "subjectId": "AC-III-05", "relation": "BELONGS_TO", "researchIds": ["P03"], "scientificState": "DERIVATION"}
+{"objectId": "AC-III-05-THM-001", "subjectId": "AC-III-05", "relation": "BELONGS_TO", "researchIds": ["P03"], "scientificState": "PROVEN_THEOREM"}
+{"objectId": "AC-III-05-DEF-001", "subjectId": "AC-III-05", "relation": "BELONGS_TO", "researchIds": ["P03"], "scientificState": "DEFINITION"}
+{"objectId": "AC-III-06-FRM-001", "subjectId": "AC-III-06", "relation": "BELONGS_TO", "researchIds": ["P03"], "scientificState": "DERIVATION"}
+{"objectId": "AC-III-06-PRF-001", "subjectId": "AC-III-06", "relation": "BELONGS_TO", "researchIds": ["P03"], "scientificState": "DERIVATION"}
+{"objectId": "AC-III-06-THM-001", "subjectId": "AC-III-06", "relation": "BELONGS_TO", "researchIds": ["P03"], "scientificState": "PROVEN_THEOREM"}
+{"objectId": "AC-III-06-DEF-001", "subjectId": "AC-III-06", "relation": "BELONGS_TO", "researchIds": ["P03"], "scientificState": "DEFINITION"}
+{"objectId": "AC-III-07-DEF-001", "subjectId": "AC-III-07", "relation": "BELONGS_TO", "researchIds": ["COL"], "scientificState": "DEFINITION"}
+{"objectId": "AC-III-07-HYP-001", "subjectId": "AC-III-07", "relation": "BELONGS_TO", "researchIds": ["COL"], "scientificState": "OPEN_HYPOTHESIS"}
+{"objectId": "AC-I-01-CFG-001", "subjectId": "AC-I-01", "relation": "BELONGS_TO", "researchIds": ["NRN-NET", "NRN-NET-01"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-03-CFG-002", "subjectId": "AC-I-03", "relation": "BELONGS_TO", "researchIds": ["NRN-NET", "NRN-NET-02", "PBE", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-03-CFG-003", "subjectId": "AC-I-03", "relation": "BELONGS_TO", "researchIds": ["NRN-NET", "NRN-NET-02", "PBE", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-05-CFG-001", "subjectId": "AC-I-05", "relation": "BELONGS_TO", "researchIds": ["R-BT I", "A1-S01", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-I-06-CFG-002", "subjectId": "AC-I-06", "relation": "BELONGS_TO", "researchIds": ["R-BT III", "A1"], "scientificState": "SUPPORT"}
+{"objectId": "AC-II-01-CFG-004", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-II-01-CFG-005", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-01-CFG-001", "subjectId": "AC-III-01", "relation": "BELONGS_TO", "researchIds": ["A1-RD", "D-FK"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-03-CFG-001", "subjectId": "AC-III-03", "relation": "BELONGS_TO", "researchIds": ["D-FK"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-04-CFG-001", "subjectId": "AC-III-04", "relation": "BELONGS_TO", "researchIds": ["R-BT P01", "P02", "P03"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-04-CFG-002", "subjectId": "AC-III-04", "relation": "BELONGS_TO", "researchIds": ["R-BT P01", "P02", "P03"], "scientificState": "SUPPORT"}
+{"objectId": "AC-II-07-TST-001", "subjectId": "AC-II-07", "relation": "BELONGS_TO", "researchIds": ["R-CE"], "scientificState": "SUPPORT"}
+{"objectId": "AC-II-07-CFG-001", "subjectId": "AC-II-07", "relation": "BELONGS_TO", "researchIds": ["R-CE"], "scientificState": "SUPPORT"}
+{"objectId": "AC-II-01-FRM-002", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "MODEL_ASSUMPTION"}
+{"objectId": "AC-II-01-FRM-003", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "MODEL_ASSUMPTION"}
+{"objectId": "AC-II-04-FRM-002", "subjectId": "AC-II-04", "relation": "BELONGS_TO", "researchIds": ["R-BT", "R-BT IV"], "scientificState": "DEFINITION"}
+{"objectId": "AC-III-04-FRM-002", "subjectId": "AC-III-04", "relation": "BELONGS_TO", "researchIds": ["R-BT P01", "P02", "P03"], "scientificState": "DEFINITION"}
+{"objectId": "AC-III-06-FRM-002", "subjectId": "AC-III-06", "relation": "BELONGS_TO", "researchIds": ["P03"], "scientificState": "DERIVATION"}
+{"objectId": "AC-II-01-FRM-004", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "MODEL_ASSUMPTION"}
+{"objectId": "AC-II-01-FRM-005", "subjectId": "AC-II-01", "relation": "BELONGS_TO", "researchIds": ["R-BT II", "A1", "A1-S02"], "scientificState": "DERIVATION"}
+{"objectId": "AC-II-03-FRM-002", "subjectId": "AC-II-03", "relation": "BELONGS_TO", "researchIds": ["R-BT", "R-BT IV", "Grundgefüge II"], "scientificState": "DERIVATION"}
+{"objectId": "AC-II-04-FRM-003", "subjectId": "AC-II-04", "relation": "BELONGS_TO", "researchIds": ["R-BT", "R-BT IV"], "scientificState": "DEFINITION"}
+{"objectId": "AC-II-05-FRM-003", "subjectId": "AC-II-05", "relation": "BELONGS_TO", "researchIds": ["R-BT", "R-BT V"], "scientificState": "DERIVATION"}
+{"objectId": "AC-III-01-FRM-002", "subjectId": "AC-III-01", "relation": "BELONGS_TO", "researchIds": ["A1-RD", "D-FK"], "scientificState": "DERIVATION"}
+{"objectId": "AC-III-03-FRM-002", "subjectId": "AC-III-03", "relation": "BELONGS_TO", "researchIds": ["D-FK"], "scientificState": "DERIVATION"}
+{"objectId": "AC-III-04-FRM-003", "subjectId": "AC-III-04", "relation": "BELONGS_TO", "researchIds": ["R-BT P01", "P02", "P03"], "scientificState": "DERIVATION"}
+{"objectId": "AC-III-04-FRM-004", "subjectId": "AC-III-04", "relation": "BELONGS_TO", "researchIds": ["R-BT P01", "P02", "P03"], "scientificState": "DERIVATION"}
+{"objectId": "AC-III-05-FRM-002", "subjectId": "AC-III-05", "relation": "BELONGS_TO", "researchIds": ["P03"], "scientificState": "DERIVATION"}
+{"objectId": "AC-III-05-FRM-003", "subjectId": "AC-III-05", "relation": "BELONGS_TO", "researchIds": ["P03"], "scientificState": "DERIVATION"}
+{"objectId": "AC-III-07-TST-001", "subjectId": "AC-III-07", "relation": "BELONGS_TO", "researchIds": ["COL"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-07-RES-001", "subjectId": "AC-III-07", "relation": "BELONGS_TO", "researchIds": ["COL"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-III-07-RES-002", "subjectId": "AC-III-07", "relation": "BELONGS_TO", "researchIds": ["COL"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-III-07-RES-003", "subjectId": "AC-III-07", "relation": "BELONGS_TO", "researchIds": ["COL"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-III-07-CFG-001", "subjectId": "AC-III-07", "relation": "BELONGS_TO", "researchIds": ["COL"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-07-COD-001", "subjectId": "AC-III-07", "relation": "BELONGS_TO", "researchIds": ["COL"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-07-TST-002", "subjectId": "AC-III-07", "relation": "BELONGS_TO", "researchIds": ["COL"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-07-RES-004", "subjectId": "AC-III-07", "relation": "BELONGS_TO", "researchIds": ["COL"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-III-07-RES-005", "subjectId": "AC-III-07", "relation": "BELONGS_TO", "researchIds": ["COL"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-III-07-RES-006", "subjectId": "AC-III-07", "relation": "BELONGS_TO", "researchIds": ["COL"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-III-07-RES-007", "subjectId": "AC-III-07", "relation": "BELONGS_TO", "researchIds": ["COL"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-III-07-RES-008", "subjectId": "AC-III-07", "relation": "BELONGS_TO", "researchIds": ["COL"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-III-07-RES-009", "subjectId": "AC-III-07", "relation": "BELONGS_TO", "researchIds": ["COL"], "scientificState": "EXPERIMENTAL_RESULT"}
+{"objectId": "AC-III-07-CFG-002", "subjectId": "AC-III-07", "relation": "BELONGS_TO", "researchIds": ["COL"], "scientificState": "SUPPORT"}
+{"objectId": "AC-III-07-FRM-001", "subjectId": "AC-III-07", "relation": "BELONGS_TO", "researchIds": ["COL"], "scientificState": "POSSIBLE_APPLICATION"}
+{"objectId": "AC-III-07-FRM-002", "subjectId": "AC-III-07", "relation": "BELONGS_TO", "researchIds": ["COL"], "scientificState": "POSSIBLE_APPLICATION"}

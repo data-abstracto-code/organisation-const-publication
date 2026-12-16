@@ -1,0 +1,8 @@
+{
+  "id": "AC-III-06-THM-001",
+  "statement": "Quadratgleichheit und der obere Endwert sichern die Rekonstruktion einer monotonen booleschen Frage.",
+  "scope": "Endlicher freier Träger; nichtnegative binäre Wirkungsprofile und vorgegebener Grundwert",
+  "proofRefs": [
+    "AC-III-06-PRF-001"
+  ]
+}

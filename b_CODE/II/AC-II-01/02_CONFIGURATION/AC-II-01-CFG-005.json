@@ -1,0 +1,71 @@
+{
+  "id": "AC-II-01-CFG-005",
+  "title": "R-BT · Teilbestände und Wegstützen",
+  "subjects": [
+    "AC-II-01",
+    "AC-II-02",
+    "AC-II-03",
+    "AC-II-04",
+    "AC-II-05"
+  ],
+  "inputType": "registrierte Dateien und fest eingestellte Versuchsfälle",
+  "domain": "Kanonische A1-Aufgabe; endliches Zweilesartenmodell als gesonderte Verkörperung",
+  "preconditions": [
+    "Python 3.10+ mit aktiven Assertions",
+    "Isoliertes Laufverzeichnis"
+  ],
+  "operation": [
+    "R_BT_Pruefung.py"
+  ],
+  "resultType": "strukturierte Versuchsdateien und Laufprotokoll",
+  "expectedInvariant": "Klassengrenzen und Teilbestandsantworten bleiben mit den dokumentierten Antikettenberechnungen vereinbar.",
+  "boundaryCases": [
+    "Leere oder minimale Träger gemäß dem übernommenen Prüfprogramm, sofern dort erzeugt."
+  ],
+  "commands": [
+    [
+      "R_BT_Pruefung.py"
+    ]
+  ],
+  "files": [
+    {
+      "path": "b_CODE/II/AC-II-05/05_RESULT/supports/Ergebnis.json",
+      "workspacePath": "Ergebnis.json",
+      "objectId": "AC-II-05-RES-001"
+    },
+    {
+      "path": "b_CODE/II/AC-II-05/05_RESULT/supports/Formen.csv",
+      "workspacePath": "Formen.csv",
+      "objectId": "AC-II-05-RES-002"
+    },
+    {
+      "path": "b_CODE/II/AC-II-05/04_VERIFICATION/supports/R_BT_Pruefung.py",
+      "workspacePath": "R_BT_Pruefung.py",
+      "objectId": "AC-II-05-TST-001"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "b_CODE/II/AC-II-05/05_RESULT/supports/Ergebnis.json",
+      "workspacePath": "Ergebnis.json",
+      "objectId": "AC-II-05-RES-001",
+      "format": "json"
+    },
+    {
+      "path": "b_CODE/II/AC-II-05/05_RESULT/supports/Formen.csv",
+      "workspacePath": "Formen.csv",
+      "objectId": "AC-II-05-RES-002",
+      "format": "csv"
+    }
+  ],
+  "historicalReference": true,
+  "selfChecking": false,
+  "verificationRefs": [
+    "AC-II-05-TST-001"
+  ],
+  "referenceRefs": [
+    "AC-II-05-RES-001",
+    "AC-II-05-RES-002"
+  ],
+  "path": "b_CODE/II/AC-II-01/02_CONFIGURATION/AC-II-01-CFG-005.json"
+}

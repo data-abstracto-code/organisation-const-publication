@@ -1,0 +1,22 @@
+{
+  "exploration": 10172,
+  "holdout": 102,
+  "pair_queries": 20196,
+  "classes": {
+    "kein positiver Selbstweg": 1051,
+    "unvergleichbar": 14064,
+    "nur vorwaerts": 1542,
+    "nur rueckwaerts": 1542,
+    "Selbstrueckkehr": 283,
+    "wechselseitig": 1714
+  },
+  "checks": {
+    "projection_checks": 2210,
+    "seed_trials": 408,
+    "order_log_changed": 223,
+    "partial_reset_changed": 333
+  },
+  "python": "3.12.16",
+  "local_errors": 0,
+  "projection_errors": 0
+}

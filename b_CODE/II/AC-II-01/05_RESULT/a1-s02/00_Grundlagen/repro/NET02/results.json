@@ -1,0 +1,1613 @@
+{
+  "metadata": {
+    "states": [
+      0,
+      1
+    ],
+    "present_edge_relation_class": "partial deterministic functions (including empty); edge absence separate",
+    "candidate": "directed union of relational compositions of all finite walks; structural absence is unknown",
+    "local": "independent source-seeded event reachability; not arc consistency; no global filtering",
+    "global": "every present directed edge constrains a shared global assignment",
+    "fixed_definition": "one possible ordered state pair",
+    "free_definition": "at least two possible ordered state pairs",
+    "copresent_definition": "at destination both states reachable, same source origin; additional any-origin count reported",
+    "note": "suite totals count graph occurrences, not distinct isomorphism classes; inconsistent queries excluded from global fixed/free/excluded"
+  },
+  "suites": {
+    "all_2_nodes": {
+      "graphs": 10000,
+      "assignments_examined": 40000,
+      "consistent_graphs": 940,
+      "valid_assignments": 1024,
+      "ordered_pair_queries": 20000,
+      "local_no_reach": 4000,
+      "no_structural_path": 2000,
+      "global_free": 152,
+      "global_possible_pair_statements": 2048,
+      "global_excluded_pair_statements": 5472,
+      "local_no_reach_source_events": 1200,
+      "unreached_source_globally_possible": 448,
+      "inconsistent_graphs": 9060,
+      "global_inconsistent_queries": 18120,
+      "kstar_vs_global_mismatch": 1424,
+      "kstar_overprediction_queries": 1424,
+      "structural_path": 18000,
+      "global_fixed": 1728,
+      "local_reached": 16000,
+      "local_copresent_any_origin": 7600,
+      "local_copresent_same_origin": 7100
+    },
+    "directed_3_chain": {
+      "graphs": 100,
+      "assignments_examined": 800,
+      "consistent_graphs": 69,
+      "valid_assignments": 128,
+      "ordered_pair_queries": 600,
+      "local_no_reach": 388,
+      "no_structural_path": 339,
+      "global_free": 182,
+      "global_possible_pair_statements": 656,
+      "global_excluded_pair_statements": 1000,
+      "local_no_reach_source_events": 568,
+      "unreached_source_globally_possible": 312,
+      "inconsistent_graphs": 31,
+      "global_inconsistent_queries": 186,
+      "structural_path": 261,
+      "kstar_vs_global_mismatch": 244,
+      "kstar_overprediction_queries": 244,
+      "local_reached": 212,
+      "global_fixed": 232,
+      "local_copresent_any_origin": 44
+    },
+    "directed_3_cycle": {
+      "graphs": 1000,
+      "assignments_examined": 8000,
+      "consistent_graphs": 393,
+      "valid_assignments": 512,
+      "ordered_pair_queries": 6000,
+      "local_no_reach": 2040,
+      "no_structural_path": 870,
+      "global_free": 438,
+      "global_possible_pair_statements": 2880,
+      "global_excluded_pair_statements": 6552,
+      "local_no_reach_source_events": 1932,
+      "unreached_source_globally_possible": 720,
+      "inconsistent_graphs": 607,
+      "global_inconsistent_queries": 3642,
+      "structural_path": 5130,
+      "kstar_vs_global_mismatch": 1392,
+      "kstar_overprediction_queries": 1392,
+      "global_fixed": 1920,
+      "local_reached": 3960,
+      "local_copresent_any_origin": 720,
+      "local_copresent_same_origin": 264
+    },
+    "demonstration_cases": {
+      "graphs": 8,
+      "assignments_examined": 48,
+      "consistent_graphs": 5,
+      "valid_assignments": 8,
+      "ordered_pair_queries": 32,
+      "local_no_reach": 12,
+      "no_structural_path": 12,
+      "global_free": 2,
+      "global_possible_pair_statements": 20,
+      "global_excluded_pair_statements": 36,
+      "local_no_reach_source_events": 19,
+      "unreached_source_globally_possible": 9,
+      "local_reached": 20,
+      "structural_path": 20,
+      "global_fixed": 12,
+      "kstar_vs_global_mismatch": 7,
+      "kstar_overprediction_queries": 7,
+      "local_copresent_any_origin": 15,
+      "inconsistent_graphs": 3,
+      "local_copresent_same_origin": 12,
+      "global_inconsistent_queries": 18
+    }
+  },
+  "examples_minimized_within_enumerated_suites": {
+    "no_local_reach_but_global_possible": {
+      "nodes": 2,
+      "edges": [],
+      "query": [
+        0,
+        1
+      ],
+      "local_pairs": [],
+      "kstar_pairs": null,
+      "global_solutions": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "global_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "source_not_reached_but_globally_possible": {
+      "nodes": 2,
+      "edges": [],
+      "query": [
+        0,
+        1
+      ],
+      "local_pairs": [],
+      "kstar_pairs": null,
+      "global_solutions": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "global_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "global_inconsistent": {
+      "nodes": 2,
+      "edges": [
+        {
+          "from": 0,
+          "to": 0,
+          "relation": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "query": [
+        0,
+        1
+      ],
+      "local_pairs": [],
+      "kstar_pairs": null,
+      "global_solutions": [],
+      "global_pairs": []
+    },
+    "kstar_vs_global": {
+      "nodes": 2,
+      "edges": [
+        {
+          "from": 0,
+          "to": 0,
+          "relation": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "query": [
+        0,
+        1
+      ],
+      "local_pairs": [],
+      "kstar_pairs": null,
+      "global_solutions": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "global_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "kstar_overprediction": {
+      "nodes": 2,
+      "edges": [
+        {
+          "from": 0,
+          "to": 0,
+          "relation": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "query": [
+        0,
+        1
+      ],
+      "local_pairs": [],
+      "kstar_pairs": null,
+      "global_solutions": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "global_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "local_reach_global_inconsistent": {
+      "nodes": 2,
+      "edges": [
+        {
+          "from": 0,
+          "to": 0,
+          "relation": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "from": 0,
+          "to": 1,
+          "relation": [
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "query": [
+        0,
+        1
+      ],
+      "local_pairs": [
+        [
+          1,
+          0
+        ]
+      ],
+      "kstar_pairs": [
+        [
+          1,
+          0
+        ]
+      ],
+      "global_solutions": [],
+      "global_pairs": []
+    },
+    "connected_kstar_overprediction": {
+      "nodes": 2,
+      "edges": [
+        {
+          "from": 0,
+          "to": 0,
+          "relation": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "from": 0,
+          "to": 1,
+          "relation": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "query": [
+        0,
+        1
+      ],
+      "local_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "kstar_pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "global_solutions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "global_pairs": [
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "named_cases": {
+    "missing_edge": {
+      "nodes": 2,
+      "edges": [],
+      "global_solutions": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "queries": [
+        {
+          "query": [
+            0,
+            1
+          ],
+          "local_pairs": [],
+          "kstar_pairs": null,
+          "global_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "query": [
+            1,
+            0
+          ],
+          "local_pairs": [],
+          "kstar_pairs": null,
+          "global_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    "undefined_input": {
+      "nodes": 2,
+      "edges": [
+        {
+          "from": 0,
+          "to": 1,
+          "relation": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "global_solutions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "queries": [
+        {
+          "query": [
+            0,
+            1
+          ],
+          "local_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "kstar_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "global_pairs": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "query": [
+            1,
+            0
+          ],
+          "local_pairs": [],
+          "kstar_pairs": null,
+          "global_pairs": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "chain_partial": {
+      "nodes": 3,
+      "edges": [
+        {
+          "from": 0,
+          "to": 1,
+          "relation": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "relation": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "global_solutions": [
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "queries": [
+        {
+          "query": [
+            0,
+            1
+          ],
+          "local_pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "kstar_pairs": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "global_pairs": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "query": [
+            0,
+            2
+          ],
+          "local_pairs": [
+            [
+              1,
+              0
+            ]
+          ],
+          "kstar_pairs": [
+            [
+              1,
+              0
+            ]
+          ],
+          "global_pairs": [
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "query": [
+            1,
+            0
+          ],
+          "local_pairs": [],
+          "kstar_pairs": null,
+          "global_pairs": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "query": [
+            1,
+            2
+          ],
+          "local_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "kstar_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "global_pairs": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "query": [
+            2,
+            0
+          ],
+          "local_pairs": [],
+          "kstar_pairs": null,
+          "global_pairs": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "query": [
+            2,
+            1
+          ],
+          "local_pairs": [],
+          "kstar_pairs": null,
+          "global_pairs": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "odd_negative_cycle": {
+      "nodes": 3,
+      "edges": [
+        {
+          "from": 0,
+          "to": 1,
+          "relation": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "relation": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "from": 2,
+          "to": 0,
+          "relation": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "global_solutions": [],
+      "queries": [
+        {
+          "query": [
+            0,
+            1
+          ],
+          "local_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "kstar_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "global_pairs": null
+        },
+        {
+          "query": [
+            0,
+            2
+          ],
+          "local_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "kstar_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "global_pairs": null
+        },
+        {
+          "query": [
+            1,
+            0
+          ],
+          "local_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "kstar_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "global_pairs": null
+        },
+        {
+          "query": [
+            1,
+            2
+          ],
+          "local_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "kstar_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "global_pairs": null
+        },
+        {
+          "query": [
+            2,
+            0
+          ],
+          "local_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "kstar_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "global_pairs": null
+        },
+        {
+          "query": [
+            2,
+            1
+          ],
+          "local_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "kstar_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "global_pairs": null
+        }
+      ]
+    },
+    "parallel_constraints_cycle": {
+      "nodes": 3,
+      "edges": [
+        {
+          "from": 0,
+          "to": 1,
+          "relation": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "relation": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "from": 2,
+          "to": 0,
+          "relation": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "global_solutions": [],
+      "queries": [
+        {
+          "query": [
+            0,
+            1
+          ],
+          "local_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "kstar_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "global_pairs": null
+        },
+        {
+          "query": [
+            0,
+            2
+          ],
+          "local_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "kstar_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "global_pairs": null
+        },
+        {
+          "query": [
+            1,
+            0
+          ],
+          "local_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "kstar_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "global_pairs": null
+        },
+        {
+          "query": [
+            1,
+            2
+          ],
+          "local_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "kstar_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "global_pairs": null
+        },
+        {
+          "query": [
+            2,
+            0
+          ],
+          "local_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "kstar_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "global_pairs": null
+        },
+        {
+          "query": [
+            2,
+            1
+          ],
+          "local_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "kstar_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "global_pairs": null
+        }
+      ]
+    },
+    "edge_blocked_by_cycle": {
+      "nodes": 2,
+      "edges": [
+        {
+          "from": 0,
+          "to": 1,
+          "relation": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "from": 1,
+          "to": 0,
+          "relation": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "global_solutions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "queries": [
+        {
+          "query": [
+            0,
+            1
+          ],
+          "local_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "kstar_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "global_pairs": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "query": [
+            1,
+            0
+          ],
+          "local_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "kstar_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "global_pairs": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "global_inconsistent_disconnected": {
+      "nodes": 3,
+      "edges": [
+        {
+          "from": 0,
+          "to": 1,
+          "relation": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "relation": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ],
+      "global_solutions": [],
+      "queries": [
+        {
+          "query": [
+            0,
+            1
+          ],
+          "local_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "kstar_pairs": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "global_pairs": null
+        },
+        {
+          "query": [
+            0,
+            2
+          ],
+          "local_pairs": [],
+          "kstar_pairs": null,
+          "global_pairs": null
+        },
+        {
+          "query": [
+            1,
+            0
+          ],
+          "local_pairs": [],
+          "kstar_pairs": null,
+          "global_pairs": null
+        },
+        {
+          "query": [
+            1,
+            2
+          ],
+          "local_pairs": [],
+          "kstar_pairs": null,
+          "global_pairs": null
+        },
+        {
+          "query": [
+            2,
+            0
+          ],
+          "local_pairs": [],
+          "kstar_pairs": null,
+          "global_pairs": null
+        },
+        {
+          "query": [
+            2,
+            1
+          ],
+          "local_pairs": [],
+          "kstar_pairs": null,
+          "global_pairs": null
+        }
+      ]
+    },
+    "reverse_constraint": {
+      "nodes": 2,
+      "edges": [
+        {
+          "from": 1,
+          "to": 0,
+          "relation": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ],
+      "global_solutions": [
+        [
+          0,
+          0
+        ]
+      ],
+      "queries": [
+        {
+          "query": [
+            0,
+            1
+          ],
+          "local_pairs": [],
+          "kstar_pairs": null,
+          "global_pairs": [
+            [
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "query": [
+            1,
+            0
+          ],
+          "local_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "kstar_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "global_pairs": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

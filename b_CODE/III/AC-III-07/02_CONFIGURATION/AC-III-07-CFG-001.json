@@ -1,0 +1,79 @@
+{
+  "id": "AC-III-07-CFG-001",
+  "title": "COL / Grundgefüge II",
+  "subjects": [
+    "AC-III-07"
+  ],
+  "inputType": "registrierte Dateien und fest eingestellte Versuchsfälle",
+  "domain": "Endliche R-BT-Prüfungen",
+  "preconditions": [
+    "Python 3.10+ mit aktiven Assertions",
+    "Isoliertes Laufverzeichnis"
+  ],
+  "operation": [
+    "Pruefung.py"
+  ],
+  "resultType": "strukturierte Versuchsdateien und Laufprotokoll",
+  "expectedInvariant": "Übereinstimmung aller registrierten Resultate mit dem historischen Lauf",
+  "boundaryCases": [
+    "Leere oder minimale Träger gemäß dem übernommenen Prüfprogramm, sofern dort erzeugt."
+  ],
+  "commands": [
+    [
+      "Pruefung.py"
+    ]
+  ],
+  "files": [
+    {
+      "path": "b_CODE/III/AC-III-07/04_VERIFICATION/05/Pruefung.py",
+      "workspacePath": "Pruefung.py",
+      "objectId": "AC-III-07-TST-001"
+    },
+    {
+      "path": "b_CODE/III/AC-III-07/05_RESULT/05/Ergebnis.json",
+      "workspacePath": "Ergebnis.json",
+      "objectId": "AC-III-07-RES-001"
+    },
+    {
+      "path": "b_CODE/III/AC-III-07/05_RESULT/05/Formen.csv",
+      "workspacePath": "Formen.csv",
+      "objectId": "AC-III-07-RES-002"
+    },
+    {
+      "path": "b_CODE/III/AC-III-07/05_RESULT/05/Woerter.csv",
+      "workspacePath": "Woerter.csv",
+      "objectId": "AC-III-07-RES-003"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "b_CODE/III/AC-III-07/05_RESULT/05/Ergebnis.json",
+      "workspacePath": "Ergebnis.json",
+      "objectId": "AC-III-07-RES-001",
+      "format": "json"
+    },
+    {
+      "path": "b_CODE/III/AC-III-07/05_RESULT/05/Formen.csv",
+      "workspacePath": "Formen.csv",
+      "objectId": "AC-III-07-RES-002",
+      "format": "csv"
+    },
+    {
+      "path": "b_CODE/III/AC-III-07/05_RESULT/05/Woerter.csv",
+      "workspacePath": "Woerter.csv",
+      "objectId": "AC-III-07-RES-003",
+      "format": "csv"
+    }
+  ],
+  "historicalReference": true,
+  "selfChecking": true,
+  "verificationRefs": [
+    "AC-III-07-TST-001"
+  ],
+  "referenceRefs": [
+    "AC-III-07-RES-001",
+    "AC-III-07-RES-002",
+    "AC-III-07-RES-003"
+  ],
+  "path": "b_CODE/III/AC-III-07/02_CONFIGURATION/AC-III-07-CFG-001.json"
+}

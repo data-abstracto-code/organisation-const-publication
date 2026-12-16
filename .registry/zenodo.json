@@ -1,0 +1,42 @@
+{
+  "title": "Amort-const — Konstante der natürlichen Ordnung",
+  "englishTitle": "Amort-const — Constant of Natural Order",
+  "creator": "Amort, Marc",
+  "resourceType": "Publication / Preprint",
+  "version": "G02.20261216-rc1",
+  "language": [
+    "de",
+    "en"
+  ],
+  "description": "Die Amort-const bestimmt im endlichen R-BT-Modell, welche minimalen Zeugenbestände eine Verbindung tragen. Ihre kanonische Stützenmatrix entsteht als kleinster Fixpunkt der Wegkomposition. Die Schrift unterscheidet die allgemeine Organisationsfrage von dieser konkreten Realisation. Sie führt die Bestimmung durch Einzelgrenzen, die rekursive Trennung und die Eigenbedeutung einer Relation auf die Bedingungen zurück, unter denen ein Weg besteht oder entfällt. Beweise und endliche Rechenprüfungen sind getrennt ausgewiesen. Eine universelle Übertragung auf natürliche Gefüge bleibt offen.",
+  "keywords": [
+    "Amort-const",
+    "relationale Gefüge",
+    "rekursive Differenzbestimmung",
+    "Stützenmatrix",
+    "Antiketten",
+    "Wegabschluss",
+    "Fixpunkt",
+    "Blockerdualität",
+    "relationale Provenienz"
+  ],
+  "publicationDate": null,
+  "license": null,
+  "githubRelease": null,
+  "doi": null,
+  "relatedIdentifiers": [
+    {
+      "relation": "research snapshot",
+      "identifier": "https://github.com/data-abstracto-code/Amort-const/tree/8a606c50dc33214870a542bbc94821ad2893f302"
+    }
+  ],
+  "openApprovalFields": [
+    "publicationDate",
+    "license",
+    "githubRelease",
+    "doi",
+    "patent review",
+    "source clearance"
+  ],
+  "status": "LOCAL_PRIVATE_CANDIDATE"
+}

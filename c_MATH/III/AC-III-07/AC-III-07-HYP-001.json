@@ -1,0 +1,9 @@
+{
+  "id": "AC-III-07-HYP-001",
+  "status": "OPEN",
+  "statement": "Die Verbindung zu Collatz ist eine offene Forschungsreferenz.",
+  "originRefs": [
+    "AC-II-05-SRC-001"
+  ],
+  "sourcePage": 22
+}

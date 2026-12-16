@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Amort-const research object",
+  "type": "object",
+  "required": [
+    "id",
+    "type",
+    "family",
+    "subject",
+    "revision",
+    "title",
+    "path"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^AC-(I|II|III)-[0-9]{2}-[A-Z]{3}-[0-9]{3}$"
+    },
+    "type": {
+      "enum": [
+        "DEF",
+        "FRM",
+        "THM",
+        "PRF",
+        "LEM",
+        "COD",
+        "CFG",
+        "DAT",
+        "TST",
+        "RES",
+        "CEX",
+        "HYP",
+        "SRC",
+        "REF",
+        "LOG",
+        "ORG"
+      ]
+    },
+    "family": {
+      "enum": [
+        "AC-I",
+        "AC-II",
+        "AC-III"
+      ]
+    },
+    "subject": {
+      "type": "string",
+      "pattern": "^AC-(I|II|III)-[0-9]{2}$"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "proofRefs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^AC-(I|II|III)-[0-9]{2}-[A-Z]{3}-[0-9]{3}$"
+      }
+    },
+    "formulaRefs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^AC-(I|II|III)-[0-9]{2}-[A-Z]{3}-[0-9]{3}$"
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "THM"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "proofRefs"
+        ],
+        "properties": {
+          "proofRefs": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "FRM"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "definition",
+          "notation",
+          "expression"
+        ]
+      }
+    }
+  ]
+}

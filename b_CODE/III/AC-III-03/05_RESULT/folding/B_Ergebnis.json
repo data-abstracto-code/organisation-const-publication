@@ -1,0 +1,82 @@
+{
+  "I": {
+    "graphs": 64,
+    "closures": 15,
+    "connected": 38,
+    "ports_full": 2,
+    "ports_variable": 22
+  },
+  "II": {
+    "triples": 3375,
+    "strict": 510,
+    "exact_joint": 2188,
+    "joint_only": 450,
+    "hidden_all": 282
+  },
+  "III": {
+    "families": 168,
+    "dependent": 115,
+    "cases": 5376,
+    "changes": 1688,
+    "supports": [
+      3,
+      5,
+      10
+    ],
+    "cuts": [
+      3,
+      6,
+      9
+    ],
+    "second_level_edges": [
+      [
+        3,
+        6,
+        2
+      ],
+      [
+        3,
+        9,
+        1
+      ],
+      [
+        5,
+        3,
+        1
+      ],
+      [
+        5,
+        6,
+        4
+      ],
+      [
+        5,
+        9,
+        1
+      ],
+      [
+        10,
+        3,
+        2
+      ],
+      [
+        10,
+        6,
+        2
+      ],
+      [
+        10,
+        9,
+        8
+      ]
+    ]
+  },
+  "IV": {
+    "functions": 256,
+    "classes": 15,
+    "one_component": 142,
+    "cycles": 16,
+    "no_solution": 8,
+    "proper_parts": 224
+  }
+}

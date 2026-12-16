@@ -1,0 +1,29 @@
+{
+  "id": "AC-II-03-DEF-001",
+  "title": "Minimale Stützen",
+  "englishTitle": "Minimal supports",
+  "domain": "Monotone, endlich bezeugbare Boolesche Teilbestandsfrage",
+  "assumptions": "Monotone, endlich bezeugbare Boolesche Teilbestandsfrage",
+  "statement": "Die minimalen positiven Bestände bestimmen sämtliche positiven Antworten.",
+  "formulaRefs": [
+    "AC-II-03-FRM-001",
+    "AC-II-03-FRM-002"
+  ],
+  "proofRefs": [
+    "AC-II-03-PRF-001"
+  ],
+  "originRefs": [
+    "AC-II-05-SRC-001"
+  ],
+  "historicalLabels": [
+    "R-BT"
+  ],
+  "sourcePage": 7,
+  "operationRefs": [
+    "AC-II-01-CFG-005"
+  ],
+  "dependencyRefs": [
+    "AC-II-01-DEF-001"
+  ],
+  "counterexampleRefs": []
+}

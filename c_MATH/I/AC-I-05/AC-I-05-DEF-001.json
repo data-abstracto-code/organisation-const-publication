@@ -1,0 +1,28 @@
+{
+  "id": "AC-I-05-DEF-001",
+  "title": "Relationale Klassen",
+  "englishTitle": "Relational classes",
+  "domain": "Endliche binäre affine Modelle und Zweilesartenmodelle",
+  "assumptions": "Endliche binäre affine Modelle und Zweilesartenmodelle",
+  "statement": "Affinen Organisationsklassen liegen gemeinsame zulässige Belegungen zugrunde. Im Zweilesartenmodell entstehen Klassen durch Verkettung der beiden Gleichheitsrelationen.",
+  "formulaRefs": [
+    "AC-I-05-FRM-001"
+  ],
+  "proofRefs": [],
+  "originRefs": [
+    "AC-II-05-SRC-001",
+    "AC-I-05-SRC-001"
+  ],
+  "historicalLabels": [
+    "A1-S01",
+    "R-BT"
+  ],
+  "sourcePage": 4,
+  "operationRefs": [
+    "AC-I-05-CFG-001"
+  ],
+  "dependencyRefs": [
+    "AC-I-03-DEF-001"
+  ],
+  "counterexampleRefs": []
+}

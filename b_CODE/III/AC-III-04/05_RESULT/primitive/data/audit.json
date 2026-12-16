@@ -1,0 +1,7 @@
+{
+  "differing_families": 4329,
+  "differing_queries": 7497,
+  "objects": 7334,
+  "objects_with_violated_cuts": 1338,
+  "violated_cuts": 8820
+}

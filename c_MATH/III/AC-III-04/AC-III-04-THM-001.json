@@ -1,0 +1,8 @@
+{
+  "id": "AC-III-04-THM-001",
+  "statement": "Minimale und maximale Wirkungsbestände erschließen die Stützen und Entzüge, die r enthalten.",
+  "scope": "Monotone, endlich bezeugbare Frage mit einzeln variierbarer Bedingung r",
+  "proofRefs": [
+    "AC-III-04-PRF-001"
+  ]
+}

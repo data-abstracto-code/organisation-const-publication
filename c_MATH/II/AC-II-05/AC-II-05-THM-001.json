@@ -1,0 +1,8 @@
+{
+  "id": "AC-II-05-THM-001",
+  "statement": "Der kleinste Wegabschluss ist die Summe der nichtleeren Potenzen. Die aktive Diagonale ermöglicht die Idempotenz.",
+  "scope": "Endliches Zeugenmodell mit aktiver Diagonale; Implikationsordnung",
+  "proofRefs": [
+    "AC-II-05-PRF-001"
+  ]
+}

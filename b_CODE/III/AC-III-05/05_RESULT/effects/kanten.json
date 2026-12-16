@@ -1,0 +1,10 @@
+{
+  "active_pair_contexts": 38400,
+  "both": 1020,
+  "cycle_only": 4320,
+  "graph_edge_pairs": 11520,
+  "graphs": 1024,
+  "neither": 2340,
+  "path_only": 3840,
+  "question_squares": 253440
+}

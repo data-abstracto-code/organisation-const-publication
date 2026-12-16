@@ -1,0 +1,34 @@
+{
+  "groups": [
+    {
+      "n": 3,
+      "p": 2,
+      "systems": 106,
+      "queries": 2756
+    },
+    {
+      "n": 2,
+      "p": 3,
+      "systems": 301,
+      "queries": 4515
+    }
+  ],
+  "rings": [
+    {
+      "n": 3,
+      "queries": 26
+    },
+    {
+      "n": 4,
+      "queries": 80
+    },
+    {
+      "n": 5,
+      "queries": 242
+    },
+    {
+      "n": 6,
+      "queries": 728
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "AC-III-03-DEF-001",
+  "title": "Rückerschließung der Ordnung",
+  "englishTitle": "Reconstruction of order",
+  "domain": "Aktive x,y ∈ T ⊆ S und bekannte Ausgangsrelation E_S",
+  "assumptions": "Aktive x,y ∈ T ⊆ S und bekannte Ausgangsrelation E_S",
+  "statement": "Differenzprofile mit Ausgangsrelation erschließen die Teilbestandsantworten und über Minimierung die Stützenmatrix.",
+  "formulaRefs": [
+    "AC-III-03-FRM-001",
+    "AC-III-03-FRM-002"
+  ],
+  "proofRefs": [
+    "AC-III-03-PRF-001"
+  ],
+  "originRefs": [
+    "AC-II-05-SRC-001",
+    "AC-III-03-SRC-001"
+  ],
+  "historicalLabels": [
+    "R-BT",
+    "D-FK"
+  ],
+  "sourcePage": 12,
+  "operationRefs": [
+    "AC-III-03-CFG-001"
+  ],
+  "dependencyRefs": [
+    "AC-III-01-DEF-001",
+    "AC-II-05-DEF-001"
+  ],
+  "counterexampleRefs": []
+}

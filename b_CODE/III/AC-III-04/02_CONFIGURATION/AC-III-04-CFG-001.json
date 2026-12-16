@@ -1,0 +1,108 @@
+{
+  "id": "AC-III-04-CFG-001",
+  "title": "P02 · abstrakte primitive Stellung",
+  "subjects": [
+    "AC-III-04"
+  ],
+  "inputType": "registrierte Dateien und fest eingestellte Versuchsfälle",
+  "domain": "Monotone, endlich bezeugbare Frage mit einzeln variierbarer Bedingung r",
+  "preconditions": [
+    "Python 3.10+ mit aktiven Assertions",
+    "Isoliertes Laufverzeichnis"
+  ],
+  "operation": [
+    "p02.py",
+    "audit.py"
+  ],
+  "resultType": "strukturierte Versuchsdateien und Laufprotokoll",
+  "expectedInvariant": "Eingriffs- und Matrixoperationen werden gegen die abstrakten historischen Referenzen geprüft.",
+  "boundaryCases": [
+    "Leere oder minimale Träger gemäß dem übernommenen Prüfprogramm, sofern dort erzeugt."
+  ],
+  "commands": [
+    [
+      "p02.py"
+    ],
+    [
+      "audit.py"
+    ]
+  ],
+  "files": [
+    {
+      "path": "b_CODE/III/AC-III-04/04_VERIFICATION/primitive/audit.py",
+      "workspacePath": "audit.py",
+      "objectId": "AC-III-04-TST-001"
+    },
+    {
+      "path": "b_CODE/III/AC-III-04/05_RESULT/primitive/data/audit.json",
+      "workspacePath": "data/audit.json",
+      "objectId": "AC-III-04-RES-001"
+    },
+    {
+      "path": "b_CODE/III/AC-III-04/05_RESULT/primitive/data/counts.json",
+      "workspacePath": "data/counts.json",
+      "objectId": "AC-III-04-RES-002"
+    },
+    {
+      "path": "b_CODE/III/AC-III-04/05_RESULT/primitive/data/cuts.csv",
+      "workspacePath": "data/cuts.csv",
+      "objectId": "AC-III-04-RES-003"
+    },
+    {
+      "path": "b_CODE/III/AC-III-04/05_RESULT/primitive/data/differences.csv",
+      "workspacePath": "data/differences.csv",
+      "objectId": "AC-III-04-RES-004"
+    },
+    {
+      "path": "b_CODE/III/AC-III-04/05_RESULT/primitive/data/independence.json",
+      "workspacePath": "data/independence.json",
+      "objectId": "AC-III-04-RES-005"
+    },
+    {
+      "path": "b_CODE/III/AC-III-04/05_RESULT/primitive/data/observations.jsonl",
+      "workspacePath": "data/observations.jsonl",
+      "objectId": "AC-III-04-RES-006"
+    },
+    {
+      "path": "b_CODE/III/AC-III-04/05_RESULT/primitive/data/supplement.json",
+      "workspacePath": "data/supplement.json",
+      "objectId": "AC-III-04-RES-007"
+    },
+    {
+      "path": "b_CODE/III/AC-III-04/01_OPERATION/primitive/p02.py",
+      "workspacePath": "p02.py",
+      "objectId": "AC-III-04-COD-001"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "b_CODE/III/AC-III-04/05_RESULT/primitive/data/independence.json",
+      "workspacePath": "data/independence.json",
+      "objectId": "AC-III-04-RES-005",
+      "format": "json"
+    },
+    {
+      "path": "b_CODE/III/AC-III-04/05_RESULT/primitive/data/counts.json",
+      "workspacePath": "data/counts.json",
+      "objectId": "AC-III-04-RES-002",
+      "format": "json"
+    },
+    {
+      "path": "b_CODE/III/AC-III-04/05_RESULT/primitive/data/audit.json",
+      "workspacePath": "data/audit.json",
+      "objectId": "AC-III-04-RES-001",
+      "format": "json"
+    }
+  ],
+  "historicalReference": true,
+  "selfChecking": false,
+  "verificationRefs": [
+    "AC-III-04-TST-001"
+  ],
+  "referenceRefs": [
+    "AC-III-04-RES-005",
+    "AC-III-04-RES-002",
+    "AC-III-04-RES-001"
+  ],
+  "path": "b_CODE/III/AC-III-04/02_CONFIGURATION/AC-III-04-CFG-001.json"
+}

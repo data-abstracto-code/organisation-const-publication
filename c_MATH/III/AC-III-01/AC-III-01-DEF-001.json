@@ -1,0 +1,30 @@
+{
+  "id": "AC-III-01-DEF-001",
+  "title": "Rekursive Differenzbestimmung",
+  "englishTitle": "Recursive determination of difference",
+  "domain": "B ⊆ T ⊆ S mit festen Lesarten und erhaltenem Bezug B",
+  "assumptions": "B ⊆ T ⊆ S mit festen Lesarten und erhaltenem Bezug B",
+  "statement": "Verbindungen, die bei Einschränkung wegfallen, bilden die Trennungsmenge. Über drei geschachtelte Bestände zerfällt sie disjunkt.",
+  "formulaRefs": [
+    "AC-III-01-FRM-001",
+    "AC-III-01-FRM-002"
+  ],
+  "proofRefs": [
+    "AC-III-01-PRF-001"
+  ],
+  "originRefs": [
+    "AC-II-05-SRC-001"
+  ],
+  "historicalLabels": [
+    "A1-RD",
+    "D-FK"
+  ],
+  "sourcePage": 9,
+  "operationRefs": [
+    "AC-III-01-CFG-001"
+  ],
+  "dependencyRefs": [
+    "AC-II-01-DEF-001"
+  ],
+  "counterexampleRefs": []
+}

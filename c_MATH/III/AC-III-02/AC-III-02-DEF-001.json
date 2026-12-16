@@ -1,0 +1,29 @@
+{
+  "id": "AC-III-02-DEF-001",
+  "title": "Tiefe der Trennung",
+  "englishTitle": "Depth of separation",
+  "domain": "Endliches freies Zweilesartenmodell mit bipartitem Randgraph H",
+  "assumptions": "Endliches freies Zweilesartenmodell mit bipartitem Randgraph H",
+  "statement": "Trennungstiefe, freie Klassenbreite, maximale Paarung und minimale Knotenüberdeckung sind gleich.",
+  "formulaRefs": [
+    "AC-III-02-FRM-001"
+  ],
+  "proofRefs": [
+    "AC-III-02-PRF-001"
+  ],
+  "originRefs": [
+    "AC-II-05-SRC-001",
+    "AC-III-02-SRC-001"
+  ],
+  "historicalLabels": [
+    "A1-RD"
+  ],
+  "sourcePage": 10,
+  "operationRefs": [
+    "AC-III-01-CFG-001"
+  ],
+  "dependencyRefs": [
+    "AC-III-01-DEF-001"
+  ],
+  "counterexampleRefs": []
+}

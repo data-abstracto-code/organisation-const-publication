@@ -1,0 +1,2483 @@
+{
+  "frozen_K": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "seed": {
+    "name": "seed",
+    "nodes": 3,
+    "edges": 2,
+    "assignments": 8,
+    "valid": 2,
+    "queries": 6,
+    "counts": {
+      "excluded": 3,
+      "fixed": 3
+    },
+    "k_errors": 0,
+    "runtime_errors": 0,
+    "consistency_errors": 0,
+    "complement_errors": 0,
+    "max_rounds": 3,
+    "recurrence_transmissions": 32,
+    "copresent_both": 0
+  },
+  "named_tests": [
+    {
+      "name": "even_ring",
+      "nodes": 8,
+      "edges": 8,
+      "assignments": 256,
+      "valid": 2,
+      "queries": 56,
+      "counts": {
+        "excluded": 28,
+        "fixed": 28
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 640,
+      "copresent_both": 0
+    },
+    {
+      "name": "odd_ring",
+      "nodes": 9,
+      "edges": 9,
+      "assignments": 512,
+      "valid": 0,
+      "queries": 72,
+      "counts": {
+        "inconsistent": 72
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 10,
+      "recurrence_transmissions": 3240,
+      "copresent_both": 162
+    },
+    {
+      "name": "mesh",
+      "nodes": 8,
+      "edges": 12,
+      "assignments": 256,
+      "valid": 2,
+      "queries": 56,
+      "counts": {
+        "excluded": 28,
+        "fixed": 28
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 620,
+      "copresent_both": 0
+    },
+    {
+      "name": "mesh_plus_isolated",
+      "nodes": 9,
+      "edges": 12,
+      "assignments": 512,
+      "valid": 4,
+      "queries": 72,
+      "counts": {
+        "excluded": 28,
+        "fixed": 28,
+        "free": 16
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 620,
+      "copresent_both": 0
+    },
+    {
+      "name": "mesh_edge_failure",
+      "nodes": 8,
+      "edges": 11,
+      "assignments": 256,
+      "valid": 2,
+      "queries": 56,
+      "counts": {
+        "excluded": 28,
+        "fixed": 28
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 584,
+      "copresent_both": 0
+    },
+    {
+      "name": "mesh_wrong_relation",
+      "nodes": 8,
+      "edges": 13,
+      "assignments": 256,
+      "valid": 0,
+      "queries": 56,
+      "counts": {
+        "inconsistent": 56
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 6,
+      "recurrence_transmissions": 2092,
+      "copresent_both": 128
+    },
+    {
+      "name": "disconnected_odd_cycle",
+      "nodes": 8,
+      "edges": 5,
+      "assignments": 256,
+      "valid": 0,
+      "queries": 56,
+      "counts": {
+        "inconsistent": 56
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 176,
+      "copresent_both": 18
+    }
+  ],
+  "random_summary": {
+    "assignments": 100288,
+    "valid": 318,
+    "queries": 7942,
+    "k_errors": 0,
+    "runtime_errors": 0,
+    "consistency_errors": 0,
+    "complement_errors": 0,
+    "copresent_both": 6174,
+    "cases": 120,
+    "inconsistent_cases": 40,
+    "counts": {
+      "excluded": 2075,
+      "fixed": 2075,
+      "inconsistent": 3002,
+      "free": 790
+    }
+  },
+  "all_holdout": {
+    "assignments": 102592,
+    "valid": 328,
+    "queries": 8366,
+    "k_errors": 0,
+    "runtime_errors": 0,
+    "consistency_errors": 0,
+    "complement_errors": 0,
+    "copresent_both": 6482,
+    "cases": 127,
+    "inconsistent_cases": 43,
+    "counts": {
+      "excluded": 2187,
+      "fixed": 2187,
+      "inconsistent": 3186,
+      "free": 806
+    }
+  },
+  "random_tests": [
+    {
+      "name": "random_000",
+      "nodes": 8,
+      "edges": 11,
+      "assignments": 256,
+      "valid": 2,
+      "queries": 56,
+      "counts": {
+        "excluded": 28,
+        "fixed": 28
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 676,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_001",
+      "nodes": 12,
+      "edges": 13,
+      "assignments": 4096,
+      "valid": 0,
+      "queries": 132,
+      "counts": {
+        "inconsistent": 132
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 10,
+      "recurrence_transmissions": 4688,
+      "copresent_both": 242
+    },
+    {
+      "name": "random_002",
+      "nodes": 7,
+      "edges": 5,
+      "assignments": 128,
+      "valid": 8,
+      "queries": 42,
+      "counts": {
+        "excluded": 10,
+        "fixed": 10,
+        "free": 22
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 192,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_003",
+      "nodes": 11,
+      "edges": 14,
+      "assignments": 2048,
+      "valid": 0,
+      "queries": 110,
+      "counts": {
+        "inconsistent": 110
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 9,
+      "recurrence_transmissions": 4160,
+      "copresent_both": 200
+    },
+    {
+      "name": "random_004",
+      "nodes": 7,
+      "edges": 7,
+      "assignments": 128,
+      "valid": 4,
+      "queries": 42,
+      "counts": {
+        "excluded": 15,
+        "fixed": 15,
+        "free": 12
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 328,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_005",
+      "nodes": 10,
+      "edges": 19,
+      "assignments": 1024,
+      "valid": 0,
+      "queries": 90,
+      "counts": {
+        "inconsistent": 90
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 3044,
+      "copresent_both": 200
+    },
+    {
+      "name": "random_006",
+      "nodes": 9,
+      "edges": 11,
+      "assignments": 512,
+      "valid": 2,
+      "queries": 72,
+      "counts": {
+        "excluded": 36,
+        "fixed": 36
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 820,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_007",
+      "nodes": 7,
+      "edges": 6,
+      "assignments": 128,
+      "valid": 4,
+      "queries": 42,
+      "counts": {
+        "excluded": 15,
+        "fixed": 15,
+        "free": 12
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 260,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_008",
+      "nodes": 8,
+      "edges": 9,
+      "assignments": 256,
+      "valid": 2,
+      "queries": 56,
+      "counts": {
+        "excluded": 28,
+        "fixed": 28
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 512,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_009",
+      "nodes": 7,
+      "edges": 9,
+      "assignments": 128,
+      "valid": 0,
+      "queries": 42,
+      "counts": {
+        "inconsistent": 42
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 928,
+      "copresent_both": 72
+    },
+    {
+      "name": "random_010",
+      "nodes": 12,
+      "edges": 14,
+      "assignments": 4096,
+      "valid": 2,
+      "queries": 132,
+      "counts": {
+        "excluded": 66,
+        "fixed": 66
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 6,
+      "recurrence_transmissions": 1700,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_011",
+      "nodes": 7,
+      "edges": 6,
+      "assignments": 128,
+      "valid": 2,
+      "queries": 42,
+      "counts": {
+        "excluded": 21,
+        "fixed": 21
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 352,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_012",
+      "nodes": 6,
+      "edges": 7,
+      "assignments": 64,
+      "valid": 4,
+      "queries": 30,
+      "counts": {
+        "excluded": 10,
+        "fixed": 10,
+        "free": 10
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 3,
+      "recurrence_transmissions": 204,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_013",
+      "nodes": 8,
+      "edges": 5,
+      "assignments": 256,
+      "valid": 16,
+      "queries": 56,
+      "counts": {
+        "excluded": 10,
+        "fixed": 10,
+        "free": 36
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 168,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_014",
+      "nodes": 6,
+      "edges": 3,
+      "assignments": 64,
+      "valid": 8,
+      "queries": 30,
+      "counts": {
+        "excluded": 4,
+        "fixed": 4,
+        "free": 22
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 3,
+      "recurrence_transmissions": 40,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_015",
+      "nodes": 11,
+      "edges": 18,
+      "assignments": 2048,
+      "valid": 0,
+      "queries": 110,
+      "counts": {
+        "inconsistent": 110
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 3424,
+      "copresent_both": 242
+    },
+    {
+      "name": "random_016",
+      "nodes": 9,
+      "edges": 9,
+      "assignments": 512,
+      "valid": 2,
+      "queries": 72,
+      "counts": {
+        "excluded": 36,
+        "fixed": 36
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 6,
+      "recurrence_transmissions": 816,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_017",
+      "nodes": 8,
+      "edges": 8,
+      "assignments": 256,
+      "valid": 2,
+      "queries": 56,
+      "counts": {
+        "excluded": 28,
+        "fixed": 28
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 6,
+      "recurrence_transmissions": 684,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_018",
+      "nodes": 11,
+      "edges": 22,
+      "assignments": 2048,
+      "valid": 2,
+      "queries": 110,
+      "counts": {
+        "excluded": 55,
+        "fixed": 55
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 1848,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_019",
+      "nodes": 6,
+      "edges": 5,
+      "assignments": 64,
+      "valid": 2,
+      "queries": 30,
+      "counts": {
+        "excluded": 15,
+        "fixed": 15
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 264,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_020",
+      "nodes": 11,
+      "edges": 13,
+      "assignments": 2048,
+      "valid": 8,
+      "queries": 110,
+      "counts": {
+        "excluded": 36,
+        "fixed": 36,
+        "free": 38
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 976,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_021",
+      "nodes": 5,
+      "edges": 6,
+      "assignments": 32,
+      "valid": 0,
+      "queries": 20,
+      "counts": {
+        "inconsistent": 20
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 6,
+      "recurrence_transmissions": 576,
+      "copresent_both": 50
+    },
+    {
+      "name": "random_022",
+      "nodes": 9,
+      "edges": 12,
+      "assignments": 512,
+      "valid": 2,
+      "queries": 72,
+      "counts": {
+        "excluded": 36,
+        "fixed": 36
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 6,
+      "recurrence_transmissions": 1140,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_023",
+      "nodes": 6,
+      "edges": 7,
+      "assignments": 64,
+      "valid": 4,
+      "queries": 30,
+      "counts": {
+        "excluded": 10,
+        "fixed": 10,
+        "free": 10
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 3,
+      "recurrence_transmissions": 216,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_024",
+      "nodes": 5,
+      "edges": 4,
+      "assignments": 32,
+      "valid": 4,
+      "queries": 20,
+      "counts": {
+        "excluded": 6,
+        "fixed": 6,
+        "free": 8
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 3,
+      "recurrence_transmissions": 92,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_025",
+      "nodes": 9,
+      "edges": 8,
+      "assignments": 512,
+      "valid": 2,
+      "queries": 72,
+      "counts": {
+        "excluded": 36,
+        "fixed": 36
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 6,
+      "recurrence_transmissions": 800,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_026",
+      "nodes": 8,
+      "edges": 6,
+      "assignments": 256,
+      "valid": 8,
+      "queries": 56,
+      "counts": {
+        "excluded": 11,
+        "fixed": 11,
+        "free": 34
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 3,
+      "recurrence_transmissions": 140,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_027",
+      "nodes": 10,
+      "edges": 14,
+      "assignments": 1024,
+      "valid": 0,
+      "queries": 90,
+      "counts": {
+        "inconsistent": 90
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 6,
+      "recurrence_transmissions": 2604,
+      "copresent_both": 162
+    },
+    {
+      "name": "random_028",
+      "nodes": 10,
+      "edges": 15,
+      "assignments": 1024,
+      "valid": 2,
+      "queries": 90,
+      "counts": {
+        "excluded": 45,
+        "fixed": 45
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 1136,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_029",
+      "nodes": 6,
+      "edges": 8,
+      "assignments": 64,
+      "valid": 0,
+      "queries": 30,
+      "counts": {
+        "inconsistent": 30
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 7,
+      "recurrence_transmissions": 1080,
+      "copresent_both": 72
+    },
+    {
+      "name": "random_030",
+      "nodes": 5,
+      "edges": 4,
+      "assignments": 32,
+      "valid": 2,
+      "queries": 20,
+      "counts": {
+        "excluded": 10,
+        "fixed": 10
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 144,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_031",
+      "nodes": 10,
+      "edges": 18,
+      "assignments": 1024,
+      "valid": 0,
+      "queries": 90,
+      "counts": {
+        "inconsistent": 90
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 6,
+      "recurrence_transmissions": 3212,
+      "copresent_both": 200
+    },
+    {
+      "name": "random_032",
+      "nodes": 6,
+      "edges": 4,
+      "assignments": 64,
+      "valid": 8,
+      "queries": 30,
+      "counts": {
+        "excluded": 6,
+        "fixed": 6,
+        "free": 18
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 3,
+      "recurrence_transmissions": 92,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_033",
+      "nodes": 7,
+      "edges": 8,
+      "assignments": 128,
+      "valid": 0,
+      "queries": 42,
+      "counts": {
+        "inconsistent": 42
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 8,
+      "recurrence_transmissions": 1484,
+      "copresent_both": 98
+    },
+    {
+      "name": "random_034",
+      "nodes": 6,
+      "edges": 8,
+      "assignments": 64,
+      "valid": 2,
+      "queries": 30,
+      "counts": {
+        "excluded": 15,
+        "fixed": 15
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 328,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_035",
+      "nodes": 7,
+      "edges": 5,
+      "assignments": 128,
+      "valid": 4,
+      "queries": 42,
+      "counts": {
+        "excluded": 15,
+        "fixed": 15,
+        "free": 12
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 252,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_036",
+      "nodes": 12,
+      "edges": 14,
+      "assignments": 4096,
+      "valid": 4,
+      "queries": 132,
+      "counts": {
+        "excluded": 55,
+        "fixed": 55,
+        "free": 22
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 1392,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_037",
+      "nodes": 7,
+      "edges": 4,
+      "assignments": 128,
+      "valid": 8,
+      "queries": 42,
+      "counts": {
+        "excluded": 6,
+        "fixed": 6,
+        "free": 30
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 3,
+      "recurrence_transmissions": 64,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_038",
+      "nodes": 10,
+      "edges": 11,
+      "assignments": 1024,
+      "valid": 2,
+      "queries": 90,
+      "counts": {
+        "excluded": 45,
+        "fixed": 45
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 948,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_039",
+      "nodes": 10,
+      "edges": 16,
+      "assignments": 1024,
+      "valid": 0,
+      "queries": 90,
+      "counts": {
+        "inconsistent": 90
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 6,
+      "recurrence_transmissions": 3224,
+      "copresent_both": 200
+    },
+    {
+      "name": "random_040",
+      "nodes": 10,
+      "edges": 11,
+      "assignments": 1024,
+      "valid": 4,
+      "queries": 90,
+      "counts": {
+        "excluded": 36,
+        "fixed": 36,
+        "free": 18
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 876,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_041",
+      "nodes": 6,
+      "edges": 6,
+      "assignments": 64,
+      "valid": 0,
+      "queries": 30,
+      "counts": {
+        "inconsistent": 30
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 312,
+      "copresent_both": 32
+    },
+    {
+      "name": "random_042",
+      "nodes": 10,
+      "edges": 12,
+      "assignments": 1024,
+      "valid": 2,
+      "queries": 90,
+      "counts": {
+        "excluded": 45,
+        "fixed": 45
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 6,
+      "recurrence_transmissions": 1196,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_043",
+      "nodes": 9,
+      "edges": 10,
+      "assignments": 512,
+      "valid": 0,
+      "queries": 72,
+      "counts": {
+        "inconsistent": 72
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 8,
+      "recurrence_transmissions": 2816,
+      "copresent_both": 162
+    },
+    {
+      "name": "random_044",
+      "nodes": 10,
+      "edges": 12,
+      "assignments": 1024,
+      "valid": 4,
+      "queries": 90,
+      "counts": {
+        "excluded": 36,
+        "fixed": 36,
+        "free": 18
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 916,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_045",
+      "nodes": 11,
+      "edges": 15,
+      "assignments": 2048,
+      "valid": 0,
+      "queries": 110,
+      "counts": {
+        "inconsistent": 110
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 6,
+      "recurrence_transmissions": 2472,
+      "copresent_both": 162
+    },
+    {
+      "name": "random_046",
+      "nodes": 6,
+      "edges": 5,
+      "assignments": 64,
+      "valid": 2,
+      "queries": 30,
+      "counts": {
+        "excluded": 15,
+        "fixed": 15
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 264,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_047",
+      "nodes": 11,
+      "edges": 19,
+      "assignments": 2048,
+      "valid": 0,
+      "queries": 110,
+      "counts": {
+        "inconsistent": 110
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 6,
+      "recurrence_transmissions": 4112,
+      "copresent_both": 242
+    },
+    {
+      "name": "random_048",
+      "nodes": 6,
+      "edges": 3,
+      "assignments": 64,
+      "valid": 8,
+      "queries": 30,
+      "counts": {
+        "excluded": 6,
+        "fixed": 6,
+        "free": 18
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 88,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_049",
+      "nodes": 10,
+      "edges": 11,
+      "assignments": 1024,
+      "valid": 0,
+      "queries": 90,
+      "counts": {
+        "inconsistent": 90
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 6,
+      "recurrence_transmissions": 2172,
+      "copresent_both": 162
+    },
+    {
+      "name": "random_050",
+      "nodes": 12,
+      "edges": 17,
+      "assignments": 4096,
+      "valid": 2,
+      "queries": 132,
+      "counts": {
+        "excluded": 66,
+        "fixed": 66
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 7,
+      "recurrence_transmissions": 2620,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_051",
+      "nodes": 9,
+      "edges": 11,
+      "assignments": 512,
+      "valid": 0,
+      "queries": 72,
+      "counts": {
+        "inconsistent": 72
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 8,
+      "recurrence_transmissions": 2236,
+      "copresent_both": 128
+    },
+    {
+      "name": "random_052",
+      "nodes": 8,
+      "edges": 8,
+      "assignments": 256,
+      "valid": 4,
+      "queries": 56,
+      "counts": {
+        "excluded": 21,
+        "fixed": 21,
+        "free": 14
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 384,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_053",
+      "nodes": 5,
+      "edges": 2,
+      "assignments": 32,
+      "valid": 8,
+      "queries": 20,
+      "counts": {
+        "excluded": 3,
+        "fixed": 3,
+        "free": 14
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 3,
+      "recurrence_transmissions": 32,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_054",
+      "nodes": 7,
+      "edges": 12,
+      "assignments": 128,
+      "valid": 2,
+      "queries": 42,
+      "counts": {
+        "excluded": 21,
+        "fixed": 21
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 644,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_055",
+      "nodes": 5,
+      "edges": 4,
+      "assignments": 32,
+      "valid": 2,
+      "queries": 20,
+      "counts": {
+        "excluded": 10,
+        "fixed": 10
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 176,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_056",
+      "nodes": 5,
+      "edges": 4,
+      "assignments": 32,
+      "valid": 4,
+      "queries": 20,
+      "counts": {
+        "excluded": 6,
+        "fixed": 6,
+        "free": 8
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 3,
+      "recurrence_transmissions": 92,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_057",
+      "nodes": 6,
+      "edges": 4,
+      "assignments": 64,
+      "valid": 4,
+      "queries": 30,
+      "counts": {
+        "excluded": 7,
+        "fixed": 7,
+        "free": 16
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 96,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_058",
+      "nodes": 12,
+      "edges": 27,
+      "assignments": 4096,
+      "valid": 2,
+      "queries": 132,
+      "counts": {
+        "excluded": 66,
+        "fixed": 66
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 2392,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_059",
+      "nodes": 8,
+      "edges": 14,
+      "assignments": 256,
+      "valid": 0,
+      "queries": 56,
+      "counts": {
+        "inconsistent": 56
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 1832,
+      "copresent_both": 128
+    },
+    {
+      "name": "random_060",
+      "nodes": 10,
+      "edges": 17,
+      "assignments": 1024,
+      "valid": 2,
+      "queries": 90,
+      "counts": {
+        "excluded": 45,
+        "fixed": 45
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 1332,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_061",
+      "nodes": 10,
+      "edges": 11,
+      "assignments": 1024,
+      "valid": 2,
+      "queries": 90,
+      "counts": {
+        "excluded": 45,
+        "fixed": 45
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 980,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_062",
+      "nodes": 11,
+      "edges": 13,
+      "assignments": 2048,
+      "valid": 2,
+      "queries": 110,
+      "counts": {
+        "excluded": 55,
+        "fixed": 55
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 6,
+      "recurrence_transmissions": 1484,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_063",
+      "nodes": 6,
+      "edges": 7,
+      "assignments": 64,
+      "valid": 0,
+      "queries": 30,
+      "counts": {
+        "inconsistent": 30
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 7,
+      "recurrence_transmissions": 916,
+      "copresent_both": 72
+    },
+    {
+      "name": "random_064",
+      "nodes": 8,
+      "edges": 5,
+      "assignments": 256,
+      "valid": 8,
+      "queries": 56,
+      "counts": {
+        "excluded": 15,
+        "fixed": 15,
+        "free": 26
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 216,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_065",
+      "nodes": 6,
+      "edges": 6,
+      "assignments": 64,
+      "valid": 2,
+      "queries": 30,
+      "counts": {
+        "excluded": 15,
+        "fixed": 15
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 260,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_066",
+      "nodes": 7,
+      "edges": 10,
+      "assignments": 128,
+      "valid": 2,
+      "queries": 42,
+      "counts": {
+        "excluded": 21,
+        "fixed": 21
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 648,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_067",
+      "nodes": 5,
+      "edges": 4,
+      "assignments": 32,
+      "valid": 0,
+      "queries": 20,
+      "counts": {
+        "inconsistent": 20
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 6,
+      "recurrence_transmissions": 308,
+      "copresent_both": 32
+    },
+    {
+      "name": "random_068",
+      "nodes": 9,
+      "edges": 15,
+      "assignments": 512,
+      "valid": 2,
+      "queries": 72,
+      "counts": {
+        "excluded": 36,
+        "fixed": 36
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 1208,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_069",
+      "nodes": 7,
+      "edges": 4,
+      "assignments": 128,
+      "valid": 8,
+      "queries": 42,
+      "counts": {
+        "excluded": 10,
+        "fixed": 10,
+        "free": 22
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 144,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_070",
+      "nodes": 11,
+      "edges": 15,
+      "assignments": 2048,
+      "valid": 2,
+      "queries": 110,
+      "counts": {
+        "excluded": 55,
+        "fixed": 55
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 6,
+      "recurrence_transmissions": 1704,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_071",
+      "nodes": 9,
+      "edges": 11,
+      "assignments": 512,
+      "valid": 0,
+      "queries": 72,
+      "counts": {
+        "inconsistent": 72
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 8,
+      "recurrence_transmissions": 2552,
+      "copresent_both": 162
+    },
+    {
+      "name": "random_072",
+      "nodes": 10,
+      "edges": 11,
+      "assignments": 1024,
+      "valid": 4,
+      "queries": 90,
+      "counts": {
+        "excluded": 36,
+        "fixed": 36,
+        "free": 18
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 6,
+      "recurrence_transmissions": 952,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_073",
+      "nodes": 8,
+      "edges": 9,
+      "assignments": 256,
+      "valid": 0,
+      "queries": 56,
+      "counts": {
+        "inconsistent": 56
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 8,
+      "recurrence_transmissions": 1916,
+      "copresent_both": 128
+    },
+    {
+      "name": "random_074",
+      "nodes": 7,
+      "edges": 7,
+      "assignments": 128,
+      "valid": 2,
+      "queries": 42,
+      "counts": {
+        "excluded": 21,
+        "fixed": 21
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 428,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_075",
+      "nodes": 11,
+      "edges": 20,
+      "assignments": 2048,
+      "valid": 0,
+      "queries": 110,
+      "counts": {
+        "inconsistent": 110
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 7,
+      "recurrence_transmissions": 4924,
+      "copresent_both": 242
+    },
+    {
+      "name": "random_076",
+      "nodes": 10,
+      "edges": 16,
+      "assignments": 1024,
+      "valid": 2,
+      "queries": 90,
+      "counts": {
+        "excluded": 45,
+        "fixed": 45
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 1200,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_077",
+      "nodes": 8,
+      "edges": 5,
+      "assignments": 256,
+      "valid": 8,
+      "queries": 56,
+      "counts": {
+        "excluded": 9,
+        "fixed": 9,
+        "free": 38
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 120,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_078",
+      "nodes": 6,
+      "edges": 3,
+      "assignments": 64,
+      "valid": 8,
+      "queries": 30,
+      "counts": {
+        "excluded": 6,
+        "fixed": 6,
+        "free": 18
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 88,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_079",
+      "nodes": 12,
+      "edges": 22,
+      "assignments": 4096,
+      "valid": 0,
+      "queries": 132,
+      "counts": {
+        "inconsistent": 132
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 6,
+      "recurrence_transmissions": 4748,
+      "copresent_both": 288
+    },
+    {
+      "name": "random_080",
+      "nodes": 9,
+      "edges": 15,
+      "assignments": 512,
+      "valid": 2,
+      "queries": 72,
+      "counts": {
+        "excluded": 36,
+        "fixed": 36
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 1148,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_081",
+      "nodes": 11,
+      "edges": 16,
+      "assignments": 2048,
+      "valid": 0,
+      "queries": 110,
+      "counts": {
+        "inconsistent": 110
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 8,
+      "recurrence_transmissions": 4316,
+      "copresent_both": 242
+    },
+    {
+      "name": "random_082",
+      "nodes": 10,
+      "edges": 19,
+      "assignments": 1024,
+      "valid": 2,
+      "queries": 90,
+      "counts": {
+        "excluded": 45,
+        "fixed": 45
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 1240,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_083",
+      "nodes": 9,
+      "edges": 8,
+      "assignments": 512,
+      "valid": 0,
+      "queries": 72,
+      "counts": {
+        "inconsistent": 72
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 7,
+      "recurrence_transmissions": 1336,
+      "copresent_both": 98
+    },
+    {
+      "name": "random_084",
+      "nodes": 7,
+      "edges": 5,
+      "assignments": 128,
+      "valid": 4,
+      "queries": 42,
+      "counts": {
+        "excluded": 15,
+        "fixed": 15,
+        "free": 12
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 6,
+      "recurrence_transmissions": 320,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_085",
+      "nodes": 6,
+      "edges": 4,
+      "assignments": 64,
+      "valid": 4,
+      "queries": 30,
+      "counts": {
+        "excluded": 10,
+        "fixed": 10,
+        "free": 10
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 144,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_086",
+      "nodes": 12,
+      "edges": 17,
+      "assignments": 4096,
+      "valid": 4,
+      "queries": 132,
+      "counts": {
+        "excluded": 55,
+        "fixed": 55,
+        "free": 22
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 1524,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_087",
+      "nodes": 12,
+      "edges": 16,
+      "assignments": 4096,
+      "valid": 0,
+      "queries": 132,
+      "counts": {
+        "inconsistent": 132
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 10,
+      "recurrence_transmissions": 6016,
+      "copresent_both": 288
+    },
+    {
+      "name": "random_088",
+      "nodes": 6,
+      "edges": 5,
+      "assignments": 64,
+      "valid": 2,
+      "queries": 30,
+      "counts": {
+        "excluded": 15,
+        "fixed": 15
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 252,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_089",
+      "nodes": 6,
+      "edges": 5,
+      "assignments": 64,
+      "valid": 0,
+      "queries": 30,
+      "counts": {
+        "inconsistent": 30
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 6,
+      "recurrence_transmissions": 488,
+      "copresent_both": 50
+    },
+    {
+      "name": "random_090",
+      "nodes": 9,
+      "edges": 10,
+      "assignments": 512,
+      "valid": 4,
+      "queries": 72,
+      "counts": {
+        "excluded": 28,
+        "fixed": 28,
+        "free": 16
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 6,
+      "recurrence_transmissions": 852,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_091",
+      "nodes": 7,
+      "edges": 5,
+      "assignments": 128,
+      "valid": 4,
+      "queries": 42,
+      "counts": {
+        "excluded": 11,
+        "fixed": 11,
+        "free": 20
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 152,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_092",
+      "nodes": 7,
+      "edges": 6,
+      "assignments": 128,
+      "valid": 4,
+      "queries": 42,
+      "counts": {
+        "excluded": 15,
+        "fixed": 15,
+        "free": 12
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 296,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_093",
+      "nodes": 10,
+      "edges": 12,
+      "assignments": 1024,
+      "valid": 0,
+      "queries": 90,
+      "counts": {
+        "inconsistent": 90
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 6,
+      "recurrence_transmissions": 2076,
+      "copresent_both": 162
+    },
+    {
+      "name": "random_094",
+      "nodes": 5,
+      "edges": 4,
+      "assignments": 32,
+      "valid": 4,
+      "queries": 20,
+      "counts": {
+        "excluded": 6,
+        "fixed": 6,
+        "free": 8
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 3,
+      "recurrence_transmissions": 96,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_095",
+      "nodes": 8,
+      "edges": 12,
+      "assignments": 256,
+      "valid": 0,
+      "queries": 56,
+      "counts": {
+        "inconsistent": 56
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 8,
+      "recurrence_transmissions": 2460,
+      "copresent_both": 128
+    },
+    {
+      "name": "random_096",
+      "nodes": 12,
+      "edges": 24,
+      "assignments": 4096,
+      "valid": 4,
+      "queries": 132,
+      "counts": {
+        "excluded": 55,
+        "fixed": 55,
+        "free": 22
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 1732,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_097",
+      "nodes": 11,
+      "edges": 16,
+      "assignments": 2048,
+      "valid": 0,
+      "queries": 110,
+      "counts": {
+        "inconsistent": 110
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 8,
+      "recurrence_transmissions": 4396,
+      "copresent_both": 242
+    },
+    {
+      "name": "random_098",
+      "nodes": 10,
+      "edges": 11,
+      "assignments": 1024,
+      "valid": 8,
+      "queries": 90,
+      "counts": {
+        "excluded": 28,
+        "fixed": 28,
+        "free": 34
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 756,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_099",
+      "nodes": 7,
+      "edges": 10,
+      "assignments": 128,
+      "valid": 0,
+      "queries": 42,
+      "counts": {
+        "inconsistent": 42
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 6,
+      "recurrence_transmissions": 1456,
+      "copresent_both": 98
+    },
+    {
+      "name": "random_100",
+      "nodes": 10,
+      "edges": 10,
+      "assignments": 1024,
+      "valid": 8,
+      "queries": 90,
+      "counts": {
+        "excluded": 28,
+        "fixed": 28,
+        "free": 34
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 596,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_101",
+      "nodes": 9,
+      "edges": 9,
+      "assignments": 512,
+      "valid": 0,
+      "queries": 72,
+      "counts": {
+        "inconsistent": 72
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 10,
+      "recurrence_transmissions": 2632,
+      "copresent_both": 162
+    },
+    {
+      "name": "random_102",
+      "nodes": 6,
+      "edges": 3,
+      "assignments": 64,
+      "valid": 8,
+      "queries": 30,
+      "counts": {
+        "excluded": 6,
+        "fixed": 6,
+        "free": 18
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 3,
+      "recurrence_transmissions": 60,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_103",
+      "nodes": 10,
+      "edges": 18,
+      "assignments": 1024,
+      "valid": 0,
+      "queries": 90,
+      "counts": {
+        "inconsistent": 90
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 2944,
+      "copresent_both": 200
+    },
+    {
+      "name": "random_104",
+      "nodes": 11,
+      "edges": 15,
+      "assignments": 2048,
+      "valid": 2,
+      "queries": 110,
+      "counts": {
+        "excluded": 55,
+        "fixed": 55
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 1404,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_105",
+      "nodes": 8,
+      "edges": 13,
+      "assignments": 256,
+      "valid": 0,
+      "queries": 56,
+      "counts": {
+        "inconsistent": 56
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 6,
+      "recurrence_transmissions": 1832,
+      "copresent_both": 128
+    },
+    {
+      "name": "random_106",
+      "nodes": 11,
+      "edges": 16,
+      "assignments": 2048,
+      "valid": 2,
+      "queries": 110,
+      "counts": {
+        "excluded": 55,
+        "fixed": 55
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 1464,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_107",
+      "nodes": 9,
+      "edges": 14,
+      "assignments": 512,
+      "valid": 0,
+      "queries": 72,
+      "counts": {
+        "inconsistent": 72
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 6,
+      "recurrence_transmissions": 2504,
+      "copresent_both": 162
+    },
+    {
+      "name": "random_108",
+      "nodes": 6,
+      "edges": 6,
+      "assignments": 64,
+      "valid": 2,
+      "queries": 30,
+      "counts": {
+        "excluded": 15,
+        "fixed": 15
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 5,
+      "recurrence_transmissions": 328,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_109",
+      "nodes": 6,
+      "edges": 6,
+      "assignments": 64,
+      "valid": 0,
+      "queries": 30,
+      "counts": {
+        "inconsistent": 30
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 6,
+      "recurrence_transmissions": 576,
+      "copresent_both": 50
+    },
+    {
+      "name": "random_110",
+      "nodes": 5,
+      "edges": 5,
+      "assignments": 32,
+      "valid": 2,
+      "queries": 20,
+      "counts": {
+        "excluded": 10,
+        "fixed": 10
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 168,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_111",
+      "nodes": 8,
+      "edges": 9,
+      "assignments": 256,
+      "valid": 4,
+      "queries": 56,
+      "counts": {
+        "excluded": 21,
+        "fixed": 21,
+        "free": 14
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 448,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_112",
+      "nodes": 8,
+      "edges": 8,
+      "assignments": 256,
+      "valid": 8,
+      "queries": 56,
+      "counts": {
+        "excluded": 11,
+        "fixed": 11,
+        "free": 34
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 3,
+      "recurrence_transmissions": 212,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_113",
+      "nodes": 9,
+      "edges": 12,
+      "assignments": 512,
+      "valid": 0,
+      "queries": 72,
+      "counts": {
+        "inconsistent": 72
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 8,
+      "recurrence_transmissions": 2668,
+      "copresent_both": 162
+    },
+    {
+      "name": "random_114",
+      "nodes": 8,
+      "edges": 12,
+      "assignments": 256,
+      "valid": 2,
+      "queries": 56,
+      "counts": {
+        "excluded": 28,
+        "fixed": 28
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 580,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_115",
+      "nodes": 9,
+      "edges": 10,
+      "assignments": 512,
+      "valid": 0,
+      "queries": 72,
+      "counts": {
+        "inconsistent": 72
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 11,
+      "recurrence_transmissions": 3096,
+      "copresent_both": 162
+    },
+    {
+      "name": "random_116",
+      "nodes": 5,
+      "edges": 4,
+      "assignments": 32,
+      "valid": 4,
+      "queries": 20,
+      "counts": {
+        "excluded": 6,
+        "fixed": 6,
+        "free": 8
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 3,
+      "recurrence_transmissions": 96,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_117",
+      "nodes": 7,
+      "edges": 6,
+      "assignments": 128,
+      "valid": 4,
+      "queries": 42,
+      "counts": {
+        "excluded": 15,
+        "fixed": 15,
+        "free": 12
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 272,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_118",
+      "nodes": 10,
+      "edges": 14,
+      "assignments": 1024,
+      "valid": 2,
+      "queries": 90,
+      "counts": {
+        "excluded": 45,
+        "fixed": 45
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 4,
+      "recurrence_transmissions": 948,
+      "copresent_both": 0
+    },
+    {
+      "name": "random_119",
+      "nodes": 10,
+      "edges": 10,
+      "assignments": 1024,
+      "valid": 0,
+      "queries": 90,
+      "counts": {
+        "inconsistent": 90
+      },
+      "k_errors": 0,
+      "runtime_errors": 0,
+      "consistency_errors": 0,
+      "complement_errors": 0,
+      "max_rounds": 6,
+      "recurrence_transmissions": 1948,
+      "copresent_both": 162
+    }
+  ]
+}

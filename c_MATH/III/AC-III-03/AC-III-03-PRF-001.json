@@ -1,0 +1,9 @@
+{
+  "id": "AC-III-03-PRF-001",
+  "source": "AC-II-05-SRC-001",
+  "page": 12,
+  "theorem": "AC-III-03-THM-001",
+  "locator": "AC-PP-001 v0.5, S. 12, Satz V.a",
+  "scope": "Aktive x,y ∈ T ⊆ S und bekannte Ausgangsrelation E_S",
+  "pageEnd": 12
+}
