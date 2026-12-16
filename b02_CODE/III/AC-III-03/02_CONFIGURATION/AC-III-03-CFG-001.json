@@ -1,0 +1,160 @@
+{
+  "id": "AC-III-03-CFG-001",
+  "title": "D-FK · Komposition der Faltprofile",
+  "subjects": [
+    "AC-III-03"
+  ],
+  "inputType": "registrierte Dateien und fest eingestellte Versuchsfälle",
+  "domain": "Aktive x,y ∈ T ⊆ S und bekannte Ausgangsrelation E_S",
+  "preconditions": [
+    "Python 3.10+ mit aktiven Assertions",
+    "Isoliertes Laufverzeichnis"
+  ],
+  "operation": [
+    "mittel.py",
+    "position.py",
+    "pruefung.py",
+    "mischung.py",
+    "spitzen.py"
+  ],
+  "resultType": "strukturierte Versuchsdateien und Laufprotokoll",
+  "expectedInvariant": "Direkte Auswertung und Faltung liefern in den geprüften Fällen dieselben Profile.",
+  "boundaryCases": [
+    "Leere oder minimale Träger gemäß dem übernommenen Prüfprogramm, sofern dort erzeugt."
+  ],
+  "commands": [
+    [
+      "mittel.py"
+    ],
+    [
+      "position.py"
+    ],
+    [
+      "pruefung.py"
+    ],
+    [
+      "mischung.py"
+    ],
+    [
+      "spitzen.py"
+    ]
+  ],
+  "files": [
+    {
+      "path": "b02_CODE/III/AC-III-03/05_RESULT/folding/B_Ergebnis.json",
+      "workspacePath": "B_Ergebnis.json",
+      "objectId": "AC-III-03-RES-001"
+    },
+    {
+      "path": "b02_CODE/III/AC-III-03/05_RESULT/folding/C_Konjunktionen.csv",
+      "workspacePath": "C_Konjunktionen.csv",
+      "objectId": "AC-III-03-RES-002"
+    },
+    {
+      "path": "b02_CODE/III/AC-III-03/05_RESULT/folding/G_Ergebnis.json",
+      "workspacePath": "G_Ergebnis.json",
+      "objectId": "AC-III-03-RES-003"
+    },
+    {
+      "path": "b02_CODE/III/AC-III-03/05_RESULT/folding/G_Mischung.json",
+      "workspacePath": "G_Mischung.json",
+      "objectId": "AC-III-03-RES-004"
+    },
+    {
+      "path": "b02_CODE/III/AC-III-03/05_RESULT/folding/H_Ergebnis.json",
+      "workspacePath": "H_Ergebnis.json",
+      "objectId": "AC-III-03-RES-005"
+    },
+    {
+      "path": "b02_CODE/III/AC-III-03/03_INPUT/folding/beispiel.json",
+      "workspacePath": "beispiel.json",
+      "objectId": "AC-III-03-DAT-001"
+    },
+    {
+      "path": "b02_CODE/III/AC-III-03/05_RESULT/folding/demo_ergebnis.json",
+      "workspacePath": "demo_ergebnis.json",
+      "objectId": "AC-III-03-RES-006"
+    },
+    {
+      "path": "b02_CODE/III/AC-III-03/01_OPERATION/folding/dfk.py",
+      "workspacePath": "dfk.py",
+      "objectId": "AC-III-03-COD-001"
+    },
+    {
+      "path": "b02_CODE/III/AC-III-03/01_OPERATION/folding/mischung.py",
+      "workspacePath": "mischung.py",
+      "objectId": "AC-III-03-COD-002"
+    },
+    {
+      "path": "b02_CODE/III/AC-III-03/01_OPERATION/folding/mittel.py",
+      "workspacePath": "mittel.py",
+      "objectId": "AC-III-03-COD-003"
+    },
+    {
+      "path": "b02_CODE/III/AC-III-03/01_OPERATION/folding/position.py",
+      "workspacePath": "position.py",
+      "objectId": "AC-III-03-COD-004"
+    },
+    {
+      "path": "b02_CODE/III/AC-III-03/04_VERIFICATION/folding/pruefung.py",
+      "workspacePath": "pruefung.py",
+      "objectId": "AC-III-03-TST-001"
+    },
+    {
+      "path": "b02_CODE/III/AC-III-03/04_VERIFICATION/folding/reproduzieren.py",
+      "workspacePath": "reproduzieren.py",
+      "objectId": "AC-III-03-TST-002"
+    },
+    {
+      "path": "b02_CODE/III/AC-III-03/01_OPERATION/folding/spitzen.py",
+      "workspacePath": "spitzen.py",
+      "objectId": "AC-III-03-COD-005"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "b02_CODE/III/AC-III-03/05_RESULT/folding/B_Ergebnis.json",
+      "workspacePath": "B_Ergebnis.json",
+      "objectId": "AC-III-03-RES-001",
+      "format": "json"
+    },
+    {
+      "path": "b02_CODE/III/AC-III-03/05_RESULT/folding/C_Konjunktionen.csv",
+      "workspacePath": "C_Konjunktionen.csv",
+      "objectId": "AC-III-03-RES-002",
+      "format": "semicolon-csv"
+    },
+    {
+      "path": "b02_CODE/III/AC-III-03/05_RESULT/folding/G_Ergebnis.json",
+      "workspacePath": "G_Ergebnis.json",
+      "objectId": "AC-III-03-RES-003",
+      "format": "json"
+    },
+    {
+      "path": "b02_CODE/III/AC-III-03/05_RESULT/folding/G_Mischung.json",
+      "workspacePath": "G_Mischung.json",
+      "objectId": "AC-III-03-RES-004",
+      "format": "json"
+    },
+    {
+      "path": "b02_CODE/III/AC-III-03/05_RESULT/folding/H_Ergebnis.json",
+      "workspacePath": "H_Ergebnis.json",
+      "objectId": "AC-III-03-RES-005",
+      "format": "json"
+    }
+  ],
+  "historicalReference": true,
+  "selfChecking": false,
+  "verificationRefs": [
+    "AC-III-03-TST-001",
+    "AC-III-03-TST-002"
+  ],
+  "referenceRefs": [
+    "AC-III-03-RES-001",
+    "AC-III-03-RES-002",
+    "AC-III-03-RES-003",
+    "AC-III-03-RES-004",
+    "AC-III-03-RES-005"
+  ],
+  "path": "b02_CODE/III/AC-III-03/02_CONFIGURATION/AC-III-03-CFG-001.json"
+}

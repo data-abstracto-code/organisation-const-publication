@@ -8,7 +8,7 @@
     "de",
     "en"
   ],
-  "description": "Die Amort-const bestimmt im endlichen R-BT-Modell, welche minimalen Zeugenbestände eine Verbindung tragen. Ihre kanonische Stützenmatrix entsteht als kleinster Fixpunkt der Wegkomposition. Die Schrift unterscheidet die allgemeine Organisationsfrage von dieser konkreten Realisation. Sie führt die Bestimmung durch Einzelgrenzen, die rekursive Trennung und die Eigenbedeutung einer Relation auf die Bedingungen zurück, unter denen ein Weg besteht oder entfällt. Beweise und endliche Rechenprüfungen sind getrennt ausgewiesen. Eine universelle Übertragung auf natürliche Gefüge bleibt offen.",
+  "description": "Die Amort-const bestimmt im endlichen R-BT-Modell, welche minimalen Zeugenbestände eine Verbindung tragen. Ihre kanonische Stützenmatrix entsteht als kleinster Fixpunkt der Wegkomposition. Die Schrift unterscheidet die allgemeine Organisationsfrage von dieser konkreten Realisation. Sie führt die Bestimmung durch Einzelgrenzen, die rekursive Trennung und die Eigenbedeutung einer Relation auf die Bedingungen zurück, unter denen ein Weg besteht oder entfällt. Beweise und endliche Rechenprüfungen sind getrennt ausgewiesen. Eine universelle Übertragung auf natürliche Gefüge bleibt offen. Register von organisation-const-publication (c1e5130): a01 = DOKU    /    b02 = CODE    /    c03 = MATH.",
   "keywords": [
     "Amort-const",
     "relationale Gefüge",
@@ -26,6 +26,10 @@
   "doi": null,
   "relatedIdentifiers": [
     {
+      "relation": "publication repository",
+      "identifier": "https://github.com/data-abstracto-code/organisation-const-publication"
+    },
+    {
       "relation": "research snapshot",
       "identifier": "https://github.com/data-abstracto-code/Amort-const/tree/8a606c50dc33214870a542bbc94821ad2893f302"
     }
@@ -38,5 +42,12 @@
     "patent review",
     "source clearance"
   ],
-  "status": "LOCAL_PRIVATE_CANDIDATE"
+  "status": "LOCAL_PRIVATE_CANDIDATE",
+  "publicationRepository": "https://github.com/data-abstracto-code/organisation-const-publication",
+  "publicationCommit": "c1e5130c5451ab7ef534b3a561a6a1d946df84dd",
+  "publicationSections": {
+    "a01": "DOKU",
+    "b02": "CODE",
+    "c03": "MATH"
+  }
 }

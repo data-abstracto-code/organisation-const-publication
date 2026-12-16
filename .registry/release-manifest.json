@@ -248,12 +248,19 @@
   },
   "documents": {
     "de": {
-      "path": "aDOKU-space_Gast/Amort-const.pdf",
+      "path": "a01_DOKU/Amort-const.pdf",
       "sha256": "9fe5b4cfef4d3d7ddd10ecd53dacf22d8338b946229c4dfa8032ec187b012401"
     },
     "en": {
       "path": ".language/en/Amort-const.pdf",
       "sha256": "c8f0ed0bfff731b96f2b6f2208de52bf6388ead9daa3fa98eb72333f8ebe5905"
     }
+  },
+  "publicationRepository": "https://github.com/data-abstracto-code/organisation-const-publication",
+  "publicationCommit": "c1e5130c5451ab7ef534b3a561a6a1d946df84dd",
+  "publicationSections": {
+    "a01": "DOKU",
+    "b02": "CODE",
+    "c03": "MATH"
   }
 }

@@ -1,0 +1,35 @@
+{
+  "id": "AC-III-07-DEF-001",
+  "title": "Weiterführende Forschungsgrenzen",
+  "englishTitle": "Further research boundaries",
+  "domain": "Übertragung auf arithmetische Realisationen und nicht identifizierbare Eingriffe",
+  "assumptions": "Übertragung auf arithmetische Realisationen und nicht identifizierbare Eingriffe",
+  "statement": "COL: Für t = r + 2^k j mit j ≥ 0 wird D_k(t) affin in j. Identisches Verschwinden bedeutet gemeinsames Erreichen desselben Wertes nach k Schritten für die gesamte Klasse. Die allgemeine Konvergenz bleibt offen.",
+  "formulaRefs": [
+    "AC-III-07-FRM-001",
+    "AC-III-07-FRM-002"
+  ],
+  "proofRefs": [],
+  "originRefs": [
+    "AC-II-05-SRC-001"
+  ],
+  "historicalLabels": [
+    "P02",
+    "AC-PP-001"
+  ],
+  "sourcePage": 22,
+  "operationRefs": [
+    "AC-III-07-CFG-001",
+    "AC-III-07-CFG-002"
+  ],
+  "dependencyRefs": [
+    "AC-III-04-DEF-001",
+    "AC-II-03-DEF-001"
+  ],
+  "counterexampleRefs": [],
+  "type": "DEF",
+  "family": "AC-III",
+  "subject": "AC-III-07",
+  "revision": 2,
+  "path": "c03_MATH/III/AC-III-07/AC-III-07-DEF-001.json"
+}

@@ -1,0 +1,99 @@
+{
+  "id": "AC-III-04-CFG-002",
+  "title": "P03 · Wirkungsprofile und Ergänzungsquadrate",
+  "subjects": [
+    "AC-III-04",
+    "AC-III-05",
+    "AC-III-06"
+  ],
+  "inputType": "registrierte Dateien und fest eingestellte Versuchsfälle",
+  "domain": "Monotone, endlich bezeugbare Frage mit einzeln variierbarer Bedingung r",
+  "preconditions": [
+    "Python 3.10+ mit aktiven Assertions",
+    "Isoliertes Laufverzeichnis"
+  ],
+  "operation": [
+    "pruefung.py",
+    "kanten.py",
+    "quadrat.py"
+  ],
+  "resultType": "strukturierte Versuchsdateien und Laufprotokoll",
+  "expectedInvariant": "Wirkungsprofile, Differenzvorzeichen und Quadratsummen erfüllen die historischen Prüfbedingungen.",
+  "boundaryCases": [
+    "Leere oder minimale Träger gemäß dem übernommenen Prüfprogramm, sofern dort erzeugt."
+  ],
+  "commands": [
+    [
+      "pruefung.py"
+    ],
+    [
+      "kanten.py"
+    ],
+    [
+      "quadrat.py"
+    ]
+  ],
+  "files": [
+    {
+      "path": "b02_CODE/III/AC-III-05/05_RESULT/effects/daten.json",
+      "workspacePath": "daten.json",
+      "objectId": "AC-III-05-RES-001"
+    },
+    {
+      "path": "b02_CODE/III/AC-III-05/05_RESULT/effects/kanten.json",
+      "workspacePath": "kanten.json",
+      "objectId": "AC-III-05-RES-002"
+    },
+    {
+      "path": "b02_CODE/III/AC-III-05/01_OPERATION/effects/kanten.py",
+      "workspacePath": "kanten.py",
+      "objectId": "AC-III-05-COD-001"
+    },
+    {
+      "path": "b02_CODE/III/AC-III-05/04_VERIFICATION/effects/pruefung.py",
+      "workspacePath": "pruefung.py",
+      "objectId": "AC-III-05-TST-001"
+    },
+    {
+      "path": "b02_CODE/III/AC-III-05/05_RESULT/effects/quadrat.json",
+      "workspacePath": "quadrat.json",
+      "objectId": "AC-III-05-RES-003"
+    },
+    {
+      "path": "b02_CODE/III/AC-III-05/01_OPERATION/effects/quadrat.py",
+      "workspacePath": "quadrat.py",
+      "objectId": "AC-III-05-COD-002"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "b02_CODE/III/AC-III-05/05_RESULT/effects/daten.json",
+      "workspacePath": "daten.json",
+      "objectId": "AC-III-05-RES-001",
+      "format": "json"
+    },
+    {
+      "path": "b02_CODE/III/AC-III-05/05_RESULT/effects/kanten.json",
+      "workspacePath": "kanten.json",
+      "objectId": "AC-III-05-RES-002",
+      "format": "json"
+    },
+    {
+      "path": "b02_CODE/III/AC-III-05/05_RESULT/effects/quadrat.json",
+      "workspacePath": "quadrat.json",
+      "objectId": "AC-III-05-RES-003",
+      "format": "json"
+    }
+  ],
+  "historicalReference": true,
+  "selfChecking": false,
+  "verificationRefs": [
+    "AC-III-05-TST-001"
+  ],
+  "referenceRefs": [
+    "AC-III-05-RES-001",
+    "AC-III-05-RES-002",
+    "AC-III-05-RES-003"
+  ],
+  "path": "b02_CODE/III/AC-III-04/02_CONFIGURATION/AC-III-04-CFG-002.json"
+}

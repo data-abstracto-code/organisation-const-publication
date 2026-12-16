@@ -1,0 +1,344 @@
+{
+  "id": "AC-II-01-CFG-004",
+  "title": "A1-S02 · Kandidatenauswertung und Gegenprobe",
+  "subjects": [
+    "AC-II-01"
+  ],
+  "inputType": "registrierte Dateien und fest eingestellte Versuchsfälle",
+  "domain": "Kanonische A1-Aufgabe; endliches Zweilesartenmodell als gesonderte Verkörperung",
+  "preconditions": [
+    "Python 3.10+ mit aktiven Assertions",
+    "Isoliertes Laufverzeichnis"
+  ],
+  "operation": [
+    "reproduzieren.py"
+  ],
+  "resultType": "strukturierte Versuchsdateien und Laufprotokoll",
+  "expectedInvariant": "Die erneute Berechnung liefert dieselben Haupt- und Holdout-Tabellen.",
+  "boundaryCases": [
+    "Leere oder minimale Träger gemäß dem übernommenen Prüfprogramm, sofern dort erzeugt."
+  ],
+  "commands": [
+    [
+      "reproduzieren.py"
+    ]
+  ],
+  "files": [
+    {
+      "path": "b02_CODE/II/AC-II-01/05_RESULT/a1-s02/00_Grundlagen/repro/NET02/results.json",
+      "workspacePath": "00_Grundlagen/repro/NET02/results.json",
+      "objectId": "AC-II-01-RES-001"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/01_OPERATION/a1-s02/00_Grundlagen/repro/NET02/run.py",
+      "workspacePath": "00_Grundlagen/repro/NET02/run.py",
+      "objectId": "AC-II-01-COD-001"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/03_INPUT/a1-s02/00_Grundlagen/repro/PBE/networks.jsonl",
+      "workspacePath": "00_Grundlagen/repro/PBE/networks.jsonl",
+      "objectId": "AC-II-01-DAT-001"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/02_CONFIGURATION/a1-s02/00_Grundlagen/repro/PBE/protocol.json",
+      "workspacePath": "00_Grundlagen/repro/PBE/protocol.json",
+      "objectId": "AC-II-01-CFG-001"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/05_RESULT/a1-s02/00_Grundlagen/repro/PBE/results.jsonl",
+      "workspacePath": "00_Grundlagen/repro/PBE/results.jsonl",
+      "objectId": "AC-II-01-RES-002"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/01_OPERATION/a1-s02/00_Grundlagen/repro/PBE/run.py",
+      "workspacePath": "00_Grundlagen/repro/PBE/run.py",
+      "objectId": "AC-II-01-COD-002"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/05_RESULT/a1-s02/00_Grundlagen/repro/PBE/summary.json",
+      "workspacePath": "00_Grundlagen/repro/PBE/summary.json",
+      "objectId": "AC-II-01-RES-003"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/04_VERIFICATION/a1-s02/00_Grundlagen/repro/S01/pruefung.py",
+      "workspacePath": "00_Grundlagen/repro/S01/pruefung.py",
+      "objectId": "AC-II-01-TST-001"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/01_OPERATION/a1-s02/00_Grundlagen/repro/S01/referenz_20261210.py",
+      "workspacePath": "00_Grundlagen/repro/S01/referenz_20261210.py",
+      "objectId": "AC-II-01-COD-003"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/05_RESULT/a1-s02/00_Grundlagen/vorreiterregister.json",
+      "workspacePath": "00_Grundlagen/vorreiterregister.json",
+      "objectId": "AC-II-01-RES-004"
+    },
+    {
+      "path": "b02_CODE/I/AC-I-06/01_OPERATION/a1-s02/01_Grenzraum/generator.py",
+      "workspacePath": "01_Grenzraum/generator.py",
+      "objectId": "AC-I-06-COD-001"
+    },
+    {
+      "path": "b02_CODE/I/AC-I-06/02_CONFIGURATION/a1-s02/01_Grenzraum/protocol.json",
+      "workspacePath": "01_Grenzraum/protocol.json",
+      "objectId": "AC-I-06-CFG-001"
+    },
+    {
+      "path": "b02_CODE/I/AC-I-06/01_OPERATION/a1-s02/01_Grenzraum/schema.py",
+      "workspacePath": "01_Grenzraum/schema.py",
+      "objectId": "AC-I-06-COD-002"
+    },
+    {
+      "path": "b02_CODE/I/AC-I-06/01_OPERATION/a1-s02/01_Grenzraum/transformationen.py",
+      "workspacePath": "01_Grenzraum/transformationen.py",
+      "objectId": "AC-I-06-COD-003"
+    },
+    {
+      "path": "b02_CODE/I/AC-I-03/01_OPERATION/a1-s02/02_Referenzen/global_enumeration.py",
+      "workspacePath": "02_Referenzen/global_enumeration.py",
+      "objectId": "AC-I-03-COD-003"
+    },
+    {
+      "path": "b02_CODE/I/AC-I-03/01_OPERATION/a1-s02/02_Referenzen/local_runtime.py",
+      "workspacePath": "02_Referenzen/local_runtime.py",
+      "objectId": "AC-I-03-COD-004"
+    },
+    {
+      "path": "b02_CODE/I/AC-I-03/01_OPERATION/a1-s02/02_Referenzen/relational_elimination.py",
+      "workspacePath": "02_Referenzen/relational_elimination.py",
+      "objectId": "AC-I-03-COD-005"
+    },
+    {
+      "path": "b02_CODE/I/AC-I-03/04_VERIFICATION/a1-s02/02_Referenzen/verification.py",
+      "workspacePath": "02_Referenzen/verification.py",
+      "objectId": "AC-I-03-TST-002"
+    },
+    {
+      "path": "b02_CODE/I/AC-I-05/01_OPERATION/a1-s02/03_Kategoriensuche/boundary.py",
+      "workspacePath": "03_Kategoriensuche/boundary.py",
+      "objectId": "AC-I-05-COD-002"
+    },
+    {
+      "path": "b02_CODE/I/AC-I-05/01_OPERATION/a1-s02/03_Kategoriensuche/category_relations.py",
+      "workspacePath": "03_Kategoriensuche/category_relations.py",
+      "objectId": "AC-I-05-COD-003"
+    },
+    {
+      "path": "b02_CODE/I/AC-I-05/01_OPERATION/a1-s02/03_Kategoriensuche/clipping.py",
+      "workspacePath": "03_Kategoriensuche/clipping.py",
+      "objectId": "AC-I-05-COD-004"
+    },
+    {
+      "path": "b02_CODE/I/AC-I-05/01_OPERATION/a1-s02/03_Kategoriensuche/complementation.py",
+      "workspacePath": "03_Kategoriensuche/complementation.py",
+      "objectId": "AC-I-05-COD-005"
+    },
+    {
+      "path": "b02_CODE/I/AC-I-05/01_OPERATION/a1-s02/03_Kategoriensuche/continuation.py",
+      "workspacePath": "03_Kategoriensuche/continuation.py",
+      "objectId": "AC-I-05-COD-006"
+    },
+    {
+      "path": "b02_CODE/I/AC-I-05/01_OPERATION/a1-s02/03_Kategoriensuche/existence.py",
+      "workspacePath": "03_Kategoriensuche/existence.py",
+      "objectId": "AC-I-05-COD-007"
+    },
+    {
+      "path": "b02_CODE/I/AC-I-05/01_OPERATION/a1-s02/03_Kategoriensuche/invariance_search.py",
+      "workspacePath": "03_Kategoriensuche/invariance_search.py",
+      "objectId": "AC-I-05-COD-008"
+    },
+    {
+      "path": "b02_CODE/I/AC-I-05/01_OPERATION/a1-s02/03_Kategoriensuche/recurrence.py",
+      "workspacePath": "03_Kategoriensuche/recurrence.py",
+      "objectId": "AC-I-05-COD-009"
+    },
+    {
+      "path": "b02_CODE/I/AC-I-05/01_OPERATION/a1-s02/03_Kategoriensuche/self_relation.py",
+      "workspacePath": "03_Kategoriensuche/self_relation.py",
+      "objectId": "AC-I-05-COD-010"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/01_OPERATION/a1-s02/04_Konstantenkandidaten/candidate_evaluation.py",
+      "workspacePath": "04_Konstantenkandidaten/candidate_evaluation.py",
+      "objectId": "AC-II-01-COD-004"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/02_CONFIGURATION/a1-s02/04_Konstantenkandidaten/registry.json",
+      "workspacePath": "04_Konstantenkandidaten/registry.json",
+      "objectId": "AC-II-01-CFG-002"
+    },
+    {
+      "path": "b02_CODE/III/AC-III-01/01_OPERATION/a1-s02/05_Differenzierung/classification.py",
+      "workspacePath": "05_Differenzierung/classification.py",
+      "objectId": "AC-III-01-COD-001"
+    },
+    {
+      "path": "b02_CODE/III/AC-III-01/01_OPERATION/a1-s02/05_Differenzierung/universal.py",
+      "workspacePath": "05_Differenzierung/universal.py",
+      "objectId": "AC-III-01-COD-002"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/05_RESULT/a1-s02/06_Versuchsdaten/addition_summary.json",
+      "workspacePath": "06_Versuchsdaten/addition_summary.json",
+      "objectId": "AC-II-01-RES-005"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/05_RESULT/a1-s02/06_Versuchsdaten/additions.jsonl",
+      "workspacePath": "06_Versuchsdaten/additions.jsonl",
+      "objectId": "AC-II-01-RES-006"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/05_RESULT/a1-s02/06_Versuchsdaten/controls.json",
+      "workspacePath": "06_Versuchsdaten/controls.json",
+      "objectId": "AC-II-01-RES-007"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/05_RESULT/a1-s02/06_Versuchsdaten/counterexamples.jsonl",
+      "workspacePath": "06_Versuchsdaten/counterexamples.jsonl",
+      "objectId": "AC-II-01-CEX-001"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/05_RESULT/a1-s02/06_Versuchsdaten/exploration.jsonl",
+      "workspacePath": "06_Versuchsdaten/exploration.jsonl",
+      "objectId": "AC-II-01-RES-008"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/05_RESULT/a1-s02/06_Versuchsdaten/holdout.jsonl",
+      "workspacePath": "06_Versuchsdaten/holdout.jsonl",
+      "objectId": "AC-II-01-RES-009"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/05_RESULT/a1-s02/06_Versuchsdaten/observations.jsonl",
+      "workspacePath": "06_Versuchsdaten/observations.jsonl",
+      "objectId": "AC-II-01-RES-010"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/05_RESULT/a1-s02/06_Versuchsdaten/same_slots_counterexample.json",
+      "workspacePath": "06_Versuchsdaten/same_slots_counterexample.json",
+      "objectId": "AC-II-01-CEX-002"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/05_RESULT/a1-s02/06_Versuchsdaten/summary.json",
+      "workspacePath": "06_Versuchsdaten/summary.json",
+      "objectId": "AC-II-01-RES-011"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/05_RESULT/a1-s02/07_Erkenntnisregister/befunde.json",
+      "workspacePath": "07_Erkenntnisregister/befunde.json",
+      "objectId": "AC-II-01-RES-012"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/05_RESULT/a1-s02/07_Erkenntnisregister/holdout_matrix.json",
+      "workspacePath": "07_Erkenntnisregister/holdout_matrix.json",
+      "objectId": "AC-II-01-RES-013"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/05_RESULT/a1-s02/07_Erkenntnisregister/matrix.json",
+      "workspacePath": "07_Erkenntnisregister/matrix.json",
+      "objectId": "AC-II-01-RES-014"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/05_RESULT/a1-s02/07_Erkenntnisregister/predicate_matrix.json",
+      "workspacePath": "07_Erkenntnisregister/predicate_matrix.json",
+      "objectId": "AC-II-01-RES-015"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/05_RESULT/a1-s02/07_Erkenntnisregister/restricted_matrix.json",
+      "workspacePath": "07_Erkenntnisregister/restricted_matrix.json",
+      "objectId": "AC-II-01-RES-016"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/01_OPERATION/a1-s02/additions.py",
+      "workspacePath": "additions.py",
+      "objectId": "AC-II-01-COD-005"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/01_OPERATION/a1-s02/controls.py",
+      "workspacePath": "controls.py",
+      "objectId": "AC-II-01-COD-006"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/01_OPERATION/a1-s02/explore.py",
+      "workspacePath": "explore.py",
+      "objectId": "AC-II-01-COD-007"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/01_OPERATION/a1-s02/findings.py",
+      "workspacePath": "findings.py",
+      "objectId": "AC-II-01-COD-008"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/01_OPERATION/a1-s02/holdout.py",
+      "workspacePath": "holdout.py",
+      "objectId": "AC-II-01-COD-009"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/01_OPERATION/a1-s02/register.py",
+      "workspacePath": "register.py",
+      "objectId": "AC-II-01-COD-010"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/04_VERIFICATION/a1-s02/reproduzieren.py",
+      "workspacePath": "reproduzieren.py",
+      "objectId": "AC-II-01-TST-002"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/01_OPERATION/a1-s02/start.py",
+      "workspacePath": "start.py",
+      "objectId": "AC-II-01-COD-011"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/02_CONFIGURATION/a1-s02/04_Konstantenkandidaten/freeze.sha256",
+      "workspacePath": "04_Konstantenkandidaten/freeze.sha256",
+      "objectId": "AC-II-01-CFG-003"
+    },
+    {
+      "path": "b02_CODE/I/AC-I-02/04_VERIFICATION/net01/network_test.py",
+      "workspacePath": "00_Grundlagen/repro/NET01/network_test.py",
+      "objectId": "AC-I-02-TST-001"
+    },
+    {
+      "path": "b02_CODE/I/AC-I-02/05_RESULT/net01/results.json",
+      "workspacePath": "00_Grundlagen/repro/NET01/results.json",
+      "objectId": "AC-I-02-RES-001"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "b02_CODE/II/AC-II-01/05_RESULT/a1-s02/06_Versuchsdaten/summary.json",
+      "workspacePath": "06_Versuchsdaten/summary.json",
+      "objectId": "AC-II-01-RES-011",
+      "format": "json",
+      "ignoreKeys": [
+        "python"
+      ]
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/05_RESULT/a1-s02/07_Erkenntnisregister/matrix.json",
+      "workspacePath": "07_Erkenntnisregister/matrix.json",
+      "objectId": "AC-II-01-RES-014",
+      "format": "json"
+    },
+    {
+      "path": "b02_CODE/II/AC-II-01/05_RESULT/a1-s02/07_Erkenntnisregister/holdout_matrix.json",
+      "workspacePath": "07_Erkenntnisregister/holdout_matrix.json",
+      "objectId": "AC-II-01-RES-013",
+      "format": "json"
+    }
+  ],
+  "historicalReference": true,
+  "selfChecking": false,
+  "verificationRefs": [
+    "AC-II-01-TST-001",
+    "AC-I-03-TST-002",
+    "AC-II-01-TST-002"
+  ],
+  "referenceRefs": [
+    "AC-II-01-RES-011",
+    "AC-II-01-RES-014",
+    "AC-II-01-RES-013"
+  ],
+  "path": "b02_CODE/II/AC-II-01/02_CONFIGURATION/AC-II-01-CFG-004.json"
+}

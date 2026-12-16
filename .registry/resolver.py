@@ -20,7 +20,7 @@ def generate():
             if fn:link.update(lines=[fn.lineno,fn.end_lineno],function=fn.name)
             else:link['lines']=[1,len((ROOT/o['path']).read_bytes().splitlines())]
         files.append(link)
-    for lang,p in [('de','aDOKU-space_Gast/Amort-const.pdf'),('en','.language/en/Amort-const.pdf')]:
+    for lang,p in [('de','a01_DOKU/Amort-const.pdf'),('en','.language/en/Amort-const.pdf')]:
         files.append(dict(id='DOKU-'+lang,fileId='DOC-'+lang,path=p))
     (R/'files.jsonl').write_text(''.join(json.dumps(f)+'\n' for f in files),'utf8',newline='\n')
     manifest=dict(title='Amort-const — Konstante der natürlichen Ordnung',englishTitle='Amort-const — Constant of Natural Order',
