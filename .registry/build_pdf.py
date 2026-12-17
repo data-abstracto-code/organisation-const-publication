@@ -32,8 +32,8 @@ EDITIONS = {lang:resolver.resolve('DOKU-'+lang, 'archive') for lang in ('de','en
 def escape(text):
     return re.sub(r"[#%&_{}]", lambda match: "\\" + match[0], text)
 
-def link(lang, key, label=None, online=False, raw=False):
-    uri = resolver.resolve(key, 'github' if online else 'offline', lang)
+def link(lang, key, label=None, raw=False):
+    uri = resolver.resolve(key, 'github', lang)
     return r"\href{" + escape(uri) + "}{" + (label if raw else escape(label or key)) + "}"
 
 def create_index(lang):
@@ -42,10 +42,10 @@ def create_index(lang):
     studies=rows(REGISTRY/'research.jsonl')
     code=rows(REGISTRY/'code.jsonl')
     def pair(k):
-        return r"\mbox{"+link(lang,k)+r"\,\scriptsize["+link(lang,k,'Git',True)+"]}"
+        return r"\mbox{"+link(lang,k)+r"\,\scriptsize["+link(lang,k,'Git')+"]}"
     buf=[r"\hypertarget{research}{}\small",
-         (r"Jede Kennung öffnet die lokale Datei im entpackten Archiv. Git führt zum privaten Forschungsstand. Bei gesperrten Dateilinks löst \texttt{python .registry/resolver.py AC-II-05-TST-001} die Kennung im Paket auf." if de else
-          r"Select an identifier to open a local file in the extracted archive. Git opens the private research snapshot. If file links are blocked, run \texttt{python .registry/resolver.py AC-II-05-TST-001} in the package."),
+         (r"Jede Kennung öffnet die Datei im öffentlichen Repository. Offline löst \texttt{python .registry/resolver.py AC-II-05-TST-001} die Kennung im Paket auf." if de else
+          r"Select an identifier to open the file in the public repository. To resolve it offline, run \texttt{python .registry/resolver.py AC-II-05-TST-001} in the package."),
          r"\par\medskip\noindent\hyperlink{math}{MATH}\quad\hyperlink{code}{CODE}\quad\hyperlink{proof.1}{AC-PP-001}\par"]
     for study in studies:
         rid=study['researchId']
@@ -78,7 +78,7 @@ def create_index(lang):
             if s=='AC-III-07':
                 buf.append(r"\scriptsize "+pair(k)+r"\quad ")
             else:
-                buf.append(r"\begin{equation*}"+link(lang,k,items[k]['expression'],raw=True)+r"\tag*{\scriptsize\fbox{"+link(lang,k,'MATH')+r"}\enspace "+k+r"\,["+link(lang,k,'Git',True)+r"]}\end{equation*}")
+                buf.append(r"\begin{equation*}"+link(lang,k,items[k]['expression'],raw=True)+r"\tag*{\scriptsize\fbox{"+link(lang,k,'MATH')+r"}\enspace "+k+r"\,["+link(lang,k,'Git')+r"]}\end{equation*}")
         buf.append(r"\par\scriptsize ")
         for x in items.values():
             if x['subject']==s and x['type'] in ('PRF','THM','HYP','SRC'):

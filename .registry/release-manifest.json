@@ -249,11 +249,11 @@
   "documents": {
     "de": {
       "path": "a01_DOKU/Amort-const.pdf",
-      "sha256": "9fe5b4cfef4d3d7ddd10ecd53dacf22d8338b946229c4dfa8032ec187b012401"
+      "sha256": "a56929a04d8a80ba8bb9119d34422dbfd79db1df7a4949e642e21eda1c6297b5"
     },
     "en": {
       "path": ".language/en/Amort-const.pdf",
-      "sha256": "c8f0ed0bfff731b96f2b6f2208de52bf6388ead9daa3fa98eb72333f8ebe5905"
+      "sha256": "44567d0a9468a16b740c96d64c26fe5a8eb1b4311327f0155f7a5612c071e457"
     }
   },
   "publicationRepository": "https://github.com/data-abstracto-code/organisation-const-publication",
