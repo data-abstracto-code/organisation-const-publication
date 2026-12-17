@@ -2,6 +2,9 @@
 import json, hashlib, os, subprocess, ast
 from pathlib import Path
 from urllib.parse import quote
+PUBLIC_REPO = 'https://github.com/data-abstracto-code/organisation-const-publication'
+PUBLIC_SOURCE_COMMIT = 'fd3bb0e2a57729dabec0df99a179d213b57a9b2a'
+
 ROOT=Path(__file__).resolve().parents[1]
 R=ROOT/'.registry'
 def rows(p):return [json.loads(l) for l in p.read_text('utf8').splitlines() if l]
@@ -46,8 +49,9 @@ class Resolver:
             src=ROOT/self.files['DOKU-'+lang]['path']
             return quote(Path(os.path.relpath(path,src.parent)).as_posix(),safe='/.-_')
         if mode=='archive':return f['path']
-        if mode=='github' and 'blob' in f:
-            url=self.manifest['repository']+'/blob/'+self.manifest['researchCommit']+'/'+quote(f['path'])
+        if mode=='github':
+            ref = 'main' if key in ('DOKU-de', 'DOKU-en') else PUBLIC_SOURCE_COMMIT
+            url=PUBLIC_REPO+'/blob/'+ref+'/'+quote(f['path'])
             if 'lines' in f:url+='#L%d-L%d'%tuple(f['lines'])
             return url
         raise ValueError(mode)
